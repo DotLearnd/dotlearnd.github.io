@@ -2,6 +2,14 @@
 // visualizers, mark as read, quizzes), the DSA path and the Practice page.
 import type { Locator, Page } from '@playwright/test';
 import { test, expect, go, at, seed, onboardedState, readState } from './helpers';
+import fs from 'node:fs';
+import path from 'node:path';
+
+/** Every lesson slug of a course, read from the built content so new lessons need no test change. */
+function courseLessons(id: string): string[] {
+  const mod = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content', 'modules', id, 'module.json'), 'utf8'));
+  return mod.sections.flatMap((s: { articles: string[] }) => s.articles);
+}
 
 /** Answers every question of the quiz on the page by picking option A, and returns how many were right. */
 async function answerQuiz(page: Page, quiz: Locator): Promise<{ score: number; of: number }> {
@@ -166,7 +174,7 @@ test.describe('Learn roadmap and modules', () => {
   });
 
   test('LRN-08 reading every lesson and passing the final test completes the course and earns its badge', async ({ page }) => {
-    const lessons = ['llm-calls-for-engineers', 'tool-calling-and-structured-output', 'agent-patterns', 'mcp-and-integrations', 'evals-observability-and-safety'];
+    const lessons = courseLessons('ai-agents');
     const at0 = new Date().toISOString();
     const done: Record<string, { at: string; score?: number; of?: number }> = { 'q:ai-agents/final-test': { at: at0, score: 15, of: 15 } };
     for (const l of lessons) done[`a:ai-agents/${l}`] = { at: at0 };
