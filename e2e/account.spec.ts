@@ -117,7 +117,7 @@ test.describe('Accounts', () => {
   test('AUTH-04 sign in on a new browser: account progress arrives and survives a reload', async ({ page }) => {
     await uiSignIn(page, testUser('a'));
     await waitForSync(page);
-    await go(page, '/learn/dsa/two-pointers/');
+    await go(page, '/learn/testing/security-and-accessibility-testing/');
     await expect(page.locator('.badge', { hasText: /^Read$/ }), 'Article read on the first device is not marked read after signing in elsewhere').toBeVisible();
     expect((await readState(page)).done[KEY_A], 'Account progress not copied into this browser').toBeTruthy();
     expect((await readState(page)).profile.onboarded, 'Setup from the account not applied').toBe(true);
