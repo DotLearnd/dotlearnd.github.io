@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Which task suits a multi-agent design best?",
+    "options": [
+      "Fixing one bug in a single file",
+      "Researching ten companies independently and comparing them",
+      "Answering a yes/no question",
+      "Formatting a date"
+    ],
+    "answer": 1,
+    "why": "Independent parts can run in parallel, each in its own context."
+  },
+  {
+    "q": "In the orchestrator-worker pattern, what should workers return?",
+    "options": [
+      "Everything they read",
+      "Nothing",
+      "Compressed findings with sources",
+      "Their full prompt"
+    ],
+    "answer": 2,
+    "why": "Short results keep the lead agent's context clean."
+  },
+  {
+    "q": "What is a handoff?",
+    "options": [
+      "Control of the conversation passing from one specialist agent to another",
+      "Retrying a failed tool call",
+      "Caching a prompt",
+      "Sending results to a database"
+    ],
+    "answer": 0,
+    "why": "For example, triage hands a billing question to a billing agent."
+  },
+  {
+    "q": "Which is a common cost of multi-agent systems?",
+    "options": [
+      "Lower token usage",
+      "Simpler debugging",
+      "No need for evals",
+      "Several times more tokens than a single agent"
+    ],
+    "answer": 3,
+    "why": "Each agent has its own context and tool calls."
+  },
+  {
+    "q": "Why give subagents only the tools they need?",
+    "options": [
+      "Focus and less damage if one goes wrong",
+      "It is faster to type",
+      "Models refuse extra tools",
+      "To save storage"
+    ],
+    "answer": 0,
+    "why": "Fewer tools make each agent better at its job and limit risk."
+  },
+  {
+    "q": "How should you decide whether extra agents helped?",
+    "options": [
+      "Ask the agents",
+      "Count the agents",
+      "Compare against a single-agent baseline on the same eval set",
+      "Check the latency only"
+    ],
+    "answer": 2,
+    "why": "Without evals you cannot tell if the added cost bought better results."
+  },
+  {
+    "q": "Most coding tasks are sequential. What does that suggest?",
+    "options": [
+      "Always use ten agents",
+      "A single agent or simple workflow is often better",
+      "Never use tools",
+      "Use handoffs every step"
+    ],
+    "answer": 1,
+    "why": "Steps that depend on each other gain little from parallel agents."
+  }
+]

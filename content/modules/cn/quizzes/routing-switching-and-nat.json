@@ -1,0 +1,79 @@
+[
+  {
+    "q": "A switch decides where to send a frame using what?",
+    "options": [
+      "IP addresses",
+      "Port numbers",
+      "MAC addresses and its MAC table",
+      "DNS names"
+    ],
+    "answer": 2,
+    "why": "Switches work at layer 2 with MAC addresses."
+  },
+  {
+    "q": "Routes 10.0.0.0/8, 10.20.0.0/16 and 0.0.0.0/0 all match 10.20.4.4. Which is used?",
+    "options": [
+      "10.20.0.0/16",
+      "10.0.0.0/8",
+      "0.0.0.0/0",
+      "The first one in the table"
+    ],
+    "answer": 0,
+    "why": "Longest prefix match picks the most specific route."
+  },
+  {
+    "q": "Your laptop sends a packet to a server in another country. Whose MAC does it ARP for?",
+    "options": [
+      "The server's",
+      "The DNS server's",
+      "The ISP's",
+      "Its default gateway (router)"
+    ],
+    "answer": 3,
+    "why": "For destinations outside the subnet, the next hop is the gateway."
+  },
+  {
+    "q": "Which changes at every hop?",
+    "options": [
+      "The destination IP",
+      "The MAC addresses",
+      "The application data",
+      "The TCP port of the server"
+    ],
+    "answer": 1,
+    "why": "Each link has its own sender and receiver MAC; IPs stay end to end except through NAT."
+  },
+  {
+    "q": "Which protocol exchanges routes between autonomous systems on the internet?",
+    "options": [
+      "OSPF",
+      "RIP",
+      "BGP",
+      "ARP"
+    ],
+    "answer": 2,
+    "why": "BGP is the inter-domain routing protocol of the internet."
+  },
+  {
+    "q": "Why can't an outside computer start a connection to your laptop behind home NAT by default?",
+    "options": [
+      "The router has no mapping for it unless port forwarding is set up",
+      "IPv4 forbids it",
+      "Laptops block all traffic",
+      "DNS hides the laptop"
+    ],
+    "answer": 0,
+    "why": "NAT mappings are created by outgoing traffic; inbound needs a configured forward."
+  },
+  {
+    "q": "What stops a packet from looping forever between routers?",
+    "options": [
+      "ARP",
+      "The TTL field, decreased at each hop",
+      "NAT",
+      "The checksum"
+    ],
+    "answer": 1,
+    "why": "A packet is dropped when its TTL reaches zero."
+  }
+]

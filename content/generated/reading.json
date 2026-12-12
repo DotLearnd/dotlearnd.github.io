@@ -44,6 +44,18 @@
     "lesson": "tool-calling-and-structured-output"
    },
    {
+    "title": "Prompt engineering overview (Claude Platform Docs)",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+    "note": "techniques and best practices from Anthropic",
+    "lesson": "prompt-engineering-for-engineers"
+   },
+   {
+    "title": "Prompt Engineering Guide",
+    "url": "https://www.promptingguide.ai/",
+    "note": "free guide covering techniques, from few-shot to ReAct",
+    "lesson": "prompt-engineering-for-engineers"
+   },
+   {
     "title": "Building effective agents",
     "url": "https://www.anthropic.com/engineering/building-effective-agents",
     "note": "from Anthropic, which describes these patterns",
@@ -90,6 +102,12 @@
     "url": "https://genai.owasp.org/llm-top-10/",
     "note": "for prompt injection and related risks",
     "lesson": "mcp-and-integrations"
+   },
+   {
+    "title": "How we built our multi-agent research system (Anthropic)",
+    "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+    "note": "lessons from a production orchestrator-worker system",
+    "lesson": "multi-agent-systems"
    },
    {
     "title": "Anthropic guide to creating strong evaluations",
@@ -440,6 +458,12 @@
     "lesson": "backend-authentication"
    },
    {
+    "title": "WebSocket API (MDN)",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API",
+    "note": "the browser API for two-way connections",
+    "lesson": "graphql-grpc-and-websockets"
+   },
+   {
     "title": "Explicit locking (PostgreSQL docs)",
     "url": "https://www.postgresql.org/docs/current/explicit-locking.html",
     "note": "",
@@ -570,6 +594,24 @@
     "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/",
     "note": "",
     "lesson": "production-readiness"
+   },
+   {
+    "title": "OWASP Cheat Sheet Series",
+    "url": "https://cheatsheetseries.owasp.org/",
+    "note": "short, practical guides for every topic here",
+    "lesson": "backend-security-essentials"
+   },
+   {
+    "title": "OWASP Secrets Management Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+    "note": "storing, rotating and auditing secrets",
+    "lesson": "backend-security-essentials"
+   },
+   {
+    "title": "OWASP SQL Injection Prevention Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+    "note": "parameterised queries and other defences",
+    "lesson": "backend-security-essentials"
    }
   ],
   "behavioural": [
@@ -696,6 +738,24 @@
     "lesson": "ip-addressing-and-subnetting"
    },
    {
+    "title": "What is routing? (Cloudflare Learning Center)",
+    "url": "https://www.cloudflare.com/learning/network-layer/what-is-routing/",
+    "note": "routing tables, protocols and BGP explained simply",
+    "lesson": "routing-switching-and-nat"
+   },
+   {
+    "title": "What is a subnet? (Cloudflare Learning Center)",
+    "url": "https://www.cloudflare.com/learning/network-layer/what-is-a-subnet/",
+    "note": "subnets, gateways and how packets find their network",
+    "lesson": "routing-switching-and-nat"
+   },
+   {
+    "title": "Network address translation (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Network_address_translation",
+    "note": "types of NAT and their trade-offs",
+    "lesson": "routing-switching-and-nat"
+   },
+   {
     "title": "RFC 9293: Transmission Control Protocol",
     "url": "https://www.rfc-editor.org/rfc/rfc9293",
     "note": "",
@@ -748,6 +808,12 @@
     "url": "https://root-servers.org/",
     "note": "",
     "lesson": "dns"
+   },
+   {
+    "title": "Socket programming HOWTO (Python docs)",
+    "url": "https://docs.python.org/3/howto/sockets.html",
+    "note": "client and server sockets, framing and non-blocking I/O",
+    "lesson": "sockets-and-network-programming"
    },
    {
     "title": "MDN: HTTP guides",

@@ -5,7 +5,8 @@
       "blurb": "What a model call really is: tokens, context, sampling, structured output and tool calling.",
       "articles": [
         "llm-calls-for-engineers",
-        "tool-calling-and-structured-output"
+        "tool-calling-and-structured-output",
+        "prompt-engineering-for-engineers"
       ]
     },
     {
@@ -13,7 +14,8 @@
       "blurb": "From fixed workflows to agents that choose their own steps, and how they connect to the outside world.",
       "articles": [
         "agent-patterns",
-        "mcp-and-integrations"
+        "mcp-and-integrations",
+        "multi-agent-systems"
       ]
     },
     {

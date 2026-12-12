@@ -1,0 +1,79 @@
+[
+  {
+    "q": "What is the best test of whether a prompt gives enough context?",
+    "options": [
+      "It is under 100 words",
+      "A colleague with no context could do the task well from it",
+      "It uses the word 'expert'",
+      "It has no examples"
+    ],
+    "answer": 1,
+    "why": "If a smart human would lack information, the model will too."
+  },
+  {
+    "q": "Why give rules with reasons?",
+    "options": [
+      "Reasons make prompts shorter",
+      "Models ignore rules without reasons",
+      "Reasons help the model apply the rule sensibly to related cases",
+      "It is required by the API"
+    ],
+    "answer": 2,
+    "why": "Knowing why a rule exists lets the model generalise it correctly."
+  },
+  {
+    "q": "Few-shot examples should be:",
+    "options": [
+      "Diverse, including a tricky case",
+      "All nearly identical",
+      "Only failures",
+      "As long as possible"
+    ],
+    "answer": 0,
+    "why": "Varied examples show the judgment you want without the model copying surface details."
+  },
+  {
+    "q": "Where should a long document usually go in the prompt?",
+    "options": [
+      "After the question",
+      "Split across messages",
+      "Only in the system prompt",
+      "At the top, with the question at the end"
+    ],
+    "answer": 3,
+    "why": "Providers report better results with long context first and the question last."
+  },
+  {
+    "q": "What is the most reliable way to get valid JSON from a model?",
+    "options": [
+      "Ask politely",
+      "Use the provider's structured output or tool calling feature",
+      "Raise the temperature",
+      "Add 'JSON!!!' to the prompt"
+    ],
+    "answer": 1,
+    "why": "Structured output constrains the response to the schema."
+  },
+  {
+    "q": "You changed a prompt and the example you were looking at improved. What next?",
+    "options": [
+      "Ship it",
+      "Re-run the full eval set to check nothing else broke",
+      "Change three more things",
+      "Delete the old version"
+    ],
+    "answer": 1,
+    "why": "Fixing one case can silently break others; the eval set shows the overall effect."
+  },
+  {
+    "q": "Why wrap a pasted email in <document> tags and say its content is data?",
+    "options": [
+      "It reduces the chance that instructions inside the email are followed",
+      "It makes the model faster",
+      "It is needed for Unicode",
+      "It hides the email from logs"
+    ],
+    "answer": 0,
+    "why": "Separating data from instructions lowers prompt injection risk, though tools still need their own checks."
+  }
+]

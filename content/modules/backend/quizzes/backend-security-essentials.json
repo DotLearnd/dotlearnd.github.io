@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Any logged-in user can read GET /orders/1043 by changing the id. What is the bug?",
+    "options": [
+      "SQL injection",
+      "Broken object-level authorisation",
+      "CORS misconfiguration",
+      "Missing HTTPS"
+    ],
+    "answer": 1,
+    "why": "The handler never checks that the caller may access that object."
+  },
+  {
+    "q": "What does extra='forbid' on a request schema prevent?",
+    "options": [
+      "Slow requests",
+      "Large files",
+      "Mass assignment of fields like is_admin",
+      "Duplicate requests"
+    ],
+    "answer": 2,
+    "why": "Unknown fields are rejected instead of being copied onto your models."
+  },
+  {
+    "q": "A key was committed to a public repo and deleted in the next commit. What now?",
+    "options": [
+      "Revoke and rotate the key immediately",
+      "Nothing, it is deleted",
+      "Make the repo private only",
+      "Rename the variable"
+    ],
+    "answer": 0,
+    "why": "It remains in history and may already be copied."
+  },
+  {
+    "q": "Which statement about CORS is true?",
+    "options": [
+      "It blocks curl requests",
+      "It replaces authentication",
+      "It encrypts responses",
+      "It controls which web pages a browser lets read your API responses"
+    ],
+    "answer": 3,
+    "why": "CORS is a browser rule, not server-side access control."
+  },
+  {
+    "q": "What status code should a rate-limited request get?",
+    "options": [
+      "403",
+      "404",
+      "429 with Retry-After",
+      "500"
+    ],
+    "answer": 2,
+    "why": "429 Too Many Requests tells clients to slow down and when to retry."
+  },
+  {
+    "q": "What is the safest way to name a stored upload?",
+    "options": [
+      "A random id, ignoring the user's file name",
+      "The user's file name",
+      "The file name plus the date",
+      "The user's email"
+    ],
+    "answer": 0,
+    "why": "User file names can contain path tricks like ../"
+  },
+  {
+    "q": "Which should never appear in logs?",
+    "options": [
+      "Request ids",
+      "OTPs and passwords",
+      "Failed login events",
+      "Response times"
+    ],
+    "answer": 1,
+    "why": "Secrets in logs leak to everyone with log access."
+  }
+]

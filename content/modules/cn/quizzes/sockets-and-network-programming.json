@@ -1,0 +1,79 @@
+[
+  {
+    "q": "What does accept() return on a listening TCP socket?",
+    "options": [
+      "The client's data",
+      "A new socket for that client's connection",
+      "The server's port",
+      "Nothing; it only blocks"
+    ],
+    "answer": 1,
+    "why": "The listening socket only accepts; each connection gets its own socket."
+  },
+  {
+    "q": "A client sends 'hello' and then 'world'. What might one recv() on the server return?",
+    "options": [
+      "Only exactly 'hello'",
+      "An error",
+      "'helloworld' or a partial piece; TCP keeps no message boundaries",
+      "Only 'world'"
+    ],
+    "answer": 2,
+    "why": "TCP is a byte stream, so messages need framing."
+  },
+  {
+    "q": "Which framing method sends a 4-byte size before each message?",
+    "options": [
+      "Length prefix",
+      "Delimiter",
+      "Fixed size",
+      "Connection close"
+    ],
+    "answer": 0,
+    "why": "The receiver reads the length, then exactly that many bytes."
+  },
+  {
+    "q": "What does recv() returning zero bytes mean?",
+    "options": [
+      "The buffer is full",
+      "A timeout",
+      "The message was empty",
+      "The peer closed its side of the connection"
+    ],
+    "answer": 3,
+    "why": "An empty read signals an orderly close."
+  },
+  {
+    "q": "Which Linux API lets one thread efficiently watch many sockets?",
+    "options": [
+      "fork",
+      "epoll",
+      "ARP",
+      "chmod"
+    ],
+    "answer": 1,
+    "why": "epoll reports which sockets are ready, the basis of event loops."
+  },
+  {
+    "q": "Which four values uniquely identify a TCP connection?",
+    "options": [
+      "Source IP, source port, destination IP, destination port",
+      "MAC, IP, port, TTL",
+      "Protocol, port, checksum, length",
+      "Client name, server name, port, time"
+    ],
+    "answer": 0,
+    "why": "This 4-tuple distinguishes every connection to the same server port."
+  },
+  {
+    "q": "What byte order is network byte order?",
+    "options": [
+      "Little-endian",
+      "Depends on the CPU",
+      "Big-endian",
+      "Middle-endian"
+    ],
+    "answer": 2,
+    "why": "Network protocols send multi-byte integers big-endian."
+  }
+]

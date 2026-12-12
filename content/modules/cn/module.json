@@ -1,7 +1,31 @@
 {
   "sections": [
-    { "title": "Foundations", "blurb": "How networks are layered and how machines are addressed.", "articles": ["network-layers", "ip-addressing-and-subnetting"] },
-    { "title": "Transport and naming", "blurb": "Moving bytes reliably or quickly, and turning names into addresses.", "articles": ["tcp-and-udp", "dns"] },
-    { "title": "The web", "blurb": "HTTP, TLS and the end-to-end path of a web request, then the patterns real APIs use.", "articles": ["http-https-and-tls", "what-happens-when-you-type-a-url", "apis-and-the-web-in-practice"] }
+    {
+      "title": "Foundations",
+      "blurb": "How networks are layered and how machines are addressed.",
+      "articles": [
+        "network-layers",
+        "ip-addressing-and-subnetting",
+        "routing-switching-and-nat"
+      ]
+    },
+    {
+      "title": "Transport and naming",
+      "blurb": "Moving bytes reliably or quickly, and turning names into addresses.",
+      "articles": [
+        "tcp-and-udp",
+        "dns",
+        "sockets-and-network-programming"
+      ]
+    },
+    {
+      "title": "The web",
+      "blurb": "HTTP, TLS and the end-to-end path of a web request, then the patterns real APIs use.",
+      "articles": [
+        "http-https-and-tls",
+        "what-happens-when-you-type-a-url",
+        "apis-and-the-web-in-practice"
+      ]
+    }
   ]
 }

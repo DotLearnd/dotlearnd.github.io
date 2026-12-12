@@ -1,0 +1,79 @@
+[
+  {
+    "q": "What problem does GraphQL mainly solve for a mobile screen?",
+    "options": [
+      "Over-fetching and many round trips, by letting the client ask for exactly the fields it needs",
+      "Encrypting traffic",
+      "Server push",
+      "Binary encoding"
+    ],
+    "answer": 0,
+    "why": "One typed query returns exactly the shape the screen needs."
+  },
+  {
+    "q": "A GraphQL query loads 50 orders and each order's restaurant with one query per order. What is this?",
+    "options": [
+      "A deadlock",
+      "The N+1 problem",
+      "A cache stampede",
+      "Backpressure"
+    ],
+    "answer": 1,
+    "why": "Fix it by batching loads with a DataLoader."
+  },
+  {
+    "q": "Which is a key strength of gRPC?",
+    "options": [
+      "Human-readable messages",
+      "Works natively in every browser",
+      "Compact binary messages over HTTP/2 with streaming",
+      "No schema needed"
+    ],
+    "answer": 2,
+    "why": "Protocol buffers and HTTP/2 make it fast, and it supports streaming."
+  },
+  {
+    "q": "Which fits one-way live updates such as streaming an AI answer token by token?",
+    "options": [
+      "Webhooks",
+      "gRPC client streaming",
+      "Polling every minute",
+      "Server-sent events"
+    ],
+    "answer": 3,
+    "why": "SSE streams events from server to client over plain HTTP."
+  },
+  {
+    "q": "A payment provider may send the same webhook twice. What should your handler do?",
+    "options": [
+      "Store event ids and ignore repeats",
+      "Charge the user twice",
+      "Return 500",
+      "Disable retries"
+    ],
+    "answer": 0,
+    "why": "Idempotent handling makes duplicate deliveries harmless."
+  },
+  {
+    "q": "Users connected to server A must see chat messages posted via server B. What do you add?",
+    "options": [
+      "A bigger server",
+      "A pub/sub system shared by all servers",
+      "Longer timeouts",
+      "GraphQL"
+    ],
+    "answer": 1,
+    "why": "Servers publish and subscribe to events so every connection gets them."
+  },
+  {
+    "q": "Why must you verify a webhook's signature?",
+    "options": [
+      "To speed it up",
+      "Providers require HTTPS",
+      "So attackers cannot send fake events to your endpoint",
+      "To compress the body"
+    ],
+    "answer": 2,
+    "why": "An HMAC signature proves the request came from the provider."
+  }
+]

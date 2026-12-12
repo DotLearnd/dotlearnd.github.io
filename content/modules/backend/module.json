@@ -1,7 +1,31 @@
 {
   "sections": [
-    { "title": "APIs and identity", "blurb": "Designing clean HTTP APIs and knowing who is calling them.", "articles": ["rest-api-design", "backend-authentication"] },
-    { "title": "Data and performance", "blurb": "Talking to the database well, handling many requests at once, and making things fast.", "articles": ["databases-from-the-backend", "concurrency-and-async", "caching-and-performance"] },
-    { "title": "Running in production", "blurb": "Knowing your code works, seeing what it does in production, and surviving failures.", "articles": ["testing-and-observability", "production-readiness"] }
+    {
+      "title": "APIs and identity",
+      "blurb": "Designing clean HTTP APIs and knowing who is calling them.",
+      "articles": [
+        "rest-api-design",
+        "backend-authentication",
+        "graphql-grpc-and-websockets"
+      ]
+    },
+    {
+      "title": "Data and performance",
+      "blurb": "Talking to the database well, handling many requests at once, and making things fast.",
+      "articles": [
+        "databases-from-the-backend",
+        "concurrency-and-async",
+        "caching-and-performance"
+      ]
+    },
+    {
+      "title": "Running in production",
+      "blurb": "Knowing your code works, seeing what it does in production, and surviving failures.",
+      "articles": [
+        "testing-and-observability",
+        "production-readiness",
+        "backend-security-essentials"
+      ]
+    }
   ]
 }

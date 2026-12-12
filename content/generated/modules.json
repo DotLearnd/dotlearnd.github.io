@@ -24,6 +24,15 @@
        "minutes": 14,
        "quiz": 7,
        "diagrams": 1
+      },
+      {
+       "slug": "prompt-engineering-for-engineers",
+       "title": "Prompt engineering for engineers - system prompts, examples, structure and iteration",
+       "summary": "Prompting as an engineering discipline - writing clear system prompts, giving context and examples, structuring input with tags, asking for reasoning, controlling output format, handling long documents, and improving prompts with an eval set instead of guesswork.",
+       "level": "beginner",
+       "minutes": 15,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -48,6 +57,15 @@
        "minutes": 14,
        "quiz": 7,
        "diagrams": 2
+      },
+      {
+       "slug": "multi-agent-systems",
+       "title": "Multi-agent systems - orchestrators, subagents, handoffs and when not to use them",
+       "summary": "When one agent is not enough - the orchestrator-worker pattern, parallel subagents, handoffs between specialist agents, shared state and memory, the extra cost and failure modes of multi-agent designs, and how to decide between one agent and many.",
+       "level": "advanced",
+       "minutes": 15,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     },
@@ -264,6 +282,15 @@
        "minutes": 16,
        "quiz": 8,
        "diagrams": 2
+      },
+      {
+       "slug": "graphql-grpc-and-websockets",
+       "title": "Beyond REST - GraphQL, gRPC, WebSockets and webhooks",
+       "summary": "The other ways services talk - GraphQL queries and the N+1 problem, gRPC with protocol buffers and streaming, WebSockets and server-sent events for real-time updates, webhooks for events between companies - and how to choose between them in a design round.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -321,6 +348,15 @@
        "minutes": 16,
        "quiz": 8,
        "diagrams": 3
+      },
+      {
+       "slug": "backend-security-essentials",
+       "title": "Backend security essentials - validation, secrets, rate limits, CORS and safe uploads",
+       "summary": "The security work every backend engineer does day to day - validating input at the boundary, parameterised queries, storing secrets, rate limiting and abuse protection, CORS done right, safe file uploads, logging without leaking data, and keeping dependencies patched.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     }
@@ -436,6 +472,15 @@
        "minutes": 15,
        "quiz": 8,
        "diagrams": 3
+      },
+      {
+       "slug": "routing-switching-and-nat",
+       "title": "Switching, routing, ARP and NAT - how a packet actually crosses networks",
+       "summary": "What switches and routers do differently, MAC tables, ARP, default gateways, routing tables and longest prefix match, static versus dynamic routing (RIP, OSPF, BGP), NAT and port forwarding, and a full walk-through of a packet leaving your laptop.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     },
@@ -460,6 +505,15 @@
        "minutes": 13,
        "quiz": 7,
        "diagrams": 3
+      },
+      {
+       "slug": "sockets-and-network-programming",
+       "title": "Sockets and network programming - from a TCP echo server to handling many clients",
+       "summary": "How programs actually talk over the network - the socket API (socket, bind, listen, accept, connect, send, recv), message framing over TCP, UDP sockets, blocking versus non-blocking I/O, select/epoll and event loops, and the bugs every beginner hits.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     },
