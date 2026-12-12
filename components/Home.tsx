@@ -122,7 +122,7 @@ function Dashboard() {
           <div className="tile-label">Your paths</div>
           <div className="stack" style={{ gap: 6 }}>
             {rings.slice(0, 4).map(r => (
-              <Link key={r.id} href={r.next ? `/learn/${r.next.id}/` : '/paths/'} className="ring-row">
+              <Link key={r.id} prefetch={false} href={r.next ? `/learn/${r.next.id}/` : '/paths/'} className="ring-row">
                 <Ring value={r.done} total={r.total} label={r.name} />
                 <span style={{ minWidth: 0 }}>
                   <strong style={{ display: 'block' }}>{r.name}</strong>
@@ -136,7 +136,7 @@ function Dashboard() {
               <div className="tile-label" style={{ marginTop: 16 }}>Up next in your courses</div>
               <div className="stack" style={{ gap: 6 }}>
                 {upNext.map(u => (
-                  <Link key={u.id} href={u.href} className="next-row">
+                  <Link key={u.id} href={u.href} prefetch={false} className="next-row">
                     <span className="next-dot" style={{ ['--p' as string]: `${u.pct}%` }} aria-hidden="true" />
                     <span style={{ minWidth: 0, flex: 1 }}><span className="next-title">{u.title}</span><span className="tiny muted">{u.course} · {u.done}/{u.total} read</span></span>
                     <span className="next-go" aria-hidden="true">→</span>
@@ -174,7 +174,7 @@ function Dashboard() {
               <p className="small muted">{formatMinutes(today.minutes)} · {today.entries.length} item{today.entries.length > 1 ? 's' : ''}</p>
               <div className="stack" style={{ gap: 6 }}>
                 {today.entries.slice(0, 5).map(e => (
-                  <Link key={e.key} href={e.href} className="article-card" style={{ padding: '9px 12px' }}>
+                  <Link key={e.key} href={e.href} prefetch={false} className="article-card" style={{ padding: '9px 12px' }}>
                     <span className="ic" style={{ width: 30, height: 30 }}>{e.type === 'article' ? '❏' : e.type === 'quiz' ? '?' : '✓'}</span>
                     <span style={{ flex: 1, minWidth: 0 }}><span style={{ display: 'block', fontWeight: 600 }}>{e.title}</span><span className="tiny muted">{e.moduleName ? `${e.moduleName} · ` : ''}{e.stepTitle} · {e.minutes} min</span></span>
                   </Link>
@@ -220,7 +220,7 @@ function Dashboard() {
             const pr = live ? progressOf(state, m) : null;
             const next = live && m.id !== 'dsa' ? startArticle(state.done, m.id, p.level) : undefined;
             return (
-              <Link key={m.id} href={live ? `/learn/${m.id}/` : '/learn/'} className="card hover tile module-card" style={{ color: 'var(--text)', textDecoration: 'none', opacity: live ? 1 : 0.7 }}>
+              <Link key={m.id} prefetch={false} href={live ? `/learn/${m.id}/` : '/learn/'} className="card hover tile module-card" style={{ color: 'var(--text)', textDecoration: 'none', opacity: live ? 1 : 0.7 }}>
                 <div className="row between"><strong>{m.name}</strong>{live ? <span className="count">{pr!.done}/{pr!.total} {pr!.unit}</span> : <span className="badge">Being written</span>}</div>
                 <p className="small muted" style={{ margin: '6px 0 0' }}>{live && next && pr!.done < pr!.total ? `Next: ${next.title}` : m.blurb}</p>
                 {pr && <div className="bar thin"><span style={{ width: `${pr.total ? (pr.done / pr.total) * 100 : 0}%` }} /></div>}

@@ -109,8 +109,8 @@ export function TopicStrip({ items }: { items: { href: string; label: string }[]
   return (
     <div className="topic-strip" aria-label="Your subjects">
       <div className="topic-track">
-        {items.map(t => <Link key={t.href} href={t.href} className="link-chip">{t.label}</Link>)}
-        {items.map(t => <Link key={`${t.href}-2`} href={t.href} className="link-chip" aria-hidden="true" tabIndex={-1}>{t.label}</Link>)}
+        {items.map(t => <Link key={t.href} href={t.href} prefetch={false} className="link-chip">{t.label}</Link>)}
+        {items.map(t => <Link key={`${t.href}-2`} href={t.href} prefetch={false} className="link-chip" aria-hidden="true" tabIndex={-1}>{t.label}</Link>)}
       </div>
     </div>
   );

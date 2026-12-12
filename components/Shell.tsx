@@ -59,7 +59,7 @@ function isOn(path: string, href: string) {
 function NavLink({ n, path }: { n: NavItem; path: string }) {
   const on = isOn(path, n.href);
   return (
-    <Link href={n.href} className={on ? 'on' : ''} aria-current={on ? 'page' : undefined} title={n.title || n.label}>
+    <Link href={n.href} prefetch={false} className={on ? 'on' : ''} aria-current={on ? 'page' : undefined} title={n.title || n.label}>
       <n.icon /> <span>{n.label}</span>
     </Link>
   );
