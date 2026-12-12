@@ -2125,6 +2125,15 @@
        "minutes": 13,
        "quiz": 7,
        "diagrams": 1
+      },
+      {
+       "slug": "exploratory-and-manual-testing",
+       "title": "Exploratory and manual testing",
+       "summary": "The testing skills automation cannot replace - exploratory testing with charters and time-boxed sessions, test heuristics and oracles, boundary values and equivalence classes, writing bug reports developers act on, severity versus priority, test cases versus checklists, and the scenario questions QA interviews ask.",
+       "level": "beginner",
+       "minutes": 15,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -2178,6 +2187,15 @@
        "slug": "automation-frameworks-and-flaky-tests",
        "title": "Designing an automation framework and fixing flaky tests",
        "summary": "How to structure a UI and API automation framework that a team can maintain - page objects, fixtures, test data, configuration, reporting and CI - and how to find, fix and prevent flaky tests, with the framework questions SDET interviews ask.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 0
+      },
+      {
+       "slug": "security-and-accessibility-testing",
+       "title": "Security and accessibility testing",
+       "summary": "Two areas testers are increasingly expected to cover - security checks a QA engineer can run (access control and IDOR, input handling, sessions, headers, dependency and DAST scans with OWASP ZAP) and accessibility testing against WCAG 2.2 (keyboard, screen readers, contrast, automated checks with axe in Playwright), plus how to fit both into CI.",
        "level": "intermediate",
        "minutes": 16,
        "quiz": 7,

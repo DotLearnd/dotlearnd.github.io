@@ -5,7 +5,8 @@
       "blurb": "How testing fits into building software, and how to design test cases that find bugs.",
       "articles": [
         "testing-fundamentals",
-        "test-design-techniques"
+        "test-design-techniques",
+        "exploratory-and-manual-testing"
       ]
     },
     {
@@ -22,7 +23,8 @@
       "blurb": "Planning what to test, running tests in CI, and answering SDET interview questions.",
       "articles": [
         "test-strategy-ci-and-interview-questions",
-        "automation-frameworks-and-flaky-tests"
+        "automation-frameworks-and-flaky-tests",
+        "security-and-accessibility-testing"
       ]
     }
   ]

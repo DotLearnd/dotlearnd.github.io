@@ -1,0 +1,79 @@
+[
+  {
+    "q": "What is a charter in session-based exploratory testing?",
+    "options": [
+      "A detailed step-by-step script",
+      "A one-line mission that focuses the session",
+      "A list of bugs",
+      "A contract with the client"
+    ],
+    "answer": 1,
+    "why": "It sets the target and goal without scripting each step."
+  },
+  {
+    "q": "A field accepts 18 to 25 inclusive. Which set covers the boundaries?",
+    "options": [
+      "18 and 25 only",
+      "20 and 22",
+      "0 and 100",
+      "17, 18, 19, 24, 25, 26"
+    ],
+    "answer": 3,
+    "why": "Test each edge and the values just inside and outside it."
+  },
+  {
+    "q": "What is a test oracle?",
+    "options": [
+      "A way to judge whether a result is correct",
+      "A tool that writes tests",
+      "A senior tester",
+      "A test database"
+    ],
+    "answer": 0,
+    "why": "Specs, older versions and consistency rules can all be oracles."
+  },
+  {
+    "q": "A typo in the company name on the home page is...",
+    "options": [
+      "High severity, low priority",
+      "Not a bug",
+      "Low severity, high priority",
+      "High severity, high priority"
+    ],
+    "answer": 2,
+    "why": "The impact is small but it is visible to everyone, so it is urgent."
+  },
+  {
+    "q": "Which belongs in a good bug report?",
+    "options": [
+      "Several unrelated bugs together",
+      "Exact steps, expected and actual results, and evidence",
+      "Who caused the bug",
+      "Only a screenshot"
+    ],
+    "answer": 1,
+    "why": "Another person should reproduce it without asking you."
+  },
+  {
+    "q": "Which heuristic finds double orders?",
+    "options": [
+      "Repetition and speed, like double-clicking submit",
+      "Checking colours",
+      "Reading the docs",
+      "Testing on one browser"
+    ],
+    "answer": 0,
+    "why": "Fast repeats expose missing duplicate checks."
+  },
+  {
+    "q": "Equivalence partitioning helps you...",
+    "options": [
+      "Test every possible value",
+      "Avoid writing bug reports",
+      "Remove the need for automation",
+      "Test one value from each group that behaves the same"
+    ],
+    "answer": 3,
+    "why": "It cuts the number of tests while keeping coverage of each behaviour."
+  }
+]

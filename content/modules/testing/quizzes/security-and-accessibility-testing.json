@@ -1,0 +1,79 @@
+[
+  {
+    "q": "User B requests user A's order by id and gets it. Which bug is this?",
+    "options": [
+      "XSS",
+      "IDOR, a broken access control bug",
+      "CSRF",
+      "SQL injection"
+    ],
+    "answer": 1,
+    "why": "The app checked login but not ownership of the record."
+  },
+  {
+    "q": "Where is it acceptable to run security scans?",
+    "options": [
+      "Any public website",
+      "A competitor's site",
+      "Systems you are authorised to test, such as your staging environment",
+      "Production of a partner without telling them"
+    ],
+    "answer": 2,
+    "why": "Probing systems without permission can be illegal."
+  },
+  {
+    "q": "What does a ZAP baseline scan do?",
+    "options": [
+      "Crawls and reports passive findings without attacking",
+      "Deletes test data",
+      "Runs a denial of service test",
+      "Reads source code"
+    ],
+    "answer": 0,
+    "why": "It is safe for regular CI runs against your own environments."
+  },
+  {
+    "q": "What is DAST?",
+    "options": [
+      "Analysis of source code",
+      "A code review checklist",
+      "A unit test framework",
+      "Testing the running application from outside"
+    ],
+    "answer": 3,
+    "why": "SAST reads code; DAST tests the live app."
+  },
+  {
+    "q": "What contrast ratio does WCAG AA require for normal-size text?",
+    "options": [
+      "2:1",
+      "4.5:1",
+      "7:1",
+      "10:1"
+    ],
+    "answer": 1,
+    "why": "Large text needs 3:1; normal text needs 4.5:1."
+  },
+  {
+    "q": "Which manual accessibility check comes first for most pages?",
+    "options": [
+      "Use the page with the keyboard only",
+      "Check the favicon",
+      "Measure page weight",
+      "Read the source code"
+    ],
+    "answer": 0,
+    "why": "Many barriers show up immediately without a mouse."
+  },
+  {
+    "q": "The axe scan reports no violations. What can you conclude?",
+    "options": [
+      "The page is fully accessible",
+      "No screen reader testing is needed",
+      "Only that automated checks passed; manual testing is still needed",
+      "WCAG AAA is met"
+    ],
+    "answer": 2,
+    "why": "Automated tools catch only part of accessibility issues."
+  }
+]

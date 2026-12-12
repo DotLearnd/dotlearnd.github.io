@@ -3348,6 +3348,12 @@
     "lesson": "test-design-techniques"
    },
    {
+    "title": "Martin Fowler: Exploratory testing",
+    "url": "https://martinfowler.com/bliki/ExploratoryTesting.html",
+    "note": "why it is a skilled, structured activity",
+    "lesson": "exploratory-and-manual-testing"
+   },
+   {
     "title": "Martin Fowler: Mocks Aren't Stubs",
     "url": "https://martinfowler.com/articles/mocksArentStubs.html",
     "note": "",
@@ -3448,6 +3454,24 @@
     "url": "https://martinfowler.com/articles/nonDeterminism.html",
     "note": "the causes of flaky tests and how to remove them",
     "lesson": "automation-frameworks-and-flaky-tests"
+   },
+   {
+    "title": "OWASP ZAP documentation",
+    "url": "https://www.zaproxy.org/docs/",
+    "note": "baseline and full scans, automation and CI use",
+    "lesson": "security-and-accessibility-testing"
+   },
+   {
+    "title": "W3C: WCAG 2 overview",
+    "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+    "note": "the guidelines and what changed in 2.2",
+    "lesson": "security-and-accessibility-testing"
+   },
+   {
+    "title": "OWASP: Authorization Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+    "note": "how access control should work, and what to test",
+    "lesson": "security-and-accessibility-testing"
    }
   ]
  }
