@@ -4,6 +4,7 @@ import { usePathname, useRouter } from 'next/navigation';
 import { useEffect, useState, type ReactNode } from 'react';
 import { useStore } from './Store';
 import { Reveal } from './Motion';
+import { GlobalTilt } from './LiveTiles';
 import { IHome, IBook, IPath, ICode, ICalendar, IChart, ITrophy, ISettings, ISun, IMoon, IMore, IFlame, IStar, ISearch, IBuilding, IMic, IFile, IShield, ITerminal, IVideo, ISign, Logo } from './icons';
 import { useMe } from './useMe';
 
@@ -142,6 +143,7 @@ export function Shell({ children }: { children: ReactNode }) {
         {toasts.map(t => <div key={t.id} className={`toast ${t.tone}`}><span className="toast-p">&gt;</span> {t.text}</div>)}
       </div>
       <Reveal />
+      <GlobalTilt />
     </div>
   );
 }

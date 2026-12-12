@@ -4,6 +4,7 @@
 // badge, a "Start here" link suited to the reader's level, offline saving and the roles
 // that use it.
 import Link from 'next/link';
+import { Ring } from './LiveTiles';
 import { ExtraContent } from './ExtraContent';
 import { CourseResources, ModuleReading } from './Resources';
 import { videosFor } from '@/lib/resources';
@@ -83,23 +84,23 @@ export function ModuleOverview({ id }: { id: string }) {
         </div>
       )}
 
-      <div className="grid four" style={{ marginBottom: 18 }}>
-        <div className="card kpi">
+      <div className="grid four bento" style={{ marginBottom: 18 }}>
+        <div className="card kpi tile">
           <span className="label">Course progress</span>
-          <span className="big-number">{course.percent}%</span>
+          <span className="row" style={{ gap: 12, alignItems: 'center' }}><Ring value={course.percent} total={100} size={54} label="Course progress" /><span className="big-number">{course.percent}%</span></span>
           <div className="bar" role="progressbar" aria-valuenow={course.percent} aria-valuemin={0} aria-valuemax={100} aria-label="Course progress"><span style={{ width: `${course.percent}%` }} /></div>
         </div>
-        <div className="card kpi">
+        <div className="card kpi tile">
           <span className="label">Articles read</span>
           <span className="big-number">{total.read}<span className="faint" style={{ fontSize: '1rem' }}> / {total.total}</span></span>
           <div className="bar" role="progressbar" aria-valuenow={pct(total.read, total.total)} aria-valuemin={0} aria-valuemax={100} aria-label="Module progress"><span style={{ width: `${pct(total.read, total.total)}%` }} /></div>
         </div>
-        <div className="card kpi">
+        <div className="card kpi tile">
           <span className="label">Quizzes taken</span>
           <span className="big-number">{total.quizzes}<span className="faint" style={{ fontSize: '1rem' }}> / {total.quizTotal}</span></span>
           <div className="bar"><span style={{ width: `${pct(total.quizzes, total.quizTotal)}%` }} /></div>
         </div>
-        <div className="card kpi"><span className="label">Final test</span><span className="big-number">{course.best === null ? <span className="muted" style={{ fontSize: '1.1rem' }}>Not taken</span> : `${course.best}/${course.testLength}`}</span><span className="small muted">{course.passed ? 'Passed' : course.testLength ? `Pass mark ${passMark(course.testLength)} of ${course.testLength}` : 'No test yet'}</span></div>
+        <div className="card kpi tile"><span className="label">Final test</span><span className="big-number">{course.best === null ? <span className="muted" style={{ fontSize: '1.1rem' }}>Not taken</span> : `${course.best}/${course.testLength}`}</span><span className="small muted">{course.passed ? 'Passed' : course.testLength ? `Pass mark ${passMark(course.testLength)} of ${course.testLength}` : 'No test yet'}</span></div>
       </div>
 
       {start && (

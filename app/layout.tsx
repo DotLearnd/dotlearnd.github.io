@@ -5,6 +5,7 @@ import './globals.css';
 import './terminal.css';
 import './python.css';
 import './shell.css';
+import './tiles.css';
 import { StoreProvider } from '@/components/Store';
 import { Shell } from '@/components/Shell';
 import { ServiceWorker } from '@/components/ServiceWorker';

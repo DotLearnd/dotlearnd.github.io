@@ -4,7 +4,7 @@ import { useStore } from './Store';
 import { buildPlan, formatMinutes } from '@/lib/planner';
 import { ARTICLES, PROBLEMS, STEPS, START_STEP, keyFor, stepArticles } from '@/lib/dsa';
 import { stepProgress, daysBetween, dayKey, counts } from '@/lib/progress';
-import { modulesFor, MODULES, type Module } from '@/lib/catalog';
+import { modulesFor, MODULES, ROLES, type Module } from '@/lib/catalog';
 import { allModuleArticles, moduleProgress, startArticle } from '@/lib/modules';
 import type { State } from '@/lib/progress';
 
@@ -23,10 +23,11 @@ function progressOf(state: State, m: Module) {
   return { done: p.read, total: p.total, unit: 'articles' };
 }
 import { Heatmap } from './ProgressBits';
-import { Logo, IFlame, IStar, ICheck } from './icons';
+import { Logo, IStar, ICheck } from './icons';
 import { Visualizer } from './Visualizer';
 import { TerminalHero } from './TerminalHero';
 import { CountUp } from './Motion';
+import { TiltGrid, Ring, StreakFlame, WeekBars, TopicStrip, DailyQuestion } from './LiveTiles';
 
 export function Home() {
   const { ready, state } = useStore();
@@ -86,8 +87,17 @@ function Dashboard() {
   const daysLeft = p.interviewDate ? daysBetween(dayKey(), p.interviewDate) : null;
   const doneToday = state.activity[dayKey()] || 0;
   const mods = modulesFor(p.roles, p.extraModules);
+  const liveMods = mods.filter(m => m.status === 'live');
   const unread = (a: { slug: string }) => !state.done[keyFor.article(a.slug)];
   const nextArticle = stepArticles(current).find(unread) || STEPS.filter(s => s.n >= current.n).flatMap(stepArticles).find(unread);
+  // One ring per chosen role, filled by every live module in that role.
+  const roleRings = ROLES.filter(r => p.roles.includes(r.id)).map(r => {
+    const inRole = MODULES.filter(m => r.modules.includes(m.id) && m.status === 'live');
+    const t = inRole.reduce((a, m) => { const pr = progressOf(state, m); return { done: a.done + pr.done, total: a.total + pr.total }; }, { done: 0, total: 0 });
+    const next = inRole.find(m => { const pr = progressOf(state, m); return pr.done < pr.total; });
+    return { id: r.id, name: r.name, ...t, next };
+  });
+  const rings = roleRings.length ? roleRings : liveMods.slice(0, 3).map(m => ({ id: m.id, name: m.name, ...progressOf(state, m), next: m }));
   return (
     <div className="page">
       <div className="row between wrap" style={{ marginBottom: 22 }}>
@@ -101,44 +111,81 @@ function Dashboard() {
         <Link href="/learn/dsa/" className="btn primary">Continue learning</Link>
       </div>
 
-      <div className="grid four">
-        <div className="card kpi"><span className="label">Day streak</span><span className="big-number row" style={{ gap: 6 }}><IFlame width={26} className="flame-live" style={{ color: 'var(--gold)' }} /><CountUp value={streak} /></span><span className="small muted">Longest: {longest}</span></div>
-        <div className="card kpi"><span className="label">Points</span><span className="big-number row" style={{ gap: 6 }}><IStar width={26} className="star-live" style={{ color: 'var(--gold)' }} /><CountUp value={points} /></span><Link href="/leaderboard/" className="small">See leaderboard</Link></div>
-        <div className="card kpi"><span className="label">Problems solved</span><span className="big-number"><CountUp value={c.problems} /></span><span className="small muted">of {PROBLEMS.length}</span></div>
-        <div className="card kpi"><span className="label">Articles read</span><span className="big-number"><CountUp value={c.articles} /></span><span className="small muted">of {TOTAL_ARTICLES} in {LIVE_SUBJECTS.length} subject{LIVE_SUBJECTS.length === 1 ? '' : 's'}</span></div>
-      </div>
+      <TiltGrid className="home-bento">
+        <div className="card tile tile-paths">
+          <div className="tile-label">Your paths</div>
+          <div className="stack" style={{ gap: 6 }}>
+            {rings.slice(0, 4).map(r => (
+              <Link key={r.id} href={r.next ? `/learn/${r.next.id}/` : '/paths/'} className="ring-row">
+                <Ring value={r.done} total={r.total} label={r.name} />
+                <span style={{ minWidth: 0 }}>
+                  <strong style={{ display: 'block' }}>{r.name}</strong>
+                  <span className="small muted">{r.done}/{r.total} done{r.next ? ` · next: ${r.next.short || r.next.name}` : ' · all done'}</span>
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
 
-      <div className="grid two section">
-        <div className="card">
+        <div className="card tile kpi tile-streak">
+          <span className="label">Day streak</span>
+          <StreakFlame streak={streak} />
+          <span className="big-number"><CountUp value={streak} /></span>
+          <span className="small muted">Longest: {longest}</span>
+        </div>
+
+        <div className="card tile kpi tile-points">
+          <span className="label">Points</span>
+          <span className="big-number row" style={{ gap: 6 }}><IStar width={26} className="star-live" style={{ color: 'var(--gold)' }} /><CountUp value={points} /></span>
+          <Link href="/leaderboard/" className="small">See leaderboard</Link>
+          <div className="mini-stats">
+            <span className="mini"><span className="label">Problems solved</span><span className="mini-number"><CountUp value={c.problems} /></span><span className="tiny muted">of {PROBLEMS.length}</span></span>
+            <span className="mini"><span className="label">Articles read</span><span className="mini-number"><CountUp value={c.articles} /></span><span className="tiny muted">of {TOTAL_ARTICLES} in {LIVE_SUBJECTS.length} subject{LIVE_SUBJECTS.length === 1 ? '' : 's'}</span></span>
+          </div>
+        </div>
+
+        <div className="tile tile-daily"><DailyQuestion /></div>
+
+        <div className="card tile tile-plan">
           <div className="section-head" style={{ marginBottom: 8 }}><h3 style={{ margin: 0 }}>Today&apos;s plan</h3><Link href="/planner/" className="small">Full plan</Link></div>
           {plan.pace === 'behind' && <div className="callout small" style={{ marginBottom: 10 }}>You&apos;re a little behind. I&apos;ve spread the missed work over the days left.</div>}
           {today ? (
             <>
               <p className="small muted">{formatMinutes(today.minutes)} · {today.entries.length} item{today.entries.length > 1 ? 's' : ''}</p>
               <div className="stack" style={{ gap: 6 }}>
-                {today.entries.slice(0, 6).map(e => (
+                {today.entries.slice(0, 5).map(e => (
                   <Link key={e.key} href={e.href} className="article-card" style={{ padding: '9px 12px' }}>
                     <span className="ic" style={{ width: 30, height: 30 }}>{e.type === 'article' ? '❏' : e.type === 'quiz' ? '?' : '✓'}</span>
                     <span style={{ flex: 1, minWidth: 0 }}><span style={{ display: 'block', fontWeight: 600 }}>{e.title}</span><span className="tiny muted">{e.moduleName ? `${e.moduleName} · ` : ''}{e.stepTitle} · {e.minutes} min</span></span>
                   </Link>
                 ))}
-                {today.entries.length > 6 && <span className="small muted">and {today.entries.length - 6} more</span>}
+                {today.entries.length > 5 && <span className="small muted">and {today.entries.length - 5} more</span>}
               </div>
             </>
           ) : (
             <p className="muted"><ICheck width={16} /> Everything in your plan is done. Brilliant.</p>
           )}
         </div>
-        <div className="card">
+
+        <div className="card tile tile-here">
           <div className="section-head" style={{ marginBottom: 8 }}><h3 style={{ margin: 0 }}>You are here</h3><span className="small muted">Step {current.n} of {STEPS.length}</span></div>
-          <h2 style={{ marginBottom: 4 }}>{current.title}</h2>
+          <div className="row" style={{ gap: 14, alignItems: 'center' }}>
+            <Ring value={sp.done} total={sp.total} size={64} label={current.title} />
+            <div style={{ minWidth: 0 }}><h2 style={{ marginBottom: 2 }}>{current.title}</h2><p className="small muted" style={{ margin: 0 }}>{sp.done} of {sp.total} done</p></div>
+          </div>
           <p className="small muted">{current.blurb}</p>
-          <div className="bar" style={{ margin: '12px 0 6px' }}><span style={{ width: `${(sp.done / sp.total) * 100}%` }} /></div>
-          <p className="small muted">{sp.done} of {sp.total} done</p>
-          <Link href={`/learn/dsa/#step-${current.n}`} className="btn">Open step {current.n}</Link>
-          {nextArticle && <Link href={`/learn/dsa/${nextArticle.slug}/`} className="btn ghost">Read: {nextArticle.title}</Link>}
+          <div className="row wrap" style={{ gap: 8 }}>
+            <Link href={`/learn/dsa/#step-${current.n}`} className="btn">Open step {current.n}</Link>
+            {nextArticle && <Link href={`/learn/dsa/${nextArticle.slug}/`} className="btn ghost">Read: {nextArticle.title}</Link>}
+          </div>
         </div>
-      </div>
+
+        <div className="card tile tile-week">
+          <div className="section-head" style={{ marginBottom: 6 }}><h3 style={{ margin: 0 }}>This week</h3><Link href="/progress/" className="small">Progress and badges</Link></div>
+          <WeekBars activity={state.activity} />
+          <TopicStrip items={liveMods.map(m => ({ href: `/learn/${m.id}/`, label: m.short || m.name }))} />
+        </div>
+      </TiltGrid>
 
       <div className="card section">
         <div className="section-head" style={{ marginBottom: 10 }}><h3 style={{ margin: 0 }}>Activity</h3><Link href="/progress/" className="small">Progress and badges</Link></div>
@@ -147,20 +194,20 @@ function Dashboard() {
 
       <div className="section">
         <div className="section-head"><h2>Your modules</h2><Link href="/learn/" className="small">All modules</Link></div>
-        <div className="grid three">
-          {[...mods.filter(m => m.status === 'live'), ...mods.filter(m => m.status !== 'live')].slice(0, 9).map(m => {
+        <TiltGrid className="grid three">
+          {[...liveMods, ...mods.filter(m => m.status !== 'live')].slice(0, 9).map(m => {
             const live = m.status === 'live';
             const pr = live ? progressOf(state, m) : null;
             const next = live && m.id !== 'dsa' ? startArticle(state.done, m.id, p.level) : undefined;
             return (
-              <Link key={m.id} href={live ? `/learn/${m.id}/` : '/learn/'} className="card hover module-card" style={{ color: 'var(--text)', textDecoration: 'none', opacity: live ? 1 : 0.7 }}>
+              <Link key={m.id} href={live ? `/learn/${m.id}/` : '/learn/'} className="card hover tile module-card" style={{ color: 'var(--text)', textDecoration: 'none', opacity: live ? 1 : 0.7 }}>
                 <div className="row between"><strong>{m.name}</strong>{live ? <span className="count">{pr!.done}/{pr!.total} {pr!.unit}</span> : <span className="badge">Being written</span>}</div>
                 <p className="small muted" style={{ margin: '6px 0 0' }}>{live && next && pr!.done < pr!.total ? `Next: ${next.title}` : m.blurb}</p>
                 {pr && <div className="bar thin"><span style={{ width: `${pr.total ? (pr.done / pr.total) * 100 : 0}%` }} /></div>}
               </Link>
             );
           })}
-        </div>
+        </TiltGrid>
       </div>
     </div>
   );
