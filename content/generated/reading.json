@@ -138,6 +138,12 @@
     "url": "https://developers.openai.com/api/docs/guides/latency-optimization",
     "note": "seven principles for faster LLM apps",
     "lesson": "cost-latency-and-reliability"
+   },
+   {
+    "title": "OWASP Authorization Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+    "note": "least privilege and access checks that agent tools need too",
+    "lesson": "agent-security-and-prompt-injection"
    }
   ],
   "analytics": [
@@ -220,6 +226,12 @@
     "lesson": "sql-for-analysis"
    },
    {
+    "title": "10 minutes to pandas",
+    "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+    "note": "the official quick tour of the core operations",
+    "lesson": "python-pandas-for-analysis"
+   },
+   {
     "title": "Wikipedia: Goodhart's law",
     "url": "https://en.wikipedia.org/wiki/Goodhart%27s_law",
     "note": "",
@@ -250,16 +262,16 @@
     "lesson": "data-visualisation-and-storytelling"
    },
    {
-    "title": "pandas user guide: 10 minutes to pandas",
-    "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
-    "note": "",
-    "lesson": "data-visualisation-and-storytelling"
-   },
-   {
     "title": "Microsoft Support: create a PivotTable",
     "url": "https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576",
     "note": "",
     "lesson": "data-visualisation-and-storytelling"
+   },
+   {
+    "title": "16 Startup Metrics (a16z)",
+    "url": "https://a16z.com/16-startup-metrics/",
+    "note": "clear definitions of CAC, LTV, churn and other business metrics",
+    "lesson": "analytics-case-interviews"
    }
   ],
   "aptitude": [
@@ -360,6 +372,18 @@
     "lesson": "permutations-combinations-probability"
    },
    {
+    "title": "Clock aptitude questions (IndiaBix)",
+    "url": "https://www.indiabix.com/aptitude/clock/",
+    "note": "practice problems with solutions",
+    "lesson": "clocks-calendars-and-mensuration"
+   },
+   {
+    "title": "Calendar aptitude questions (IndiaBix)",
+    "url": "https://www.indiabix.com/aptitude/calendar/",
+    "note": "practice problems on odd days and dates",
+    "lesson": "clocks-calendars-and-mensuration"
+   },
+   {
     "title": "Syllogism (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Syllogism",
     "note": "",
@@ -394,6 +418,12 @@
     "url": "https://en.wikipedia.org/wiki/Testing_effect",
     "note": "",
     "lesson": "verbal-ability-data-interpretation"
+   },
+   {
+    "title": "Logical reasoning questions and answers (IndiaBix)",
+    "url": "https://www.indiabix.com/logical-reasoning/questions-and-answers/",
+    "note": "practice sets for assumptions, conclusions, course of action, cause and effect and more",
+    "lesson": "critical-reasoning-and-puzzles"
    }
   ],
   "backend": [
@@ -658,6 +688,18 @@
     "lesson": "amazon-leadership-principles"
    },
    {
+    "title": "The 30 most common behavioural interview questions (Tech Interview Handbook)",
+    "url": "https://www.techinterviewhandbook.org/behavioral-interview-questions/",
+    "note": "questions grouped by company with tips",
+    "lesson": "culture-fit-and-values-interviews"
+   },
+   {
+    "title": "Best questions to ask at the end of an interview (Tech Interview Handbook)",
+    "url": "https://www.techinterviewhandbook.org/final-questions/",
+    "note": "a long list of good questions by topic",
+    "lesson": "culture-fit-and-values-interviews"
+   },
+   {
     "title": "Income Tax Department e-filing portal (tax calculators and current rules)",
     "url": "https://www.incometax.gov.in/iec/foportal/",
     "note": "",
@@ -686,6 +728,12 @@
     "url": "https://www.levels.fyi/",
     "note": "real salary data by company and level, including India",
     "lesson": "salary-and-offer-negotiation"
+   },
+   {
+    "title": "Understanding compensation (Tech Interview Handbook)",
+    "url": "https://www.techinterviewhandbook.org/understanding-compensation/",
+    "note": "base, bonus, equity and how they change with level",
+    "lesson": "comparing-offers-benefits-and-red-flags"
    }
   ],
   "cn": [

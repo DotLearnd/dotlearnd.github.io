@@ -90,6 +90,15 @@
        "minutes": 16,
        "quiz": 7,
        "diagrams": 1
+      },
+      {
+       "slug": "agent-security-and-prompt-injection",
+       "title": "Agent security and prompt injection",
+       "summary": "Why agents that read untrusted text and hold tools are a new security problem - direct and indirect prompt injection, the lethal combination of private data, untrusted content and outbound actions, tool permissions, sandboxing, human approval, output handling and the OWASP Top 10 for LLM applications.",
+       "level": "advanced",
+       "minutes": 17,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     }
@@ -119,6 +128,15 @@
        "minutes": 15,
        "quiz": 8,
        "diagrams": 1
+      },
+      {
+       "slug": "sampling-and-confidence-intervals",
+       "title": "Sampling, standard error and confidence intervals",
+       "summary": "How to reason from a sample to a population - sampling methods and bias, the central limit theorem, standard error, confidence intervals for means and proportions with worked numbers, how big a sample needs to be, and the interpretation mistakes interviewers listen for.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -143,6 +161,15 @@
        "minutes": 16,
        "quiz": 8,
        "diagrams": 1
+      },
+      {
+       "slug": "python-pandas-for-analysis",
+       "title": "Python and pandas for analysis",
+       "summary": "The pandas you need for analyst take-home tasks and live rounds - loading and inspecting data, selecting and filtering, cleaning types and missing values, groupby and aggregation, merges, pivots, dates and time series, window calculations, and how each maps to the SQL you already know.",
+       "level": "beginner",
+       "minutes": 17,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -166,6 +193,15 @@
        "level": "beginner",
        "minutes": 14,
        "quiz": 8,
+       "diagrams": 1
+      },
+      {
+       "slug": "analytics-case-interviews",
+       "title": "Analytics case interviews",
+       "summary": "How to handle the open-ended analyst round - \"metric X dropped 10%, why?\", \"how would you measure feature Y?\", \"should we launch?\" - with a repeatable structure, the HEART and funnel frameworks, segmentation, sanity checks for data problems, and how to present a recommendation.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
        "diagrams": 1
       }
      ]
@@ -229,6 +265,15 @@
        "minutes": 12,
        "quiz": 8,
        "diagrams": 0
+      },
+      {
+       "slug": "clocks-calendars-and-mensuration",
+       "title": "Clocks, calendars and mensuration",
+       "summary": "Three topics that appear in almost every placement and online assessment - clock angles and when the hands meet, the odd-days method for finding the day of any date, repeating calendars, and the area and volume formulas for 2D and 3D shapes - with worked examples and shortcuts.",
+       "level": "beginner",
+       "minutes": 15,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -253,6 +298,15 @@
        "minutes": 13,
        "quiz": 8,
        "diagrams": 1
+      },
+      {
+       "slug": "critical-reasoning-and-puzzles",
+       "title": "Critical reasoning and logic puzzles",
+       "summary": "The verbal-logic questions that fill the reasoning sections of placement tests - statement and assumption, statement and conclusion, course of action, cause and effect, strong and weak arguments, analogies and classification - plus truth-teller, ordering and grid puzzles with a method for each.",
+       "level": "intermediate",
+       "minutes": 15,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     }
@@ -419,6 +473,15 @@
        "minutes": 13,
        "quiz": 7,
        "diagrams": 2
+      },
+      {
+       "slug": "culture-fit-and-values-interviews",
+       "title": "Culture fit and values interviews",
+       "summary": "How to handle the rounds that judge whether you fit how a company works - \"why us\", \"why are you leaving\", values questions like Googleyness or Atlassian's values, the hiring manager round and the bar raiser - with research steps, answer patterns, honest ways to talk about gaps and setbacks, and questions to ask back.",
+       "level": "intermediate",
+       "minutes": 15,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -441,6 +504,15 @@
        "summary": "How to read a CTC breakdown, what fixed pay, variable pay, joining bonus, ESOPs/RSUs, PF, gratuity and insurance really mean, how to compare two offers, and how to negotiate politely in writing and on calls.",
        "level": "beginner",
        "minutes": 15,
+       "quiz": 7,
+       "diagrams": 0
+      },
+      {
+       "slug": "comparing-offers-benefits-and-red-flags",
+       "title": "Comparing offers - benefits, equity and red flags",
+       "summary": "How to compare two job offers properly once the salary is known - provident fund, gratuity, health and term insurance, leave and notice period, ESOPs and RSUs with vesting and cliffs, how to check a company's health, and the warning signs that an employer may not look after you.",
+       "level": "intermediate",
+       "minutes": 16,
        "quiz": 7,
        "diagrams": 0
       }

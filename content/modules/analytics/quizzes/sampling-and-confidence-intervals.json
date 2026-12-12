@@ -1,0 +1,79 @@
+[
+  {
+    "q": "A sample of 400 orders has mean 52 and standard deviation 20. What is the standard error of the mean?",
+    "options": [
+      "20",
+      "5",
+      "1",
+      "0.05"
+    ],
+    "answer": 2,
+    "why": "SE = s / √n = 20 / 20 = 1."
+  },
+  {
+    "q": "To halve the standard error, how must the sample size change?",
+    "options": [
+      "Double it",
+      "Multiply it by four",
+      "Halve it",
+      "Add 30"
+    ],
+    "answer": 1,
+    "why": "SE scales with 1/√n."
+  },
+  {
+    "q": "What does the central limit theorem say?",
+    "options": [
+      "Sample means are roughly normal around the true mean for large enough n, whatever the data's shape",
+      "All data is normally distributed",
+      "Bigger samples remove bias",
+      "The median equals the mean"
+    ],
+    "answer": 0,
+    "why": "That's why normal-based intervals work for skewed data like order values."
+  },
+  {
+    "q": "You survey only users who opened the app this week to measure satisfaction. What is the main problem?",
+    "options": [
+      "The sample is too small",
+      "Standard error is too large",
+      "Rounding errors",
+      "Selection bias: churned and inactive users are missing"
+    ],
+    "answer": 3,
+    "why": "More of the same users won't fix it."
+  },
+  {
+    "q": "Which statement correctly interprets a 95% confidence interval?",
+    "options": [
+      "95% of individual values lie inside it",
+      "The true value has a 95% chance of being in this exact interval",
+      "About 95% of intervals built this way would contain the true value",
+      "The result is 95% important"
+    ],
+    "answer": 2,
+    "why": "The 95% describes the method's hit rate across repeated samples."
+  },
+  {
+    "q": "About how many respondents give a ±3 point margin at 95% confidence for a proportion?",
+    "options": [
+      "1,068",
+      "300",
+      "10,000",
+      "Depends mainly on the population size"
+    ],
+    "answer": 0,
+    "why": "1.96² × 0.25 / 0.03² ≈ 1,067.1, rounded up."
+  },
+  {
+    "q": "How do you get a confidence interval for the 90th percentile of latency?",
+    "options": [
+      "Use 1.96 × SD",
+      "It is impossible",
+      "Bootstrap: resample, recompute, take percentiles of the results",
+      "Use the median instead"
+    ],
+    "answer": 2,
+    "why": "The bootstrap works for statistics without a simple formula."
+  }
+]

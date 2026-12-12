@@ -23,7 +23,8 @@
       "blurb": "Measuring quality, watching what agents do, and keeping them safe, cheap and fast.",
       "articles": [
         "evals-observability-and-safety",
-        "cost-latency-and-reliability"
+        "cost-latency-and-reliability",
+        "agent-security-and-prompt-injection"
       ]
     }
   ]

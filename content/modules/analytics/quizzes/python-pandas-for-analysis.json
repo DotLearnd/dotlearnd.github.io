@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Which pandas call matches SQL's GROUP BY city with SUM(amount)?",
+    "options": [
+      "df.pivot('city')",
+      "df.groupby('city')['amount'].sum()",
+      "df.sort_values('city')",
+      "df.merge('city')"
+    ],
+    "answer": 1,
+    "why": "groupby plus an aggregation is the direct equivalent."
+  },
+  {
+    "q": "After a left merge, total revenue went up. What is the most likely cause?",
+    "options": [
+      "Duplicate keys in the right table multiplied rows",
+      "Left merges drop rows",
+      "NaN values add revenue",
+      "pandas rounds up"
+    ],
+    "answer": 0,
+    "why": "Use validate='many_to_one' and compare row counts before and after."
+  },
+  {
+    "q": "How do you write 'city is Pune and amount over 500' as a filter?",
+    "options": [
+      "df[df.city == 'Pune' and df.amount > 500]",
+      "df.filter(city='Pune', amount=500)",
+      "df[(df.city == 'Pune') & (df.amount > 500)]",
+      "df.where('Pune', 500)"
+    ],
+    "answer": 2,
+    "why": "Use & with parentheses; Python's and doesn't work element-wise."
+  },
+  {
+    "q": "What does groupby(...).transform('sum') return?",
+    "options": [
+      "One row per group",
+      "A pivot table",
+      "A sorted frame",
+      "A value for each original row, aligned to it"
+    ],
+    "answer": 3,
+    "why": "Like a window function, it lets you compute each row's share of its group."
+  },
+  {
+    "q": "Which pandas operation matches SQL's LAG(amount) per user?",
+    "options": [
+      "groupby('user_id')['amount'].shift(1)",
+      "groupby('user_id')['amount'].rank()",
+      "df['amount'].diff(-1)",
+      "df.lag('amount')"
+    ],
+    "answer": 0,
+    "why": "Sort by user and time first."
+  },
+  {
+    "q": "Why use resample('D') instead of grouping on a date column?",
+    "options": [
+      "It's the only way to sum",
+      "resample also creates empty days, so gaps show as zero rows",
+      "It removes time zones",
+      "It's required for parquet files"
+    ],
+    "answer": 1,
+    "why": "Missing days matter for moving averages and charts."
+  },
+  {
+    "q": "A numeric column shows dtype object in info(). What should you do?",
+    "options": [
+      "Ignore it",
+      "Drop the column",
+      "Convert with pd.to_numeric(..., errors='coerce') and check the values that became NaN",
+      "Sort it"
+    ],
+    "answer": 2,
+    "why": "Text values like '1,200' or 'N/A' stopped pandas reading it as a number."
+  }
+]

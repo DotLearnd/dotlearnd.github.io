@@ -1,0 +1,79 @@
+[
+  {
+    "q": "What is the usual gratuity formula?",
+    "options": [
+      "Basic × 12",
+      "15 × last monthly basic × years of service / 26",
+      "CTC / 12",
+      "Years × 1 lakh"
+    ],
+    "answer": 1,
+    "why": "With basic ₹40,000 and 6 years, that is about ₹1,38,462."
+  },
+  {
+    "q": "How can you check that your employer is actually depositing PF?",
+    "options": [
+      "Ask HR once at joining",
+      "Check your payslip only",
+      "Look at your UAN passbook on the EPFO portal",
+      "It can't be checked"
+    ],
+    "answer": 2,
+    "why": "Payslips show deductions; the passbook shows deposits."
+  },
+  {
+    "q": "What is a one-year vesting cliff?",
+    "options": [
+      "Nothing vests if you leave before one year",
+      "Options expire after one year",
+      "You must buy shares in year one",
+      "Salary is frozen for a year"
+    ],
+    "answer": 0,
+    "why": "After the cliff, a chunk vests and the rest usually vests monthly or quarterly."
+  },
+  {
+    "q": "When comparing offers, how should you value early-stage startup ESOPs?",
+    "options": [
+      "At the number of options times the latest valuation",
+      "At double their face value",
+      "The same as RSUs",
+      "At roughly zero, treating any payout as a bonus"
+    ],
+    "answer": 3,
+    "why": "They need growth and a way to sell, which many startups never reach."
+  },
+  {
+    "q": "Which insurance detail matters most for many families?",
+    "options": [
+      "The insurer's logo",
+      "Whether parents and dependants are covered, plus room-rent limits and co-pay",
+      "The policy number",
+      "The renewal month"
+    ],
+    "answer": 1,
+    "why": "These decide how much of a hospital bill you actually pay."
+  },
+  {
+    "q": "Which is a red flag in a full-time offer?",
+    "options": [
+      "A 30-day notice period",
+      "A one-year vesting cliff",
+      "No PF registration and no health insurance",
+      "A written offer letter"
+    ],
+    "answer": 2,
+    "why": "Missing statutory benefits often signals deeper problems."
+  },
+  {
+    "q": "Gratuity appears inside your CTC. How should you treat it when comparing first-year pay?",
+    "options": [
+      "Subtract it, since you only receive it if you stay long enough",
+      "Count it as monthly salary",
+      "Double it",
+      "Ignore CTC entirely"
+    ],
+    "answer": 0,
+    "why": "It isn't cash you get in year one."
+  }
+]

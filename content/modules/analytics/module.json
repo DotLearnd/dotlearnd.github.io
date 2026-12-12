@@ -1,7 +1,31 @@
 {
   "sections": [
-    { "title": "Statistics foundations", "blurb": "Summarising data and reasoning about uncertainty with probability.", "articles": ["descriptive-statistics", "probability-and-distributions"] },
-    { "title": "Experiments and SQL", "blurb": "Running A/B tests correctly and answering product questions with SQL.", "articles": ["hypothesis-testing-and-ab-tests", "sql-for-analysis"] },
-    { "title": "Product and communication", "blurb": "Choosing and diagnosing metrics, then presenting what the data says.", "articles": ["metrics-and-product-sense", "data-visualisation-and-storytelling"] }
+    {
+      "title": "Statistics foundations",
+      "blurb": "Summarising data and reasoning about uncertainty with probability.",
+      "articles": [
+        "descriptive-statistics",
+        "probability-and-distributions",
+        "sampling-and-confidence-intervals"
+      ]
+    },
+    {
+      "title": "Experiments and SQL",
+      "blurb": "Running A/B tests correctly and answering product questions with SQL.",
+      "articles": [
+        "hypothesis-testing-and-ab-tests",
+        "sql-for-analysis",
+        "python-pandas-for-analysis"
+      ]
+    },
+    {
+      "title": "Product and communication",
+      "blurb": "Choosing and diagnosing metrics, then presenting what the data says.",
+      "articles": [
+        "metrics-and-product-sense",
+        "data-visualisation-and-storytelling",
+        "analytics-case-interviews"
+      ]
+    }
   ]
 }

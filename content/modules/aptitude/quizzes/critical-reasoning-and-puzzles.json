@@ -1,0 +1,79 @@
+[
+  {
+    "q": "How do you test whether an assumption is implicit?",
+    "options": [
+      "Check if it is popular",
+      "Negate it and see if the statement becomes pointless",
+      "Check if it uses the word 'all'",
+      "Pick the longest option"
+    ],
+    "answer": 1,
+    "why": "An implicit assumption is needed for the statement to make sense."
+  },
+  {
+    "q": "'All students above 90% get a scholarship. Riya scored 94%.' Which conclusion follows?",
+    "options": [
+      "Riya is the topper",
+      "Riya will not get a scholarship",
+      "Riya will receive a scholarship",
+      "Scholarships are too easy"
+    ],
+    "answer": 2,
+    "why": "It follows directly and definitely from the statement."
+  },
+  {
+    "q": "Patients wait six hours at a hospital. Which course of action is acceptable?",
+    "options": [
+      "Study the causes and add staff in busy shifts",
+      "Shut down the hospital",
+      "Arrest the doctors",
+      "Ban patients from visiting"
+    ],
+    "answer": 0,
+    "why": "Practical, moderate steps that address the problem are accepted."
+  },
+  {
+    "q": "'Onion prices rose' and 'heavy rains damaged onion crops'. What is the relationship?",
+    "options": [
+      "Both are independent",
+      "The price rise caused the rains",
+      "Both are effects of a common cause",
+      "The rains are the cause and the price rise the effect"
+    ],
+    "answer": 3,
+    "why": "Crop damage reduces supply, which raises prices."
+  },
+  {
+    "q": "Doctor : Hospital :: Teacher : ?",
+    "options": [
+      "Student",
+      "School",
+      "Book",
+      "Exam"
+    ],
+    "answer": 1,
+    "why": "The relationship is person and workplace."
+  },
+  {
+    "q": "A knight always tells the truth and a knave always lies. A says 'We are both knaves.' What is B?",
+    "options": [
+      "A knave",
+      "Cannot be determined",
+      "A knight",
+      "Both A and B are knights"
+    ],
+    "answer": 2,
+    "why": "A must be a knave, so the statement is false and B is a knight."
+  },
+  {
+    "q": "Which argument is strong on 'Should exams be replaced by continuous assessment?'",
+    "options": [
+      "Yes, it measures learning over the whole year",
+      "No, exams have always existed",
+      "Yes, students hate exams",
+      "No, my cousin liked exams"
+    ],
+    "answer": 0,
+    "why": "Strong arguments are relevant and reasoned, not tradition, feelings or single examples."
+  }
+]

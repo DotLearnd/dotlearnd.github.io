@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Orders fell 10% last week. What should you do before looking for business causes?",
+    "options": [
+      "Build a machine learning model",
+      "Check the metric definition, normal variation and whether tracking or pipelines broke",
+      "Email the CEO",
+      "Increase marketing spend"
+    ],
+    "answer": 1,
+    "why": "Many 'drops' are logging bugs or late data."
+  },
+  {
+    "q": "The drop appears only on Android app version 8.4. What does that suggest?",
+    "options": [
+      "A competitor sale",
+      "Seasonality",
+      "A bug introduced in that release",
+      "A pricing change for all users"
+    ],
+    "answer": 2,
+    "why": "One narrow segment points to something specific to that segment."
+  },
+  {
+    "q": "Which decomposition of revenue is most useful in a case?",
+    "options": [
+      "Visitors × conversion rate × average order value",
+      "Revenue = profit − cost",
+      "Revenue = DAU / MAU",
+      "Revenue = churn × CAC"
+    ],
+    "answer": 0,
+    "why": "Find which factor moved, then segment it."
+  },
+  {
+    "q": "What does the H in Google's HEART framework stand for?",
+    "options": [
+      "Hits",
+      "Health",
+      "Hours",
+      "Happiness"
+    ],
+    "answer": 3,
+    "why": "Happiness, Engagement, Adoption, Retention, Task success."
+  },
+  {
+    "q": "Conversion is +2% and AOV is −1%. Roughly what happens to revenue per visitor?",
+    "options": [
+      "It falls 1%",
+      "It rises about 1%",
+      "It rises 3%",
+      "It is unchanged"
+    ],
+    "answer": 1,
+    "why": "1.02 × 0.99 ≈ 1.0098."
+  },
+  {
+    "q": "What is a guardrail metric?",
+    "options": [
+      "The main metric to improve",
+      "A metric only for executives",
+      "A metric that must not get worse while you optimise another",
+      "A data quality check"
+    ],
+    "answer": 2,
+    "why": "For example latency or refunds during a conversion test."
+  },
+  {
+    "q": "All segments dropped by about the same amount. What does that point to?",
+    "options": [
+      "Something global: seasonality, an external event or a global data issue",
+      "A bug in one app version",
+      "A single city's outage",
+      "A change to one traffic source"
+    ],
+    "answer": 0,
+    "why": "Uniform drops rarely come from one narrow cause."
+  }
+]

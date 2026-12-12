@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Which 'why this company' answer is strongest?",
+    "options": [
+      "It's a great company with good growth",
+      "I need a job soon",
+      "A specific product or problem of theirs, linked to your experience and what you want next",
+      "My friend works there"
+    ],
+    "answer": 2,
+    "why": "Specific, connected and forward-looking beats generic praise."
+  },
+  {
+    "q": "How should you explain leaving a job with a difficult manager?",
+    "options": [
+      "Describe the manager's faults in detail",
+      "Be honest and brief, focus on what you want next, and avoid criticism",
+      "Avoid answering",
+      "Say you were fired for no reason"
+    ],
+    "answer": 1,
+    "why": "Criticising past employers is one of the biggest red flags."
+  },
+  {
+    "q": "What makes a good answer to 'What is your biggest weakness?'",
+    "options": [
+      "A real work weakness, what you are doing about it and evidence of progress",
+      "Saying you work too hard",
+      "Saying you have none",
+      "A personal secret"
+    ],
+    "answer": 0,
+    "why": "They test self-awareness and growth, not perfection."
+  },
+  {
+    "q": "What is Amazon's bar raiser?",
+    "options": [
+      "The recruiter who negotiates salary",
+      "The hiring manager",
+      "A coding test",
+      "A trained interviewer from outside the team who can veto a hire"
+    ],
+    "answer": 3,
+    "why": "Their job is to keep the hiring bar high."
+  },
+  {
+    "q": "In a values round, how should most stories use pronouns?",
+    "options": [
+      "Mostly 'we'",
+      "Mostly 'I' for your own actions",
+      "Mostly 'they'",
+      "Avoid pronouns"
+    ],
+    "answer": 1,
+    "why": "Interviewers need to know what you personally did."
+  },
+  {
+    "q": "How should you mention a career gap?",
+    "options": [
+      "Hide it on the resume",
+      "Give every private detail",
+      "One sentence on what happened, one on how you stayed current, then move on",
+      "Apologise repeatedly"
+    ],
+    "answer": 2,
+    "why": "You don't owe private details; show you stayed ready."
+  },
+  {
+    "q": "Which question is best to ask at the end of an interview?",
+    "options": [
+      "What does success look like for this role after six months?",
+      "What does your company do?",
+      "How many leaves do I get?",
+      "Did I pass?"
+    ],
+    "answer": 0,
+    "why": "It shows you're thinking about doing the job well and helps you decide."
+  }
+]
