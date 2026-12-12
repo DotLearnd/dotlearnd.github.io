@@ -11,7 +11,8 @@ export function handles() {
 export const NAME_A = 'E2E Alpha';
 export const NAME_B = 'E2E Bravo';
 /** A's local progress before sign-up (moves to the account) and B's progress. */
-export const KEY_A = 'a:two-pointers';
+// A lesson from the newest batch, so ACC-01 also checks that the latest points SQL file was applied.
+export const KEY_A = 'a:testing/security-and-accessibility-testing';
 export const KEY_B = 'a:how-to-think-like-a-programmer';
 
 /** B: created through the API, public, 10 points from one read article and a 1-day streak.
