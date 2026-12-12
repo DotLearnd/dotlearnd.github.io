@@ -3,12 +3,20 @@
     {
       "title": "Foundations",
       "blurb": "What GTM engineers own, the go-to-market funnel, and the CRM data everything runs on.",
-      "articles": ["what-gtm-engineers-do", "crm-data-and-apis"]
+      "articles": [
+        "what-gtm-engineers-do",
+        "crm-data-and-apis",
+        "revops-metrics-and-funnel-analytics"
+      ]
     },
     {
       "title": "Automation",
       "blurb": "Enrichment, scoring and routing pipelines, and AI-assisted outreach you can measure.",
-      "articles": ["enrichment-scoring-and-routing", "ai-outreach-and-measurement"]
+      "articles": [
+        "enrichment-scoring-and-routing",
+        "ai-outreach-and-measurement",
+        "workflow-automation-with-n8n-and-agents"
+      ]
     }
   ]
 }

@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Which success criterion is strongest?",
+    "options": [
+      "Improve forecasting with AI",
+      "Reduce stock-outs on the top 200 products by 15% versus last year in 40 stores over 8 weeks",
+      "Make planners happier",
+      "Use the latest model"
+    ],
+    "answer": 1,
+    "why": "It names the metric, baseline, target, scope and time window."
+  },
+  {
+    "q": "Why measure a baseline in week one?",
+    "options": [
+      "To prove improvement later using the same method",
+      "To delay the build",
+      "Because security requires it",
+      "To choose a model"
+    ],
+    "answer": 0,
+    "why": "You need a 'before' measured the same way as the 'after'."
+  },
+  {
+    "q": "What is the point of a thin end-to-end slice?",
+    "options": [
+      "To impress the sponsor with a perfect model",
+      "To avoid talking to users",
+      "To surface data, access and workflow problems early",
+      "To finish the pilot faster by skipping tests"
+    ],
+    "answer": 2,
+    "why": "A real path from input to decision exposes the hard problems while there is time to fix them."
+  },
+  {
+    "q": "The success metric is flat at the pilot's midpoint. What should you do?",
+    "options": [
+      "Change how the metric is measured",
+      "Wait for the final review",
+      "Stop sending updates",
+      "Tell the sponsor now and propose a change"
+    ],
+    "answer": 3,
+    "why": "Raising problems early keeps trust and leaves time to adjust."
+  },
+  {
+    "q": "Which twelve-factor principle keeps secrets out of code?",
+    "options": [
+      "Store config in the environment",
+      "Treat logs as event streams",
+      "Keep processes disposable",
+      "Separate build and run"
+    ],
+    "answer": 0,
+    "why": "Config in the environment lets each deployment differ without code changes."
+  },
+  {
+    "q": "Why add adoption criteria to a pilot?",
+    "options": [
+      "Adoption is easier to fake",
+      "Security teams require them",
+      "A tool nobody uses delivers no value",
+      "They replace accuracy metrics"
+    ],
+    "answer": 2,
+    "why": "Business value depends on people actually using the output in their work."
+  },
+  {
+    "q": "Which step belongs in moving a pilot to production?",
+    "options": [
+      "Keep the manual exports",
+      "Rely on one FDE being on call",
+      "Skip documentation",
+      "Replace manual steps with automated, monitored jobs"
+    ],
+    "answer": 3,
+    "why": "Production needs repeatable jobs, monitoring, docs and clear owners."
+  }
+]

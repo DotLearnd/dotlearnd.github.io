@@ -1,0 +1,79 @@
+[
+  {
+    "q": "TypeScript's type system is mainly...",
+    "options": [
+      "Nominal: types must be declared by name",
+      "Structural: compatible shapes are compatible types",
+      "Checked at runtime in the browser",
+      "Only for classes"
+    ],
+    "answer": 1,
+    "why": "Any object with the right properties fits the type, whatever it is called."
+  },
+  {
+    "q": "Which type is safest for the result of JSON.parse on server data?",
+    "options": [
+      "any",
+      "object",
+      "never",
+      "unknown"
+    ],
+    "answer": 3,
+    "why": "unknown forces you to narrow or validate before using the value."
+  },
+  {
+    "q": "What does a discriminated union give you for loading state?",
+    "options": [
+      "Faster rendering",
+      "Runtime validation",
+      "Impossible states become unrepresentable and switches narrow by tag",
+      "Automatic API calls"
+    ],
+    "answer": 2,
+    "why": "A shared literal tag lets TypeScript know which fields exist in each branch."
+  },
+  {
+    "q": "What happens to TypeScript types when the code runs in the browser?",
+    "options": [
+      "They are erased",
+      "They are checked on every function call",
+      "They become JavaScript classes",
+      "They are sent to the server"
+    ],
+    "answer": 0,
+    "why": "Types exist only at compile time, so external data still needs runtime checks."
+  },
+  {
+    "q": "Which utility type makes every property optional?",
+    "options": [
+      "Required<T>",
+      "Readonly<T>",
+      "Pick<T, K>",
+      "Partial<T>"
+    ],
+    "answer": 3,
+    "why": "Partial is handy for update payloads where any field may change."
+  },
+  {
+    "q": "How do you make a switch on a union exhaustive?",
+    "options": [
+      "Add a default that returns null",
+      "Pass the value to a function taking never in the default branch",
+      "Use an any cast",
+      "Use if statements instead"
+    ],
+    "answer": 1,
+    "why": "If a case is missing, the value is not never and compilation fails."
+  },
+  {
+    "q": "What does strictNullChecks do?",
+    "options": [
+      "Removes null from JavaScript",
+      "Makes all properties required",
+      "Forces you to handle null and undefined explicitly",
+      "Disables optional chaining"
+    ],
+    "answer": 2,
+    "why": "It stops null and undefined silently fitting every type."
+  }
+]

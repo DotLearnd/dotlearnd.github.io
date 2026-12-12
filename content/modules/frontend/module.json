@@ -15,7 +15,8 @@
       "blurb": "React from rendering to hooks, then making pages fast and usable by everyone.",
       "articles": [
         "react-fundamentals-and-hooks",
-        "web-performance-and-accessibility"
+        "web-performance-and-accessibility",
+        "typescript-for-frontend"
       ]
     },
     {
@@ -23,7 +24,8 @@
       "blurb": "How to approach a frontend system design interview, with two worked designs.",
       "articles": [
         "frontend-system-design",
-        "frontend-machine-coding-round"
+        "frontend-machine-coding-round",
+        "frontend-security"
       ]
     }
   ]

@@ -1,0 +1,79 @@
+[
+  {
+    "q": "What is the main purpose of a 'playback' after a discovery call?",
+    "options": [
+      "To record the meeting for legal reasons",
+      "To confirm in writing that you understood the real problem",
+      "To send the customer your price list",
+      "To show the customer your code"
+    ],
+    "answer": 1,
+    "why": "Writing the problem back catches misunderstandings while they are cheap to fix."
+  },
+  {
+    "q": "Which line belongs at the top of a weekly status update?",
+    "options": [
+      "The libraries you upgraded",
+      "A long story of how you fixed a bug",
+      "Where the project stands, what is at risk and what you need",
+      "Your plans for next quarter"
+    ],
+    "answer": 2,
+    "why": "Busy readers need status, risk and asks first; detail can be linked."
+  },
+  {
+    "q": "A customer asks for an out-of-scope feature. What is the best first response?",
+    "options": [
+      "Agree and add it quietly",
+      "Refuse firmly",
+      "Escalate to your manager without replying",
+      "Acknowledge it, name the trade-off and offer options"
+    ],
+    "answer": 3,
+    "why": "'Yes, and here is the trade-off' keeps trust and lets the owner decide."
+  },
+  {
+    "q": "Which stakeholder usually controls data access and network approvals?",
+    "options": [
+      "The customer's IT and security team",
+      "The executive sponsor",
+      "Your sales team",
+      "The end users"
+    ],
+    "answer": 0,
+    "why": "Many deployments stall on access, so involve IT and security early."
+  },
+  {
+    "q": "A data feed broke and a dashboard is wrong. What should you do first?",
+    "options": [
+      "Wait until you have a full root cause",
+      "Acknowledge quickly with a time for the next update",
+      "Blame the customer's data team",
+      "Delete the dashboard"
+    ],
+    "answer": 1,
+    "why": "A quick acknowledgement calms people more than silence followed by a perfect fix."
+  },
+  {
+    "q": "Which piece of field feedback is most likely to get acted on?",
+    "options": [
+      "'Customer X hates the export'",
+      "'Please fix everything'",
+      "A note with the user goal, an example, how often it happens and what it costs",
+      "A screenshot with no explanation"
+    ],
+    "answer": 2,
+    "why": "Structured evidence lets the product team weigh the problem against others."
+  },
+  {
+    "q": "How should you explain a model to an executive?",
+    "options": [
+      "List the model architectures used",
+      "Avoid mentioning any limits",
+      "Show the training code",
+      "Start with the outcome, use their nouns, and be honest about accuracy and limits"
+    ],
+    "answer": 3,
+    "why": "Outcome first, in their vocabulary, with honest uncertainty, is what lets them decide."
+  }
+]

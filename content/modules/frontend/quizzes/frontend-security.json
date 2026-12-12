@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Which line is safe for showing a user's comment?",
+    "options": [
+      "el.innerHTML = comment",
+      "el.textContent = comment",
+      "eval(comment)",
+      "document.write(comment)"
+    ],
+    "answer": 1,
+    "why": "textContent treats the value as text, never as HTML."
+  },
+  {
+    "q": "How can a React app still get XSS?",
+    "options": [
+      "Using {value} in JSX",
+      "Using useState",
+      "Using dangerouslySetInnerHTML with user input",
+      "Using props"
+    ],
+    "answer": 2,
+    "why": "That opt-out renders raw HTML, so unsanitised input can run script."
+  },
+  {
+    "q": "What is the safest way to roll out a new CSP?",
+    "options": [
+      "Start with Content-Security-Policy-Report-Only",
+      "Enforce it on all pages at once",
+      "Add 'unsafe-inline' everywhere",
+      "Put it in a meta tag only"
+    ],
+    "answer": 0,
+    "why": "Report-only mode shows what would break before you enforce."
+  },
+  {
+    "q": "Which cookie setting helps most against CSRF?",
+    "options": [
+      "Max-Age",
+      "Domain",
+      "Path",
+      "SameSite"
+    ],
+    "answer": 3,
+    "why": "SameSite stops the browser attaching the cookie to most cross-site requests."
+  },
+  {
+    "q": "What is the main risk of keeping tokens in localStorage?",
+    "options": [
+      "They expire too fast",
+      "Any script in the page, including injected script, can read them",
+      "They are sent on every request",
+      "They cannot be cleared"
+    ],
+    "answer": 1,
+    "why": "XSS can read localStorage, so a stolen token works elsewhere."
+  },
+  {
+    "q": "Does a strict CORS policy stop attackers calling your API with curl?",
+    "options": [
+      "Yes, CORS blocks all non-browser clients",
+      "Yes, if you use HTTPS",
+      "No, CORS only controls what browsers let scripts read",
+      "Only for POST requests"
+    ],
+    "answer": 2,
+    "why": "The server must still authenticate and authorise every request."
+  },
+  {
+    "q": "Which header setting prevents clickjacking?",
+    "options": [
+      "CSP frame-ancestors 'none'",
+      "X-Content-Type-Options: nosniff",
+      "Strict-Transport-Security",
+      "Cache-Control: no-store"
+    ],
+    "answer": 0,
+    "why": "It stops other sites embedding your page in a frame."
+  }
+]

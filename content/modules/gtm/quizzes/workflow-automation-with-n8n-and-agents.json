@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Why must you verify webhook signatures?",
+    "options": [
+      "To make requests faster",
+      "Because anyone on the internet can send a fake event to your URL",
+      "To reduce API costs",
+      "Because JSON is unsafe"
+    ],
+    "answer": 1,
+    "why": "Only a valid signature proves the event came from the provider."
+  },
+  {
+    "q": "Which detail matters when computing a webhook HMAC?",
+    "options": [
+      "Use the raw request body exactly as received",
+      "Re-serialise the JSON first",
+      "Lowercase the body",
+      "Strip whitespace"
+    ],
+    "answer": 0,
+    "why": "Any byte change breaks the signature, so sign and verify the raw body."
+  },
+  {
+    "q": "What makes a webhook handler idempotent?",
+    "options": [
+      "Processing events in parallel",
+      "Retrying every error",
+      "Logging every event",
+      "Recording event ids and skipping ones already handled"
+    ],
+    "answer": 3,
+    "why": "Providers retry, so the same event can arrive more than once."
+  },
+  {
+    "q": "Which error should you retry with backoff?",
+    "options": [
+      "400 Bad Request",
+      "401 Unauthorized",
+      "429 Too Many Requests",
+      "404 Not Found"
+    ],
+    "answer": 2,
+    "why": "429 and 5xx errors are temporary; client errors are not fixed by retrying."
+  },
+  {
+    "q": "When is code usually better than a workflow tool?",
+    "options": [
+      "For complex, high-volume logic that needs tests and review",
+      "For a two-step Slack alert",
+      "When non-engineers must edit the flow",
+      "When you need it running in ten minutes"
+    ],
+    "answer": 0,
+    "why": "Code gives version control, tests and precise control over retries."
+  },
+  {
+    "q": "An LLM classifies inbound emails. What is the safest way to use its output?",
+    "options": [
+      "Trust it fully",
+      "Let it send replies automatically",
+      "Validate it against an allowed set and fall back when it is invalid",
+      "Use it to delete spam records directly"
+    ],
+    "answer": 2,
+    "why": "Model output is useful but unreliable, and inputs can contain injected instructions."
+  },
+  {
+    "q": "Which alert catches an automation that silently stopped?",
+    "options": [
+      "CPU usage above 90%",
+      "Disk space low",
+      "A new version available",
+      "Volume of processed events dropping to zero"
+    ],
+    "answer": 3,
+    "why": "Expired tokens often cause silence, not errors, so watch volume too."
+  }
+]

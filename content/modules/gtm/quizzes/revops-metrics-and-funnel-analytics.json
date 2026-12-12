@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Customers paying 100,000 a month now pay 112,000 after upgrades, downgrades and cancels. What is NRR?",
+    "options": [
+      "88%",
+      "100%",
+      "112%",
+      "92%"
+    ],
+    "answer": 2,
+    "why": "NRR is current revenue from the same cohort divided by its starting revenue."
+  },
+  {
+    "q": "Which metric can never exceed 100%?",
+    "options": [
+      "Gross revenue retention",
+      "Net revenue retention",
+      "Pipeline coverage",
+      "Sales velocity"
+    ],
+    "answer": 0,
+    "why": "GRR counts downgrades and churn but no expansion."
+  },
+  {
+    "q": "CAC is 6,000, monthly revenue 1,000, gross margin 80%. What is CAC payback?",
+    "options": [
+      "6 months",
+      "7.5 months",
+      "4.8 months",
+      "12 months"
+    ],
+    "answer": 1,
+    "why": "6,000 / (1,000 x 0.8) = 7.5 months."
+  },
+  {
+    "q": "Why use nullif in a conversion-rate query?",
+    "options": [
+      "To remove duplicates",
+      "To speed up the query",
+      "To round the result",
+      "To avoid dividing by zero"
+    ],
+    "answer": 3,
+    "why": "nullif returns null when the denominator is zero, so the query does not fail."
+  },
+  {
+    "q": "What does pipeline coverage compare?",
+    "options": [
+      "Won deals to lost deals",
+      "Open pipeline to the sales target for the period",
+      "Leads to MQLs",
+      "CAC to LTV"
+    ],
+    "answer": 1,
+    "why": "Coverage shows whether there is enough pipeline to hit the target."
+  },
+  {
+    "q": "Why is last-touch attribution often misleading?",
+    "options": [
+      "It over-credits channels close to the decision, like branded search",
+      "It is too hard to compute",
+      "It ignores the final touch",
+      "It needs machine learning"
+    ],
+    "answer": 0,
+    "why": "Earlier touches that created demand get no credit."
+  },
+  {
+    "q": "MQL-to-SQL conversion fell sharply. What should you check first?",
+    "options": [
+      "Fire the sales team",
+      "Change the attribution model",
+      "Data issues such as definitions, duplicates and pipeline changes",
+      "Raise prices"
+    ],
+    "answer": 2,
+    "why": "Sharp moves are often data problems before they are business changes."
+  }
+]

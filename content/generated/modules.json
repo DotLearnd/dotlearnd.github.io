@@ -993,6 +993,15 @@
        "minutes": 13,
        "quiz": 6,
        "diagrams": 0
+      },
+      {
+       "slug": "stakeholder-communication-for-fdes",
+       "title": "Stakeholder communication for forward deployed engineers",
+       "summary": "How FDEs talk to customers, executives and their own product team - finding the real problem, mapping stakeholders, writing status updates people read, saying no without losing trust, handling escalations, and the communication questions interviewers ask.",
+       "level": "intermediate",
+       "minutes": 14,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -1017,6 +1026,15 @@
        "minutes": 13,
        "quiz": 6,
        "diagrams": 0
+      },
+      {
+       "slug": "running-pilots-and-proving-value",
+       "title": "Running pilots and proving value",
+       "summary": "How to scope, run and close a customer pilot - success criteria agreed up front, a baseline, a thin end-to-end slice, weekly measurement, production readiness, the handover, and how to turn a pilot into a lasting deployment.",
+       "level": "intermediate",
+       "minutes": 15,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     }
@@ -1088,6 +1106,15 @@
        "minutes": 15,
        "quiz": 8,
        "diagrams": 1
+      },
+      {
+       "slug": "typescript-for-frontend",
+       "title": "TypeScript for frontend developers",
+       "summary": "The TypeScript you need for real frontend work and interviews - structural typing, unions and narrowing, generics, utility types, typing React props and state, typing API responses safely, strict mode, and the common mistakes interviewers look for.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -1110,6 +1137,15 @@
        "summary": "How the 60-90 minute machine coding round is judged, a plan for using the time, and worked solutions for the most asked problems - debounce and throttle, an autocomplete box, infinite scroll with IntersectionObserver, and a star rating widget.",
        "level": "intermediate",
        "minutes": 18,
+       "quiz": 7,
+       "diagrams": 0
+      },
+      {
+       "slug": "frontend-security",
+       "title": "Frontend security",
+       "summary": "The security topics frontend interviews cover - XSS and how frameworks help, Content Security Policy, CSRF and SameSite cookies, where to store tokens, CORS, clickjacking, third-party scripts and dependencies, and safe handling of user content.",
+       "level": "intermediate",
+       "minutes": 16,
        "quiz": 7,
        "diagrams": 0
       }
@@ -1141,6 +1177,15 @@
        "minutes": 14,
        "quiz": 6,
        "diagrams": 0
+      },
+      {
+       "slug": "revops-metrics-and-funnel-analytics",
+       "title": "Revenue metrics and funnel analytics",
+       "summary": "The numbers GTM engineers are asked to build and explain - funnel conversion and velocity, pipeline coverage, CAC, payback, LTV, churn and net revenue retention, cohort analysis in SQL, attribution, and the dashboard and data pitfalls that make these numbers wrong.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     },
@@ -1165,6 +1210,15 @@
        "minutes": 14,
        "quiz": 7,
        "diagrams": 0
+      },
+      {
+       "slug": "workflow-automation-with-n8n-and-agents",
+       "title": "Workflow automation with n8n, webhooks and AI agents",
+       "summary": "How GTM engineers automate work across CRM, email and billing tools - triggers and webhooks, verifying signatures, idempotency and retries, rate limits, n8n-style workflows versus code, adding an LLM step safely, human review, and monitoring automations in production.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     }

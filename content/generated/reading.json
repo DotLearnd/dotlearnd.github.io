@@ -1526,6 +1526,24 @@
     "lesson": "discovery-and-scoping"
    },
    {
+    "title": "Palantir: Dev versus Delta, demystifying engineering roles",
+    "url": "https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87",
+    "note": "how a company that popularised the FDE role describes the job",
+    "lesson": "stakeholder-communication-for-fdes"
+   },
+   {
+    "title": "Tech Interview Handbook: behavioral interview questions",
+    "url": "https://www.techinterviewhandbook.org/behavioral-interview-questions/",
+    "note": "practise stories about communication and conflict",
+    "lesson": "stakeholder-communication-for-fdes"
+   },
+   {
+    "title": "Google SRE book: postmortem culture",
+    "url": "https://sre.google/sre-book/postmortem-culture/",
+    "note": "a widely used blameless format for explaining what went wrong",
+    "lesson": "stakeholder-communication-for-fdes"
+   },
+   {
     "title": "Designing Data-Intensive Applications",
     "url": "https://dataintensive.net/",
     "note": "by Martin Kleppmann, for idempotency, events and data systems",
@@ -1554,6 +1572,12 @@
     "url": "https://leetcode.com/",
     "note": "for coding practice",
     "lesson": "fde-interviews"
+   },
+   {
+    "title": "The Twelve-Factor App",
+    "url": "https://12factor.net/",
+    "note": "a short, practical checklist for running services safely",
+    "lesson": "running-pilots-and-proving-value"
    }
   ],
   "frontend": [
@@ -1720,6 +1744,18 @@
     "lesson": "web-performance-and-accessibility"
    },
    {
+    "title": "TypeScript handbook",
+    "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+    "note": "the official guide; read the sections on narrowing and generics",
+    "lesson": "typescript-for-frontend"
+   },
+   {
+    "title": "MDN: JavaScript guide",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+    "note": "the language TypeScript builds on",
+    "lesson": "typescript-for-frontend"
+   },
+   {
     "title": "MDN: Intersection Observer API",
     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API",
     "note": "",
@@ -1748,6 +1784,30 @@
     "url": "https://www.greatfrontend.com/",
     "note": "practice questions for frontend interviews (many free)",
     "lesson": "frontend-machine-coding-round"
+   },
+   {
+    "title": "MDN: Content Security Policy",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP",
+    "note": "how CSP works with examples",
+    "lesson": "frontend-security"
+   },
+   {
+    "title": "OWASP: Cross Site Scripting Prevention Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+    "note": "output encoding rules by context",
+    "lesson": "frontend-security"
+   },
+   {
+    "title": "OWASP: CSRF Prevention Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+    "note": "tokens, SameSite and Origin checks",
+    "lesson": "frontend-security"
+   },
+   {
+    "title": "OWASP: Session Management Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+    "note": "cookie flags and session handling",
+    "lesson": "frontend-security"
    }
   ],
   "gtm": [
@@ -1788,6 +1848,18 @@
     "lesson": "crm-data-and-apis"
    },
    {
+    "title": "a16z: 16 startup metrics",
+    "url": "https://a16z.com/16-startup-metrics/",
+    "note": "definitions of common revenue and growth metrics, with common mistakes",
+    "lesson": "revops-metrics-and-funnel-analytics"
+   },
+   {
+    "title": "PostgreSQL: WITH queries",
+    "url": "https://www.postgresql.org/docs/current/queries-with.html",
+    "note": "CTEs used in cohort and funnel queries",
+    "lesson": "revops-metrics-and-funnel-analytics"
+   },
+   {
     "title": "scikit-learn logistic regression guide",
     "url": "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
     "note": "for a first scoring model",
@@ -1816,6 +1888,18 @@
     "url": "https://experimentguide.com/",
     "note": "for A/B testing",
     "lesson": "ai-outreach-and-measurement"
+   },
+   {
+    "title": "Stripe: webhooks",
+    "url": "https://docs.stripe.com/webhooks",
+    "note": "a well-documented example of signed webhooks, retries and best practices",
+    "lesson": "workflow-automation-with-n8n-and-agents"
+   },
+   {
+    "title": "OWASP: Server Side Request Forgery Prevention Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html",
+    "note": "relevant when automations fetch URLs from user input",
+    "lesson": "workflow-automation-with-n8n-and-agents"
    }
   ],
   "hld": [
