@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Four threads each run count += 1 100,000 times without a lock. Why can the result be under 400,000?",
+    "options": [
+      "Python ignores some loops",
+      "The increment is read, add, write, so two threads can overwrite each other's update",
+      "Threads run one at a time",
+      "Integers overflow"
+    ],
+    "answer": 1,
+    "why": "Lost updates are the classic data race."
+  },
+  {
+    "q": "'If the key is in the cache, return cache.get(key)' crashes rarely under load. What kind of bug is it?",
+    "options": [
+      "Deadlock",
+      "Order violation",
+      "Atomicity violation (check-then-act)",
+      "Starvation"
+    ],
+    "answer": 2,
+    "why": "Another thread can remove the key between the check and the get."
+  },
+  {
+    "q": "What is the most practical way to prevent deadlock between two locks?",
+    "options": [
+      "Always acquire them in the same global order",
+      "Use more locks",
+      "Increase thread priority",
+      "Add sleep calls"
+    ],
+    "answer": 0,
+    "why": "A fixed order breaks the circular wait condition."
+  },
+  {
+    "q": "How was the Mars Pathfinder priority inversion fixed?",
+    "options": [
+      "More memory",
+      "A faster CPU",
+      "Removing the lock",
+      "Enabling priority inheritance"
+    ],
+    "answer": 3,
+    "why": "The low-priority lock holder temporarily inherited the high priority."
+  },
+  {
+    "q": "Why wait on a condition variable inside a while loop?",
+    "options": [
+      "It is faster",
+      "To handle spurious wake-ups and re-check the condition",
+      "To avoid holding the lock",
+      "Compilers require it"
+    ],
+    "answer": 1,
+    "why": "Waits can return without the condition being true."
+  },
+  {
+    "q": "Which tool reports data races in Go even when the run gave the right answer?",
+    "options": [
+      "go vet only",
+      "pprof",
+      "go build -o",
+      "go test -race"
+    ],
+    "answer": 3,
+    "why": "The race detector instruments memory accesses with ThreadSanitizer."
+  },
+  {
+    "q": "A service hangs with CPU near zero. What do you collect first?",
+    "options": [
+      "Thread dumps of all threads",
+      "A heap dump only",
+      "Network packet captures",
+      "A new deployment"
+    ],
+    "answer": 0,
+    "why": "Stacks show which locks each thread holds and waits for."
+  }
+]

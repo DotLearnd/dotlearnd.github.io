@@ -1,0 +1,79 @@
+[
+  {
+    "q": "What does set -o pipefail change?",
+    "options": [
+      "A pipeline fails if any command in it fails, not only the last",
+      "Pipes run in parallel",
+      "Unset variables become errors",
+      "The script prints each command"
+    ],
+    "answer": 0,
+    "why": "Without pipefail, only the last command's exit code counts, so a failed pg_dump piped into gzip looks like success."
+  },
+  {
+    "q": "Why should you write \"$file\" instead of $file?",
+    "options": [
+      "It runs faster",
+      "Unquoted values are split on spaces and glob-expanded",
+      "Bash requires quotes for every variable",
+      "Quotes make the variable read-only"
+    ],
+    "answer": 1,
+    "why": "Quoting keeps a file name like 'my report.txt' as one argument and stops empty values changing the command."
+  },
+  {
+    "q": "Which pipeline prints the 10 most frequent first fields of access.log?",
+    "options": [
+      "sort access.log | head -10",
+      "grep -c access.log",
+      "awk '{print $1}' access.log | sort | uniq -c | sort -rn | head -10",
+      "uniq -c access.log | head -10"
+    ],
+    "answer": 2,
+    "why": "uniq only merges adjacent lines, so you sort first, count, then sort by count descending."
+  },
+  {
+    "q": "A script works in your terminal but fails under cron. What is the most likely cause?",
+    "options": [
+      "Cron cannot run Bash",
+      "Cron runs scripts as root only",
+      "The script is too long",
+      "Cron's environment has a minimal PATH and no profile"
+    ],
+    "answer": 3,
+    "why": "Use absolute paths, set variables in the script and log output to see errors."
+  },
+  {
+    "q": "What is the safest way to always remove a temporary directory?",
+    "options": [
+      "tmpdir=$(mktemp -d) and trap 'rm -rf \"$tmpdir\"' EXIT",
+      "rm -rf /tmp/* at the end",
+      "Hope set -e cleans it",
+      "Use /tmp/mydir and delete it manually"
+    ],
+    "answer": 0,
+    "why": "The EXIT trap runs however the script ends, including early exits from set -e."
+  },
+  {
+    "q": "What does ${1:?usage: deploy.sh <env>} do when no argument is given?",
+    "options": [
+      "Uses an empty string",
+      "Stops the script with that message",
+      "Prompts the user",
+      "Uses the word usage as the value"
+    ],
+    "answer": 1,
+    "why": "The :? form makes a required parameter fail loudly with your message."
+  },
+  {
+    "q": "Why use find ... -print0 | xargs -0?",
+    "options": [
+      "It is faster than -exec",
+      "It sorts files",
+      "It handles file names with spaces and newlines safely",
+      "It deletes files automatically"
+    ],
+    "answer": 2,
+    "why": "Null-separated names cannot be confused with the whitespace that xargs normally splits on."
+  }
+]

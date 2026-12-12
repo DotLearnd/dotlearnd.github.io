@@ -772,6 +772,15 @@
        "minutes": 15,
        "quiz": 8,
        "diagrams": 1
+      },
+      {
+       "slug": "bash-scripting-and-automation",
+       "title": "Bash scripting and automation for DevOps",
+       "summary": "Writing shell scripts that are safe to run in production - shebangs and strict mode, variables and quoting, conditions and loops, functions, exit codes, pipes and text tools (grep, awk, sed, xargs), cron jobs, and a real backup script, plus the bugs ShellCheck catches.",
+       "level": "beginner",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -795,6 +804,15 @@
        "level": "intermediate",
        "minutes": 18,
        "quiz": 8,
+       "diagrams": 1
+      },
+      {
+       "slug": "kubernetes-deployments-helm-and-gitops",
+       "title": "Kubernetes deployments, Helm and GitOps",
+       "summary": "How changes actually reach a Kubernetes cluster - Deployment rollouts and rollbacks, readiness and liveness probes, blue-green and canary releases, packaging with Helm charts and values, and GitOps with Argo CD, with the interview questions each one brings.",
+       "level": "intermediate",
+       "minutes": 17,
+       "quiz": 7,
        "diagrams": 1
       }
      ]
@@ -1519,6 +1537,15 @@
        "minutes": 15,
        "quiz": 7,
        "diagrams": 1
+      },
+      {
+       "slug": "inter-process-communication",
+       "title": "Inter-process communication in depth",
+       "summary": "How separate processes share data and signal each other - pipes and named pipes, signals, shared memory with synchronisation, message queues, Unix domain and network sockets, memory-mapped files - with the trade-offs in speed, safety and complexity that interviewers ask about.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     },
@@ -1543,6 +1570,15 @@
        "minutes": 15,
        "quiz": 7,
        "diagrams": 2
+      },
+      {
+       "slug": "concurrency-bugs-and-debugging",
+       "title": "Concurrency bugs and how to find them",
+       "summary": "The bugs that show up once code runs in parallel - data races, atomicity and order violations, deadlocks, livelock, starvation, priority inversion and the check-then-act trap - with real examples, how to reproduce them, and the tools (race detectors, thread dumps, stress tests) used to find and fix them.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     },
@@ -1567,6 +1603,15 @@
        "minutes": 15,
        "quiz": 8,
        "diagrams": 1
+      },
+      {
+       "slug": "virtual-memory-in-practice",
+       "title": "Virtual memory in practice",
+       "summary": "What virtual memory means for real programs - a process's address space layout, fork and copy-on-write, mmap and the page cache, page faults (minor and major), swap and the OOM killer, huge pages, and how to read memory numbers like RSS and VSZ when a service looks like it is leaking.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -1591,6 +1636,15 @@
        "minutes": 20,
        "quiz": 7,
        "diagrams": 0
+      },
+      {
+       "slug": "debugging-a-slow-linux-server",
+       "title": "Debugging a slow Linux server",
+       "summary": "A method for the interview favourite \"the server is slow, what do you do?\" - the USE method, load average explained, the first-minute commands (uptime, dmesg, vmstat, mpstat, pidstat, iostat, free, sar, top), reading CPU, memory, disk and network saturation, and how to go deeper with strace and perf.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     }
@@ -1706,6 +1760,15 @@
        "minutes": 17,
        "quiz": 8,
        "diagrams": 1
+      },
+      {
+       "slug": "network-security-basics",
+       "title": "Network security basics",
+       "summary": "How networks are attacked and defended - firewalls and security groups, network segmentation and zero trust, TLS and what it actually protects, VPNs and bastion hosts, DDoS attacks and mitigation, and the common attacks (spoofing, man-in-the-middle, port scanning) interviewers ask about.",
+       "level": "beginner",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     },
@@ -1730,6 +1793,15 @@
        "minutes": 19,
        "quiz": 8,
        "diagrams": 2
+      },
+      {
+       "slug": "api-security-and-jwt-pitfalls",
+       "title": "API security and JWT pitfalls",
+       "summary": "The ways real APIs get broken - broken object level authorisation (IDOR), mass assignment, missing rate limits, excessive data exposure - and the JWT mistakes that keep appearing in interviews and breaches, with fixes for each.",
+       "level": "intermediate",
+       "minutes": 17,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -1754,6 +1826,15 @@
        "minutes": 18,
        "quiz": 8,
        "diagrams": 2
+      },
+      {
+       "slug": "cloud-and-supply-chain-security",
+       "title": "Cloud and software supply chain security",
+       "summary": "Securing what you run and what you build with - the shared responsibility model, IAM and least privilege, secrets management, public bucket and metadata mistakes, then the software supply chain - dependencies, CI/CD pipelines, signed artefacts, SBOMs and the SLSA levels.",
+       "level": "advanced",
+       "minutes": 18,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     }

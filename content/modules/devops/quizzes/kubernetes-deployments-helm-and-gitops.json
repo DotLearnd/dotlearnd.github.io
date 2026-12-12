@@ -1,0 +1,79 @@
+[
+  {
+    "q": "With replicas 4, maxSurge 1 and maxUnavailable 0, what happens during a rolling update?",
+    "options": [
+      "All 4 Pods restart at once",
+      "One new Pod starts and must be ready before one old Pod is removed",
+      "Two old Pods are removed first",
+      "The rollout pauses until you approve it"
+    ],
+    "answer": 1,
+    "why": "Capacity never drops below 4 ready Pods; the surge Pod carries the change one step at a time."
+  },
+  {
+    "q": "A Pod fails its readiness probe. What does Kubernetes do?",
+    "options": [
+      "Restarts the container",
+      "Deletes the Deployment",
+      "Removes the Pod from the Service endpoints until it is ready",
+      "Scales the Deployment down"
+    ],
+    "answer": 2,
+    "why": "Readiness controls traffic, not restarts."
+  },
+  {
+    "q": "Why is it risky for a liveness probe to check the database?",
+    "options": [
+      "Probes cannot open network connections",
+      "It makes Pods start slower",
+      "It leaks credentials",
+      "A slow database makes every Pod fail liveness and restart at once"
+    ],
+    "answer": 3,
+    "why": "Keep liveness cheap and local so a dependency problem doesn't turn into mass restarts."
+  },
+  {
+    "q": "Which command returns a Deployment to its previous version?",
+    "options": [
+      "kubectl rollout undo deployment/api",
+      "kubectl delete deployment/api",
+      "kubectl apply --previous",
+      "kubectl scale deployment/api --replicas=0"
+    ],
+    "answer": 0,
+    "why": "rollout undo switches back to the previous ReplicaSet; --to-revision picks an older one."
+  },
+  {
+    "q": "What does a Helm values file do?",
+    "options": [
+      "Stores the container image",
+      "Holds settings that templates read, so each environment overrides only what differs",
+      "Defines cluster RBAC",
+      "Replaces kubectl"
+    ],
+    "answer": 1,
+    "why": "Templates plus values avoid copying whole manifests per environment."
+  },
+  {
+    "q": "In GitOps with Argo CD, how do you usually roll back production?",
+    "options": [
+      "SSH into a node",
+      "Delete the namespace",
+      "Revert the commit in the config repo and let Argo CD sync",
+      "Rebuild the image"
+    ],
+    "answer": 2,
+    "why": "Git is the source of truth, so reverting the desired state reverts the cluster."
+  },
+  {
+    "q": "What is a canary release?",
+    "options": [
+      "Running two clusters",
+      "Turning off monitoring during deploys",
+      "Deploying only at night",
+      "Sending a small share of traffic to the new version and growing it while watching metrics"
+    ],
+    "answer": 3,
+    "why": "Few users see a bad release, and metrics decide whether to continue or roll back."
+  }
+]

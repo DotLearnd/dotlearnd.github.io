@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Why can fork() be fast even for a process using 4 GB?",
+    "options": [
+      "The kernel compresses the pages",
+      "Copy-on-write shares pages until one side writes",
+      "fork only copies the stack",
+      "The child has no memory"
+    ],
+    "answer": 1,
+    "why": "Only pages that are written get copied."
+  },
+  {
+    "q": "What is a major page fault?",
+    "options": [
+      "A fault that kills the process",
+      "A fault on kernel memory",
+      "A fault where the page must be read from disk or swap",
+      "A TLB miss"
+    ],
+    "answer": 2,
+    "why": "Minor faults find the page in RAM; major faults need I/O."
+  },
+  {
+    "q": "Which number best shows a memory leak over time?",
+    "options": [
+      "RSS steadily growing",
+      "VSZ being large",
+      "Many minor faults at startup",
+      "Low free memory in free -h"
+    ],
+    "answer": 0,
+    "why": "VSZ is reserved address space; RSS is what is really resident."
+  },
+  {
+    "q": "A Linux server shows 300 MB free but 20 GB available. What does that mean?",
+    "options": [
+      "The server is out of memory",
+      "Swap is full",
+      "There is a kernel leak",
+      "Most memory is page cache that can be reclaimed instantly"
+    ],
+    "answer": 3,
+    "why": "Linux uses spare RAM for cache; 'available' counts what can be freed."
+  },
+  {
+    "q": "A Pod exits with code 137 and reason OOMKilled. What happened?",
+    "options": [
+      "The app crashed with a segfault",
+      "It exceeded its cgroup memory limit and got SIGKILL",
+      "The node rebooted",
+      "The liveness probe failed"
+    ],
+    "answer": 1,
+    "why": "137 is 128 + 9, the SIGKILL signal number."
+  },
+  {
+    "q": "Why can Redis memory approach double during a snapshot?",
+    "options": [
+      "It loads the snapshot twice",
+      "Snapshots are uncompressed",
+      "It forks, and heavy writes during the snapshot copy many pages",
+      "It disables the page cache"
+    ],
+    "answer": 2,
+    "why": "Copy-on-write copies every page the parent changes while the child writes the file."
+  },
+  {
+    "q": "What problem do huge pages address?",
+    "options": [
+      "TLB misses with very large memory footprints",
+      "Disk fragmentation",
+      "Slow fork",
+      "Network latency"
+    ],
+    "answer": 0,
+    "why": "One TLB entry covers 2 MiB or 1 GiB instead of 4 KiB."
+  }
+]

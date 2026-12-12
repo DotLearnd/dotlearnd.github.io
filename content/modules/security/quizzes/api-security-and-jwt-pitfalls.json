@@ -1,0 +1,79 @@
+[
+  {
+    "q": "User 77 calls GET /api/orders/10452 and gets user 91's order. What is this?",
+    "options": [
+      "SQL injection",
+      "Broken object level authorisation (IDOR)",
+      "CSRF",
+      "Rate limiting"
+    ],
+    "answer": 1,
+    "why": "The server checked login but not that the object belongs to the caller."
+  },
+  {
+    "q": "What is the right fix for IDOR?",
+    "options": [
+      "Switch to UUIDs",
+      "Hide the ID in the UI",
+      "Use POST instead of GET",
+      "Check ownership on the server for every object access"
+    ],
+    "answer": 3,
+    "why": "Unguessable IDs help a little, but only an authorisation check fixes it."
+  },
+  {
+    "q": "A PATCH /users/me body includes \"role\": \"admin\" and the user becomes admin. What went wrong?",
+    "options": [
+      "Mass assignment: the request body was bound straight to the model",
+      "XSS",
+      "Weak TLS",
+      "Missing pagination"
+    ],
+    "answer": 0,
+    "why": "Accept an explicit allow-list of editable fields."
+  },
+  {
+    "q": "What does a JWT signature guarantee?",
+    "options": [
+      "The payload is encrypted",
+      "The user is still logged in",
+      "The token was issued by the key holder and not changed",
+      "The token can be revoked"
+    ],
+    "answer": 2,
+    "why": "Anyone can read the payload; the signature only proves origin and integrity."
+  },
+  {
+    "q": "How do you defend against the alg none and algorithm confusion attacks?",
+    "options": [
+      "Use longer tokens",
+      "Pin the allowed algorithm on the server instead of trusting the token header",
+      "Store tokens in localStorage",
+      "Base64-encode the payload twice"
+    ],
+    "answer": 1,
+    "why": "The token must never choose how it is verified."
+  },
+  {
+    "q": "Why check the aud claim?",
+    "options": [
+      "It sets the expiry",
+      "It encrypts the token",
+      "It holds the user's role",
+      "It stops a token issued for one API being accepted by another"
+    ],
+    "answer": 3,
+    "why": "Audience ties a token to the service it was meant for."
+  },
+  {
+    "q": "Which storage is safest for a browser app's session token?",
+    "options": [
+      "An HttpOnly, Secure, SameSite cookie with CSRF protection",
+      "localStorage",
+      "A URL query parameter",
+      "A global JavaScript variable shared by all tabs"
+    ],
+    "answer": 0,
+    "why": "Scripts cannot read HttpOnly cookies, so XSS cannot steal them directly."
+  }
+]

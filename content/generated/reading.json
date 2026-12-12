@@ -1272,6 +1272,18 @@
     "lesson": "git-and-ci-cd"
    },
    {
+    "title": "Bash Reference Manual (GNU)",
+    "url": "https://www.gnu.org/software/bash/manual/bash.html",
+    "note": "the official reference for every Bash feature",
+    "lesson": "bash-scripting-and-automation"
+   },
+   {
+    "title": "ShellCheck",
+    "url": "https://www.shellcheck.net/",
+    "note": "paste a script and see its bugs explained",
+    "lesson": "bash-scripting-and-automation"
+   },
+   {
     "title": "Docker docs: Get started",
     "url": "https://docs.docker.com/get-started/",
     "note": "",
@@ -1312,6 +1324,24 @@
     "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/",
     "note": "",
     "lesson": "kubernetes"
+   },
+   {
+    "title": "Kubernetes docs: Deployments",
+    "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+    "note": "rollouts, rollbacks and strategies from the source",
+    "lesson": "kubernetes-deployments-helm-and-gitops"
+   },
+   {
+    "title": "Using Helm",
+    "url": "https://helm.sh/docs/intro/using_helm/",
+    "note": "charts, releases, upgrades and rollbacks",
+    "lesson": "kubernetes-deployments-helm-and-gitops"
+   },
+   {
+    "title": "Argo CD documentation",
+    "url": "https://argo-cd.readthedocs.io/en/stable/",
+    "note": "how GitOps sync, drift detection and self-heal work",
+    "lesson": "kubernetes-deployments-helm-and-gitops"
    },
    {
     "title": "AWS shared responsibility model",
@@ -2526,6 +2556,18 @@
     "lesson": "cpu-scheduling"
    },
    {
+    "title": "Beej's Guide to Unix IPC",
+    "url": "https://beej.us/guide/bgipc/",
+    "note": "friendly walkthrough of pipes, FIFOs, shared memory, message queues and sockets",
+    "lesson": "inter-process-communication"
+   },
+   {
+    "title": "pipe(7) Linux manual page",
+    "url": "https://man7.org/linux/man-pages/man7/pipe.7.html",
+    "note": "exact pipe behaviour, capacity and atomicity",
+    "lesson": "inter-process-communication"
+   },
+   {
     "title": "OSTEP: Locks",
     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf",
     "note": "",
@@ -2580,6 +2622,12 @@
     "lesson": "deadlocks"
    },
    {
+    "title": "Go data race detector",
+    "url": "https://go.dev/doc/articles/race_detector",
+    "note": "how a race detector finds bugs in practice",
+    "lesson": "concurrency-bugs-and-debugging"
+   },
+   {
     "title": "OSTEP: Paging introduction",
     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf",
     "note": "",
@@ -2628,6 +2676,18 @@
     "lesson": "file-systems-and-io"
    },
    {
+    "title": "OSTEP: Beyond Physical Memory: Mechanisms",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf",
+    "note": "swap, page faults and how the OS handles them",
+    "lesson": "virtual-memory-in-practice"
+   },
+   {
+    "title": "mmap(2) Linux manual page",
+    "url": "https://man7.org/linux/man-pages/man2/mmap.2.html",
+    "note": "every flag and its exact behaviour",
+    "lesson": "virtual-memory-in-practice"
+   },
+   {
     "title": "Linux man page: syscalls(2)",
     "url": "https://man7.org/linux/man-pages/man2/syscalls.2.html",
     "note": "",
@@ -2640,16 +2700,22 @@
     "lesson": "os-interview-favourites"
    },
    {
-    "title": "Linux man page: pipe(7)",
-    "url": "https://man7.org/linux/man-pages/man7/pipe.7.html",
-    "note": "",
-    "lesson": "os-interview-favourites"
-   },
-   {
     "title": "Python docs: asyncio",
     "url": "https://docs.python.org/3/library/asyncio.html",
     "note": "",
     "lesson": "os-interview-favourites"
+   },
+   {
+    "title": "The USE Method (Brendan Gregg)",
+    "url": "https://www.brendangregg.com/usemethod.html",
+    "note": "the method and a checklist per resource",
+    "lesson": "debugging-a-slow-linux-server"
+   },
+   {
+    "title": "Linux Performance Analysis in 60,000 Milliseconds (Netflix Tech Blog)",
+    "url": "https://netflixtechblog.com/linux-performance-analysis-in-60-000-milliseconds-accc10403c55",
+    "note": "the first-minute command checklist explained",
+    "lesson": "debugging-a-slow-linux-server"
    }
   ],
   "product": [
@@ -2848,6 +2914,18 @@
     "lesson": "owasp-top-ten"
    },
    {
+    "title": "What is a firewall? (Cloudflare Learning Center)",
+    "url": "https://www.cloudflare.com/learning/security/what-is-a-firewall/",
+    "note": "clear explanation of firewall types",
+    "lesson": "network-security-basics"
+   },
+   {
+    "title": "What is a DDoS attack? (Cloudflare Learning Center)",
+    "url": "https://www.cloudflare.com/learning/ddos/what-is-a-ddos-attack/",
+    "note": "attack types and how mitigation works",
+    "lesson": "network-security-basics"
+   },
+   {
     "title": "OWASP SQL Injection Prevention Cheat Sheet",
     "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
     "note": "",
@@ -2908,6 +2986,18 @@
     "lesson": "authentication-and-authorisation"
    },
    {
+    "title": "OWASP API Security Top 10",
+    "url": "https://api-security.owasp.org/",
+    "note": "the list of API-specific risks with examples",
+    "lesson": "api-security-and-jwt-pitfalls"
+   },
+   {
+    "title": "OWASP Authorization Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+    "note": "patterns for getting access control right",
+    "lesson": "api-security-and-jwt-pitfalls"
+   },
+   {
     "title": "OWASP Cryptographic Storage Cheat Sheet",
     "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html",
     "note": "",
@@ -2966,6 +3056,18 @@
     "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
     "note": "",
     "lesson": "threat-modelling-and-incident-response"
+   },
+   {
+    "title": "SLSA framework",
+    "url": "https://slsa.dev/",
+    "note": "levels and requirements for trustworthy builds",
+    "lesson": "cloud-and-supply-chain-security"
+   },
+   {
+    "title": "OWASP Top 10 CI/CD Security Risks",
+    "url": "https://owasp.org/www-project-top-10-ci-cd-security-risks/",
+    "note": "the common ways pipelines are attacked",
+    "lesson": "cloud-and-supply-chain-security"
    }
   ],
   "testing": [

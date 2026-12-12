@@ -1,7 +1,31 @@
 {
   "sections": [
-    { "title": "Foundations", "blurb": "The vocabulary and principles of security, and the most common web application risks.", "articles": ["security-foundations", "owasp-top-ten"] },
-    { "title": "Web application security", "blurb": "The classic web vulnerabilities in code, and how to prove who users are and what they may do.", "articles": ["injection-xss-csrf-ssrf", "authentication-and-authorisation"] },
-    { "title": "Building secure systems", "blurb": "Cryptography you will actually use, threat modelling, secure design and responding to incidents.", "articles": ["cryptography-for-engineers", "threat-modelling-and-incident-response"] }
+    {
+      "title": "Foundations",
+      "blurb": "The vocabulary and principles of security, and the most common web application risks.",
+      "articles": [
+        "security-foundations",
+        "owasp-top-ten",
+        "network-security-basics"
+      ]
+    },
+    {
+      "title": "Web application security",
+      "blurb": "The classic web vulnerabilities in code, and how to prove who users are and what they may do.",
+      "articles": [
+        "injection-xss-csrf-ssrf",
+        "authentication-and-authorisation",
+        "api-security-and-jwt-pitfalls"
+      ]
+    },
+    {
+      "title": "Building secure systems",
+      "blurb": "Cryptography you will actually use, threat modelling, secure design and responding to incidents.",
+      "articles": [
+        "cryptography-for-engineers",
+        "threat-modelling-and-incident-response",
+        "cloud-and-supply-chain-security"
+      ]
+    }
   ]
 }

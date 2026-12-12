@@ -5,7 +5,8 @@
       "blurb": "What a process and a thread really are, and how the OS decides who runs next.",
       "articles": [
         "processes-and-threads",
-        "cpu-scheduling"
+        "cpu-scheduling",
+        "inter-process-communication"
       ]
     },
     {
@@ -13,7 +14,8 @@
       "blurb": "Keep shared data correct with locks, semaphores and condition variables, and avoid deadlock.",
       "articles": [
         "synchronisation",
-        "deadlocks"
+        "deadlocks",
+        "concurrency-bugs-and-debugging"
       ]
     },
     {
@@ -21,7 +23,8 @@
       "blurb": "Paging, virtual memory and page replacement, then files, disks and I/O.",
       "articles": [
         "memory-management",
-        "file-systems-and-io"
+        "file-systems-and-io",
+        "virtual-memory-in-practice"
       ]
     },
     {
@@ -29,7 +32,8 @@
       "blurb": "User and kernel mode, system calls, IPC and the OS questions interviewers love.",
       "articles": [
         "os-interview-favourites",
-        "os-numericals-practice"
+        "os-numericals-practice",
+        "debugging-a-slow-linux-server"
       ]
     }
   ]

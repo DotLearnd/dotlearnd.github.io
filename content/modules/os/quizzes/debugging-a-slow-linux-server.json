@@ -1,0 +1,79 @@
+[
+  {
+    "q": "What does the USE method check for each resource?",
+    "options": [
+      "Uptime, speed, errors",
+      "Users, sessions, events",
+      "Utilisation, saturation and errors",
+      "Usage, swap, energy"
+    ],
+    "answer": 2,
+    "why": "Saturation (queued work) is often the most telling signal."
+  },
+  {
+    "q": "On Linux, what does load average count?",
+    "options": [
+      "Only CPU-busy tasks",
+      "Running and runnable tasks plus tasks in uninterruptible sleep, usually disk I/O",
+      "Logged-in users",
+      "Open network connections"
+    ],
+    "answer": 1,
+    "why": "So high load can come from I/O waits, not just CPU."
+  },
+  {
+    "q": "vmstat shows wa at 45% and low us. Where do you look next?",
+    "options": [
+      "Disks, with iostat -xz and pidstat -d",
+      "CPU frequency settings",
+      "DNS configuration",
+      "The application's CSS"
+    ],
+    "answer": 0,
+    "why": "CPUs are idle waiting on I/O."
+  },
+  {
+    "q": "mpstat shows one core at 100% and the rest idle. What does that suggest?",
+    "options": [
+      "The server needs more cores",
+      "A disk failure",
+      "Network packet loss",
+      "A single-threaded process or one hot lock"
+    ],
+    "answer": 3,
+    "why": "Extra cores can't help work that only one thread can do."
+  },
+  {
+    "q": "In iostat -xz, which signs mean a disk is saturated?",
+    "options": [
+      "Low %util",
+      "A rising queue size and high await latency",
+      "Zero reads",
+      "High steal time"
+    ],
+    "answer": 1,
+    "why": "Requests waiting in a queue is saturation."
+  },
+  {
+    "q": "Why is free memory near zero not alarming on its own?",
+    "options": [
+      "Linux ignores free memory",
+      "Swap is always used first",
+      "Spare RAM is used as page cache and can be reclaimed; check available",
+      "Free memory is reported wrong"
+    ],
+    "answer": 2,
+    "why": "The available column is the one to watch."
+  },
+  {
+    "q": "Which tool shows where a process spends CPU time down to functions?",
+    "options": [
+      "perf record -g or perf top, viewed as a flame graph",
+      "ping",
+      "df -h",
+      "uptime"
+    ],
+    "answer": 0,
+    "why": "Sampling profilers reveal the hottest code paths."
+  }
+]

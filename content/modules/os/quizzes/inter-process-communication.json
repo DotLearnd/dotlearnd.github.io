@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Why is shared memory the fastest form of IPC?",
+    "options": [
+      "After setup, data moves with plain memory accesses and no kernel copy",
+      "It compresses data",
+      "It uses the network card",
+      "It skips the CPU cache"
+    ],
+    "answer": 0,
+    "why": "Message passing costs a system call and copies; shared memory does not, but needs synchronisation."
+  },
+  {
+    "q": "A reader on a pipe never gets end of file. What is the usual cause?",
+    "options": [
+      "The pipe buffer is too small",
+      "A write end is still open somewhere, often an unclosed copy after fork",
+      "The reader used read() instead of recv()",
+      "Signals are blocked"
+    ],
+    "answer": 1,
+    "why": "read returns 0 only when every write end is closed."
+  },
+  {
+    "q": "What happens when a process writes to a pipe that has no readers?",
+    "options": [
+      "The data is queued forever",
+      "The write succeeds silently",
+      "The process receives SIGPIPE",
+      "The kernel creates a new reader"
+    ],
+    "answer": 2,
+    "why": "By default SIGPIPE terminates the writer; if ignored, write fails with EPIPE."
+  },
+  {
+    "q": "How does a message queue differ from a pipe?",
+    "options": [
+      "It only works across machines",
+      "It cannot block",
+      "It is always faster than shared memory",
+      "It keeps discrete messages with boundaries and priorities"
+    ],
+    "answer": 3,
+    "why": "A pipe is an undivided byte stream."
+  },
+  {
+    "q": "What should a signal handler normally do?",
+    "options": [
+      "Set a flag that the main loop checks",
+      "Call printf and malloc",
+      "Fork a new process",
+      "Sleep for a second"
+    ],
+    "answer": 0,
+    "why": "Only async-signal-safe functions are allowed inside handlers."
+  },
+  {
+    "q": "Which IPC can pass an open file descriptor to another process?",
+    "options": [
+      "Anonymous pipe",
+      "Unix domain socket",
+      "Signal",
+      "Named pipe"
+    ],
+    "answer": 1,
+    "why": "Unix sockets support SCM_RIGHTS messages that transfer descriptors."
+  },
+  {
+    "q": "Two processes share a counter in shared memory and both increment it. What do they need?",
+    "options": [
+      "Nothing; memory is coherent",
+      "A bigger page size",
+      "A process-shared mutex, semaphore or atomic operations",
+      "A named pipe"
+    ],
+    "answer": 2,
+    "why": "Shared memory has the same race conditions as threads."
+  }
+]

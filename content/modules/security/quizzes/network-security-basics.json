@@ -1,0 +1,79 @@
+[
+  {
+    "q": "What does 'default deny' mean for firewall rules?",
+    "options": [
+      "Block everything, then allow only what is needed",
+      "Allow everything, then block bad IPs",
+      "Deny only on weekends",
+      "Deny outbound traffic only"
+    ],
+    "answer": 0,
+    "why": "Starting closed means a forgotten rule leaves a door shut, not open."
+  },
+  {
+    "q": "How should the database security group allow traffic in a three-tier app?",
+    "options": [
+      "Port 5432 from 0.0.0.0/0",
+      "Port 5432 only from the app tier's security group",
+      "All ports from the VPC",
+      "Port 22 from anywhere"
+    ],
+    "answer": 1,
+    "why": "Only the app needs the database, and referencing its security group stays correct as instances change."
+  },
+  {
+    "q": "Which of these does TLS NOT protect against?",
+    "options": [
+      "Eavesdropping on public Wi-Fi",
+      "Tampering with traffic in transit",
+      "A phishing site that has its own valid certificate",
+      "Someone pretending to be your bank's domain"
+    ],
+    "answer": 2,
+    "why": "TLS proves you reached the domain you typed, not that the domain is honest."
+  },
+  {
+    "q": "What is lateral movement?",
+    "options": [
+      "Load balancing across zones",
+      "Moving a VM to another host",
+      "Scaling sideways",
+      "An attacker spreading from one compromised machine to others"
+    ],
+    "answer": 3,
+    "why": "Segmentation and zero trust exist to limit it."
+  },
+  {
+    "q": "Which is the best defence against a SYN flood?",
+    "options": [
+      "SYN cookies and stateful edge protection",
+      "A longer password policy",
+      "HSTS",
+      "Disabling TLS"
+    ],
+    "answer": 0,
+    "why": "SYN cookies avoid keeping state for half-open connections until the client proves it is real."
+  },
+  {
+    "q": "What does mutual TLS add over normal TLS?",
+    "options": [
+      "Faster handshakes",
+      "The client also presents a certificate, so the server knows who is calling",
+      "Encryption at rest",
+      "Free certificates"
+    ],
+    "answer": 1,
+    "why": "Service meshes use mTLS to identify services as well as encrypt their traffic."
+  },
+  {
+    "q": "What is the modern zero-trust way to give engineers SSH access?",
+    "options": [
+      "Open port 22 to the office IP",
+      "Share one key in a wiki",
+      "An identity-aware proxy or session manager with SSO and MFA and no open inbound port",
+      "Telnet over a VPN"
+    ],
+    "answer": 2,
+    "why": "Short, logged sessions tied to identity replace network-level trust."
+  }
+]

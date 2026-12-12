@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Under the shared responsibility model, who is responsible for a public S3 bucket leaking data?",
+    "options": [
+      "The cloud provider",
+      "Nobody",
+      "The customer, since configuration and data are on their side",
+      "The bucket's region"
+    ],
+    "answer": 2,
+    "why": "Providers secure the cloud; customers secure what they configure in it."
+  },
+  {
+    "q": "Which is the best way for a workload to get cloud credentials?",
+    "options": [
+      "A long-lived access key in the image",
+      "Assume a role and receive short-lived credentials automatically",
+      "A shared admin password",
+      "Credentials in an environment file committed to Git"
+    ],
+    "answer": 1,
+    "why": "Short-lived role credentials can't be leaked for long and need no rotation by hand."
+  },
+  {
+    "q": "A secret was committed to a public repo. What comes first?",
+    "options": [
+      "Rotate or revoke the secret",
+      "Rewrite Git history",
+      "Make the repo private",
+      "Open a ticket for next sprint"
+    ],
+    "answer": 0,
+    "why": "Bots scan public commits within minutes, so assume it is already in an attacker's hands."
+  },
+  {
+    "q": "What is dependency confusion?",
+    "options": [
+      "Two versions of a library in one project",
+      "Circular imports",
+      "A missing lock file",
+      "A public package with an internal package's name and a higher version gets pulled into builds"
+    ],
+    "answer": 3,
+    "why": "Scoped names and a private registry as the only source block it."
+  },
+  {
+    "q": "Why pin third-party CI actions to a full commit SHA?",
+    "options": [
+      "It speeds up builds",
+      "Tags can be moved to point at malicious code; a SHA cannot",
+      "GitHub requires it",
+      "It hides secrets"
+    ],
+    "answer": 1,
+    "why": "Pinning freezes exactly the code you reviewed."
+  },
+  {
+    "q": "What does an SBOM let you do quickly?",
+    "options": [
+      "Encrypt images",
+      "Scale clusters",
+      "Find which services contain a component affected by a new CVE",
+      "Rotate secrets"
+    ],
+    "answer": 2,
+    "why": "It is an inventory of every component and version in each build."
+  },
+  {
+    "q": "What is the main idea of SLSA's build levels?",
+    "options": [
+      "Faster CI",
+      "Cheaper storage",
+      "Fewer dependencies",
+      "Stronger, signed provenance from hardened build platforms so artefacts can be traced to reviewed source"
+    ],
+    "answer": 3,
+    "why": "Higher levels make it harder for anyone to ship an artefact not built from the source."
+  }
+]
