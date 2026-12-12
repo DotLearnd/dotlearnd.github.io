@@ -1,0 +1,79 @@
+[
+  {
+    "q": "What pattern causes most race conditions in LLD answers?",
+    "options": [
+      "Check-then-act on shared state",
+      "Using interfaces",
+      "Inheritance",
+      "Immutable objects"
+    ],
+    "answer": 0,
+    "why": "Another thread can change state between your read and your write."
+  },
+  {
+    "q": "Why is `if (!map.containsKey(k)) map.put(k, v)` unsafe on a ConcurrentHashMap?",
+    "options": [
+      "ConcurrentHashMap does not allow puts",
+      "The two calls are each safe but not atomic together",
+      "containsKey is slow",
+      "Keys must be strings"
+    ],
+    "answer": 1,
+    "why": "Use putIfAbsent or computeIfAbsent for an atomic check-and-insert."
+  },
+  {
+    "q": "Which singleton is broken under concurrency?",
+    "options": [
+      "Eager static final instance",
+      "Holder class idiom",
+      "Enum singleton",
+      "Lazy check for null without any locking"
+    ],
+    "answer": 3,
+    "why": "Two threads can both see null and create two instances."
+  },
+  {
+    "q": "How do you prevent deadlock when transferring between two accounts?",
+    "options": [
+      "Use more threads",
+      "Lock the source first, always",
+      "Always lock accounts in a fixed global order, such as by id",
+      "Avoid using locks in Java"
+    ],
+    "answer": 2,
+    "why": "A global lock order removes the circular wait."
+  },
+  {
+    "q": "When is an AtomicInteger a good choice?",
+    "options": [
+      "For a single counter updated with compare-and-set",
+      "When an invariant spans several fields",
+      "For a list of listeners",
+      "For locking a database row"
+    ],
+    "answer": 0,
+    "why": "Atomic types handle single values without locks; multi-field invariants need locks."
+  },
+  {
+    "q": "A seat-booking service runs on several servers. What stops double bookings across them?",
+    "options": [
+      "A synchronized method",
+      "A static variable",
+      "A database unique constraint or row lock",
+      "A larger thread pool"
+    ],
+    "answer": 2,
+    "why": "In-process locks only protect one machine."
+  },
+  {
+    "q": "What does a bounded BlockingQueue give a producer-consumer design?",
+    "options": [
+      "Faster consumers",
+      "Back-pressure when consumers fall behind",
+      "Exactly-once delivery",
+      "Automatic retries"
+    ],
+    "answer": 1,
+    "why": "Producers block or fail fast when the queue is full."
+  }
+]

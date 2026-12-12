@@ -5,7 +5,8 @@
       "blurb": "A repeatable way to run a low-level design round, and the UML relationships you need to draw a class diagram.",
       "articles": [
         "how-to-approach-lld-interview",
-        "uml-for-lld-interviews"
+        "uml-for-lld-interviews",
+        "concurrency-and-thread-safety-in-lld"
       ]
     },
     {

@@ -1,7 +1,32 @@
 {
   "sections": [
-    { "title": "Foundations", "blurb": "How a system design round works, rough maths, and the basic tools for scaling a web service.", "articles": ["system-design-interview-framework", "scaling-basics"] },
-    { "title": "Building blocks", "blurb": "Caches, databases at scale, partitioning and message queues: the parts every design is made of.", "articles": ["caching", "databases-at-scale", "consistent-hashing", "messaging-and-async"] },
-    { "title": "Classic design questions", "blurb": "Full walkthroughs of the questions interviewers ask most, from requirements to trade-offs.", "articles": ["design-url-shortener", "design-chat-app", "design-news-feed"] }
+    {
+      "title": "Foundations",
+      "blurb": "How a system design round works, rough maths, and the basic tools for scaling a web service.",
+      "articles": [
+        "system-design-interview-framework",
+        "scaling-basics",
+        "back-of-the-envelope-estimation"
+      ]
+    },
+    {
+      "title": "Building blocks",
+      "blurb": "Caches, databases at scale, partitioning and message queues: the parts every design is made of.",
+      "articles": [
+        "caching",
+        "databases-at-scale",
+        "consistent-hashing",
+        "messaging-and-async"
+      ]
+    },
+    {
+      "title": "Classic design questions",
+      "blurb": "Full walkthroughs of the questions interviewers ask most, from requirements to trade-offs.",
+      "articles": [
+        "design-url-shortener",
+        "design-chat-app",
+        "design-news-feed"
+      ]
+    }
   ]
 }

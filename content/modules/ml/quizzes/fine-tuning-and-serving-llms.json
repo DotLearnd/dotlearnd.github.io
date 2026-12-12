@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Your bot must answer from product docs that change weekly. What should you try first?",
+    "options": [
+      "Full fine-tuning every week",
+      "Retrieval-augmented generation",
+      "A larger context window only",
+      "Quantisation"
+    ],
+    "answer": 1,
+    "why": "RAG adds changing knowledge without retraining; fine-tuning shapes behaviour."
+  },
+  {
+    "q": "What does LoRA train?",
+    "options": [
+      "Small low-rank matrices added to frozen weights",
+      "Every weight in the model",
+      "Only the embedding layer",
+      "The tokenizer"
+    ],
+    "answer": 0,
+    "why": "Only the small A and B matrices are updated."
+  },
+  {
+    "q": "What makes QLoRA use less memory than LoRA?",
+    "options": [
+      "It trains fewer epochs",
+      "It removes attention layers",
+      "It uses a smaller tokenizer",
+      "The frozen base model is stored in 4-bit precision"
+    ],
+    "answer": 3,
+    "why": "Quantising the frozen base cuts weight memory about four times versus 16-bit."
+  },
+  {
+    "q": "About how much memory do the weights of a 7B model take in 16-bit?",
+    "options": [
+      "3.5 GB",
+      "7 GB",
+      "14 GB",
+      "56 GB"
+    ],
+    "answer": 2,
+    "why": "7 billion parameters x 2 bytes is about 14 GB."
+  },
+  {
+    "q": "Which phase of generation is mostly limited by memory bandwidth?",
+    "options": [
+      "Decode",
+      "Prefill",
+      "Tokenisation",
+      "Sampling"
+    ],
+    "answer": 0,
+    "why": "Each decode step reads the weights and KV cache to produce one token."
+  },
+  {
+    "q": "What does continuous batching do?",
+    "options": [
+      "Waits until a full batch arrives",
+      "Adds and removes requests at every decode step",
+      "Splits a model across GPUs",
+      "Caches whole responses"
+    ],
+    "answer": 1,
+    "why": "It keeps the GPU busy under uneven real traffic."
+  },
+  {
+    "q": "Training loss fell steadily. What else must you check before shipping a fine-tuned model?",
+    "options": [
+      "Nothing; loss is enough",
+      "Only the learning rate",
+      "The size of the adapter file",
+      "Held-out task metrics, regressions and comparison with a prompted base model"
+    ],
+    "answer": 3,
+    "why": "Low training loss can mean overfitting or forgetting."
+  }
+]

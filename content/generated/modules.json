@@ -1248,6 +1248,15 @@
        "minutes": 13,
        "quiz": 7,
        "diagrams": 2
+      },
+      {
+       "slug": "back-of-the-envelope-estimation",
+       "title": "Back-of-the-envelope estimation",
+       "summary": "How to size a system in a design interview - the numbers worth memorising, turning daily users into requests per second, peak factors, storage and bandwidth maths, cache and server counts, a full worked example, and the mistakes that make estimates useless.",
+       "level": "intermediate",
+       "minutes": 15,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -1352,6 +1361,15 @@
        "minutes": 14,
        "quiz": 7,
        "diagrams": 2
+      },
+      {
+       "slug": "concurrency-and-thread-safety-in-lld",
+       "title": "Concurrency and thread safety in low-level design",
+       "summary": "How to make LLD answers safe when many threads use them - race conditions, locks and their scope, atomic operations, thread-safe collections, producer-consumer with queues, a thread-safe singleton, a parking lot and rate limiter under load, deadlock rules, and what to say in interviews.",
+       "level": "advanced",
+       "minutes": 17,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -1516,6 +1534,15 @@
        "minutes": 17,
        "quiz": 7,
        "diagrams": 1
+      },
+      {
+       "slug": "fine-tuning-and-serving-llms",
+       "title": "Fine-tuning and serving LLMs",
+       "summary": "When to prompt, retrieve or fine-tune; how full fine-tuning, LoRA and QLoRA differ; GPU memory maths; preparing data; evaluating a tuned model; and how serving works - the KV cache, batching, quantisation, vLLM, latency metrics and cost - with the questions ML and AI engineering interviews ask.",
+       "level": "advanced",
+       "minutes": 18,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     }

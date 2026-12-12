@@ -1940,6 +1940,12 @@
     "lesson": "scaling-basics"
    },
    {
+    "title": "Interactive latency numbers by year",
+    "url": "https://colin-scott.github.io/personal_website/research/interactive_latency.html",
+    "note": "how memory, disk and network latencies compare",
+    "lesson": "back-of-the-envelope-estimation"
+   },
+   {
     "title": "Redis documentation",
     "url": "https://redis.io/docs/latest/",
     "note": "",
@@ -2060,6 +2066,18 @@
     "url": "https://mermaid.js.org/syntax/classDiagram.html",
     "note": "draw UML class diagrams as text in Markdown",
     "lesson": "uml-for-lld-interviews"
+   },
+   {
+    "title": "Oracle Java tutorial: concurrency",
+    "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/",
+    "note": "threads, synchronisation, locks and concurrent collections",
+    "lesson": "concurrency-and-thread-safety-in-lld"
+   },
+   {
+    "title": "Python docs: queue",
+    "url": "https://docs.python.org/3/library/queue.html",
+    "note": "thread-safe queues for producer-consumer designs",
+    "lesson": "concurrency-and-thread-safety-in-lld"
    },
    {
     "title": "Python docs: threading.Lock",
@@ -2320,6 +2338,18 @@
     "url": "https://madewithml.com/",
     "note": "a free course from design to production MLOps",
     "lesson": "mlops-deployment-and-monitoring"
+   },
+   {
+    "title": "Hugging Face PEFT documentation",
+    "url": "https://huggingface.co/docs/peft/index",
+    "note": "LoRA, QLoRA and other adapter methods with code",
+    "lesson": "fine-tuning-and-serving-llms"
+   },
+   {
+    "title": "vLLM documentation",
+    "url": "https://docs.vllm.ai/en/latest/",
+    "note": "serving, batching, quantisation and LoRA adapters",
+    "lesson": "fine-tuning-and-serving-llms"
    }
   ],
   "mobile": [

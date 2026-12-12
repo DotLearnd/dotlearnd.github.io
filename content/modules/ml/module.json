@@ -24,7 +24,8 @@
       "blurb": "Designing a complete ML system: framing, data, training, serving and monitoring.",
       "articles": [
         "ml-system-design",
-        "mlops-deployment-and-monitoring"
+        "mlops-deployment-and-monitoring",
+        "fine-tuning-and-serving-llms"
       ]
     }
   ]

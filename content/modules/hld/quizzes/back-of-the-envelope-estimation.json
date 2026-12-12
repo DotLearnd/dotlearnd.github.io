@@ -1,0 +1,79 @@
+[
+  {
+    "q": "About how many requests per second is 1 billion requests a day?",
+    "options": [
+      "About 1,200",
+      "About 12,000",
+      "About 120,000",
+      "About 1.2 million"
+    ],
+    "answer": 1,
+    "why": "1,000,000,000 / ~86,400 s is roughly 12,000 per second."
+  },
+  {
+    "q": "Why apply a peak factor to average traffic?",
+    "options": [
+      "Traffic is uneven, and the system must survive the busiest hour",
+      "To make the numbers look bigger",
+      "Because averages are always wrong",
+      "To estimate storage"
+    ],
+    "answer": 0,
+    "why": "Designing only for the average fails at peak."
+  },
+  {
+    "q": "A system has a 40:1 read-to-write ratio. Which design choice does that suggest first?",
+    "options": [
+      "Write-ahead logs",
+      "More write shards",
+      "Caching and read replicas",
+      "Batch writes"
+    ],
+    "answer": 2,
+    "why": "Read-heavy systems benefit most from serving reads cheaply."
+  },
+  {
+    "q": "How many base62 characters are enough for 10 billion unique keys?",
+    "options": [
+      "4",
+      "5",
+      "8",
+      "6"
+    ],
+    "answer": 3,
+    "why": "62^6 is about 57 billion, which covers 10 billion."
+  },
+  {
+    "q": "5 GB of new data a day, kept a year, with 3 replicas, needs roughly...",
+    "options": [
+      "5.5 TB",
+      "1.8 TB",
+      "15 GB",
+      "55 TB"
+    ],
+    "answer": 0,
+    "why": "5 GB x 365 is about 1.8 TB, times 3 is about 5.5 TB."
+  },
+  {
+    "q": "Which is a common estimation mistake?",
+    "options": [
+      "Rounding 86,400 to 100,000",
+      "Stating assumptions",
+      "Mixing bits and bytes",
+      "Turning numbers into design decisions"
+    ],
+    "answer": 2,
+    "why": "Network speeds are often quoted in bits; storage in bytes."
+  },
+  {
+    "q": "Your hot data estimate is 2 TB. What does that imply?",
+    "options": [
+      "Store it on one cache node",
+      "Shard the cache or cache smaller objects",
+      "Skip caching",
+      "Use a single SSD"
+    ],
+    "answer": 1,
+    "why": "2 TB will not fit in one machine's memory."
+  }
+]
