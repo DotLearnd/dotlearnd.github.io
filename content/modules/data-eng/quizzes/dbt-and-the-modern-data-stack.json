@@ -1,0 +1,79 @@
+[
+  {
+    "q": "In ELT, where does transformation happen?",
+    "options": [
+      "Inside the warehouse after raw data is loaded",
+      "Before data leaves the source database",
+      "In the BI tool",
+      "On each analyst's laptop"
+    ],
+    "answer": 0,
+    "why": "dbt runs SQL inside the warehouse on raw tables."
+  },
+  {
+    "q": "Why use {{ ref('stg_orders') }} instead of a table name?",
+    "options": [
+      "It is faster SQL",
+      "It lets dbt build the dependency graph and resolve the right schema per environment",
+      "It encrypts the table",
+      "It disables tests"
+    ],
+    "answer": 1,
+    "why": "ref is how dbt knows the build order."
+  },
+  {
+    "q": "Which layer should be the only one reading from source()?",
+    "options": [
+      "Marts",
+      "Intermediate",
+      "Staging",
+      "Snapshots only"
+    ],
+    "answer": 2,
+    "why": "Staging cleans each raw table once; everything else builds on it."
+  },
+  {
+    "q": "An event table grows by 50 million rows a day. Which materialisation fits?",
+    "options": [
+      "view",
+      "table",
+      "ephemeral",
+      "incremental"
+    ],
+    "answer": 3,
+    "why": "Only new or changed rows are processed each run."
+  },
+  {
+    "q": "In an incremental model, what does a lookback window plus unique_key achieve?",
+    "options": [
+      "Catches late-arriving rows and merges them without duplicates",
+      "Deletes old data",
+      "Speeds up full refreshes",
+      "Hides failed tests"
+    ],
+    "answer": 0,
+    "why": "Reprocessing a few hours is safe because rows merge on the key."
+  },
+  {
+    "q": "Which is NOT one of dbt's four built-in generic tests?",
+    "options": [
+      "unique",
+      "not_null",
+      "row_count_between",
+      "relationships"
+    ],
+    "answer": 2,
+    "why": "The four are unique, not_null, accepted_values and relationships; others come from packages."
+  },
+  {
+    "q": "How does dbt keep history of a slowly changing dimension?",
+    "options": [
+      "Incremental models only",
+      "Snapshots with valid-from and valid-to columns",
+      "Views",
+      "Macros"
+    ],
+    "answer": 1,
+    "why": "Snapshots implement SCD type 2."
+  }
+]

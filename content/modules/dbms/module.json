@@ -5,7 +5,8 @@
       "blurb": "How relational databases model data, and the core SQL you will write every day.",
       "articles": [
         "relational-model-keys-and-er",
-        "sql-basics"
+        "sql-basics",
+        "sql-vs-nosql-and-database-types"
       ]
     },
     {
@@ -13,7 +14,8 @@
       "blurb": "Combine tables with joins and subqueries, then summarise and rank rows with GROUP BY and window functions.",
       "articles": [
         "joins-and-subqueries",
-        "grouping-and-window-functions"
+        "grouping-and-window-functions",
+        "ctes-recursive-queries-and-pivots"
       ]
     },
     {
@@ -30,7 +32,8 @@
       "blurb": "Ten classic SQL interview problems, solved and explained step by step.",
       "articles": [
         "sql-interview-problems",
-        "schema-design-interview"
+        "schema-design-interview",
+        "query-optimisation-interview"
       ]
     }
   ]

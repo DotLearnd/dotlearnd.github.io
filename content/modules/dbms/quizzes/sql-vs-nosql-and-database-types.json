@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Which database type fits sessions, caching and counters best?",
+    "options": [
+      "Graph",
+      "Key-value",
+      "Wide-column",
+      "Time-series"
+    ],
+    "answer": 1,
+    "why": "Fast lookups and updates by key, often in memory, like Redis."
+  },
+  {
+    "q": "What does the A in ACID guarantee?",
+    "options": [
+      "A transaction happens completely or not at all",
+      "Data is always available",
+      "Queries are automatic",
+      "Replicas agree eventually"
+    ],
+    "answer": 0,
+    "why": "Atomicity: a money transfer can't half-happen."
+  },
+  {
+    "q": "Which workload suits a wide-column store like Cassandra?",
+    "options": [
+      "Complex ad-hoc joins",
+      "Small apps with a few users",
+      "Deep friend-of-friend queries",
+      "Massive write-heavy events read by partition key"
+    ],
+    "answer": 3,
+    "why": "It is built for huge write volumes with queries designed per table."
+  },
+  {
+    "q": "In a document database, what should usually be embedded?",
+    "options": [
+      "Data shared by many documents and updated often",
+      "Everything, always",
+      "Data owned by the parent and read together, like order items",
+      "Nothing, always reference"
+    ],
+    "answer": 2,
+    "why": "Shared or independently updated data is better referenced."
+  },
+  {
+    "q": "What does eventual consistency mean?",
+    "options": [
+      "Writes are lost eventually",
+      "Replicas may briefly differ but converge if writes stop",
+      "Every read sees the latest write",
+      "Transactions are serialisable"
+    ],
+    "answer": 1,
+    "why": "It trades immediate agreement for availability."
+  },
+  {
+    "q": "Which database type is best for finding fraud rings several hops apart?",
+    "options": [
+      "Graph",
+      "Key-value",
+      "Time-series",
+      "Document"
+    ],
+    "answer": 0,
+    "why": "Graph databases traverse relationships efficiently."
+  },
+  {
+    "q": "For a typical e-commerce site, what is a sensible primary database for orders and payments?",
+    "options": [
+      "A search engine",
+      "A vector database",
+      "Only a cache",
+      "A relational database such as PostgreSQL"
+    ],
+    "answer": 3,
+    "why": "Relationships and transactions matter most for money and inventory."
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Which signal answers 'did the expected amount of data arrive?'",
+    "options": [
+      "Freshness",
+      "Schema",
+      "Volume",
+      "Lineage"
+    ],
+    "answer": 2,
+    "why": "Volume compares row counts with what is normal."
+  },
+  {
+    "q": "Why compare today's row count with the same weekday's average instead of a fixed number?",
+    "options": [
+      "It's cheaper",
+      "Traffic follows weekly patterns, so a seasonal baseline avoids false alarms",
+      "Fixed numbers are not allowed in SQL",
+      "It removes duplicates"
+    ],
+    "answer": 1,
+    "why": "Sunday is not Monday."
+  },
+  {
+    "q": "What does lineage help you do during an incident?",
+    "options": [
+      "Find where a problem started and which tables and dashboards it affects",
+      "Encrypt data",
+      "Speed up queries",
+      "Rename columns"
+    ],
+    "answer": 0,
+    "why": "Trace upstream for the cause and downstream for the impact."
+  },
+  {
+    "q": "A dashboard shows revenue down 40%. What is an early step?",
+    "options": [
+      "Delete the dashboard",
+      "Rerun every pipeline",
+      "Email all customers",
+      "Compare with an independent source like payment provider totals"
+    ],
+    "answer": 3,
+    "why": "First confirm whether it's a data problem or a real business change."
+  },
+  {
+    "q": "What makes a backfill idempotent?",
+    "options": [
+      "Running it twice appends twice",
+      "Rerunning a date replaces that date's data, via partition overwrite or merge on keys",
+      "It runs only once",
+      "It skips validation"
+    ],
+    "answer": 1,
+    "why": "Then reruns can't create duplicates."
+  },
+  {
+    "q": "Which action item is best after a data incident?",
+    "options": [
+      "Be more careful next time",
+      "Blame the engineer who renamed the field",
+      "Add a volume check on the staging events table comparing Android share with the 7-day average",
+      "Stop all deploys forever"
+    ],
+    "answer": 2,
+    "why": "Specific, owned, system-level fixes prevent repeats."
+  },
+  {
+    "q": "Which tables should page someone at night?",
+    "options": [
+      "Tier 1 tables whose SLA was breached",
+      "Every table",
+      "Only test tables",
+      "None ever"
+    ],
+    "answer": 0,
+    "why": "Paging on everything causes alert fatigue."
+  }
+]

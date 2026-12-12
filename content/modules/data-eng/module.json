@@ -5,7 +5,8 @@
       "blurb": "How analytical data is modelled and how it moves from source systems into a warehouse.",
       "articles": [
         "data-modelling-and-warehousing",
-        "etl-elt-and-orchestration"
+        "etl-elt-and-orchestration",
+        "dbt-and-the-modern-data-stack"
       ]
     },
     {
@@ -22,7 +23,8 @@
       "blurb": "Testing data, change data capture and the SQL patterns data engineers are asked about.",
       "articles": [
         "data-quality-and-sql",
-        "data-contracts-lineage-and-governance"
+        "data-contracts-lineage-and-governance",
+        "data-observability-and-incidents"
       ]
     }
   ]

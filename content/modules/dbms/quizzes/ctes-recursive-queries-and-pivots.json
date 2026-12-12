@@ -1,0 +1,79 @@
+[
+  {
+    "q": "What are the two parts of a recursive CTE?",
+    "options": [
+      "A SELECT and an ORDER BY",
+      "An anchor query and a recursive part joined with UNION ALL",
+      "Two window functions",
+      "A view and a table"
+    ],
+    "answer": 1,
+    "why": "The recursive part joins back to the CTE until no new rows appear."
+  },
+  {
+    "q": "How do you make days with zero signups appear in a daily report?",
+    "options": [
+      "Use INNER JOIN",
+      "Use DISTINCT",
+      "Use ORDER BY date",
+      "Generate a full date series and LEFT JOIN signups to it"
+    ],
+    "answer": 3,
+    "why": "Without a calendar, missing days simply disappear."
+  },
+  {
+    "q": "Which expression counts only cancelled orders inside a single aggregate query?",
+    "options": [
+      "count(*) filter (where status = 'cancelled')",
+      "count(status = 'cancelled')",
+      "sum(status)",
+      "count(distinct cancelled)"
+    ],
+    "answer": 0,
+    "why": "FILTER or sum(case when ... then 1 else 0 end) is conditional aggregation."
+  },
+  {
+    "q": "Why write 100.0 * a / b instead of 100 * a / b?",
+    "options": [
+      "It's shorter",
+      "It sorts the result",
+      "To avoid integer division truncating the result",
+      "To avoid NULLs"
+    ],
+    "answer": 2,
+    "why": "Integer division throws away the decimals."
+  },
+  {
+    "q": "What does nullif(prev, 0) prevent?",
+    "options": [
+      "Duplicates",
+      "Division by zero errors",
+      "Slow queries",
+      "Negative numbers"
+    ],
+    "answer": 1,
+    "why": "Dividing by NULL gives NULL instead of an error."
+  },
+  {
+    "q": "When can CROSS JOIN LATERAL beat ROW_NUMBER for 'top 3 per customer'?",
+    "options": [
+      "When an index lets each customer's lookup stop after three rows",
+      "Never",
+      "Only on tables with no indexes",
+      "Only in MySQL 5"
+    ],
+    "answer": 0,
+    "why": "It avoids ranking every row of the big table."
+  },
+  {
+    "q": "Which returns customers who ordered in 2025 but not in 2026?",
+    "options": [
+      "UNION",
+      "UNION ALL",
+      "INTERSECT",
+      "EXCEPT"
+    ],
+    "answer": 3,
+    "why": "EXCEPT keeps rows in the first result that are not in the second."
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "q": "EXPLAIN ANALYZE shows 'Rows Removed by Filter: 4999991' on a Seq Scan returning 9 rows. What is the likely fix?",
+    "options": [
+      "Add more RAM",
+      "An index matching the filter columns",
+      "Use SELECT DISTINCT",
+      "Increase LIMIT"
+    ],
+    "answer": 1,
+    "why": "The database reads the whole table to find a few rows."
+  },
+  {
+    "q": "Which predicate can use an index on created_at?",
+    "options": [
+      "date(created_at) = '2026-12-01'",
+      "extract(day from created_at) = 1",
+      "created_at >= '2026-12-01' and created_at < '2026-12-02'",
+      "cast(created_at as text) like '2026-12-01%'"
+    ],
+    "answer": 2,
+    "why": "Functions on the column usually block index use; a range on the raw column doesn't."
+  },
+  {
+    "q": "Why does OFFSET 100000 get slow?",
+    "options": [
+      "The database reads and discards all skipped rows",
+      "OFFSET disables indexes completely",
+      "It locks the table",
+      "It sorts twice"
+    ],
+    "answer": 0,
+    "why": "Keyset pagination avoids that work."
+  },
+  {
+    "q": "An endpoint runs 101 nearly identical queries per request. What is this?",
+    "options": [
+      "A deadlock",
+      "Table bloat",
+      "Index-only scan",
+      "The N+1 query problem"
+    ],
+    "answer": 3,
+    "why": "Use a join or batched eager loading."
+  },
+  {
+    "q": "Estimated rows 10, actual rows 500,000. What should you check?",
+    "options": [
+      "Network latency",
+      "Statistics: run ANALYZE and look at data distribution",
+      "Disk encryption",
+      "Connection pool size"
+    ],
+    "answer": 1,
+    "why": "Bad estimates lead the planner to bad plans."
+  },
+  {
+    "q": "Which join algorithm suits a small outer side with an index on the inner join key?",
+    "options": [
+      "Nested loop",
+      "Hash join",
+      "Merge join",
+      "Cross join"
+    ],
+    "answer": 0,
+    "why": "Each outer row does a quick index lookup."
+  },
+  {
+    "q": "A dashboard runs the same heavy aggregate every minute. Which structural fix fits?",
+    "options": [
+      "Drop the indexes",
+      "Use OFFSET",
+      "A materialised view or summary table refreshed on a schedule",
+      "SELECT * instead"
+    ],
+    "answer": 2,
+    "why": "Precompute expensive results that many reads need."
+  }
+]

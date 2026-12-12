@@ -992,6 +992,12 @@
     "lesson": "etl-elt-and-orchestration"
    },
    {
+    "title": "Add data tests to your DAG (dbt Developer Hub)",
+    "url": "https://docs.getdbt.com/docs/build/data-tests",
+    "note": "generic and singular tests with examples",
+    "lesson": "dbt-and-the-modern-data-stack"
+   },
+   {
     "title": "Apache Parquet documentation",
     "url": "https://parquet.apache.org/docs/",
     "note": "",
@@ -1082,12 +1088,6 @@
     "lesson": "data-quality-and-sql"
    },
    {
-    "title": "dbt documentation: data tests",
-    "url": "https://docs.getdbt.com/docs/build/data-tests",
-    "note": "",
-    "lesson": "data-quality-and-sql"
-   },
-   {
     "title": "Data contracts guide (datacontract.com)",
     "url": "https://datacontract.com/",
     "note": "the open data contract standard and tooling",
@@ -1098,6 +1098,12 @@
     "url": "https://openlineage.io/docs/",
     "note": "an open standard for collecting lineage from pipelines",
     "lesson": "data-contracts-lineage-and-governance"
+   },
+   {
+    "title": "Postmortem Culture: Learning from Failure (Google SRE book)",
+    "url": "https://sre.google/sre-book/postmortem-culture/",
+    "note": "how blameless postmortems work, from the team that popularised them",
+    "lesson": "data-observability-and-incidents"
    }
   ],
   "dbms": [
@@ -1142,6 +1148,18 @@
     "url": "https://en.wikipedia.org/wiki/Null_%28SQL%29",
     "note": "",
     "lesson": "sql-basics"
+   },
+   {
+    "title": "What is NoSQL? (MongoDB)",
+    "url": "https://www.mongodb.com/resources/basics/databases/nosql-explained",
+    "note": "the four main NoSQL types with examples",
+    "lesson": "sql-vs-nosql-and-database-types"
+   },
+   {
+    "title": "Use The Index, Luke",
+    "url": "https://use-the-index-luke.com/",
+    "note": "how relational databases find data fast, which shapes when you need anything else",
+    "lesson": "sql-vs-nosql-and-database-types"
    },
    {
     "title": "PostgreSQL tutorial: Joins between tables",
@@ -1238,12 +1256,6 @@
     "url": "https://en.wikipedia.org/wiki/Isolation_%28database_systems%29",
     "note": "",
     "lesson": "transactions-and-isolation"
-   },
-   {
-    "title": "Use The Index, Luke: SQL indexing and tuning, free online book",
-    "url": "https://use-the-index-luke.com/",
-    "note": "",
-    "lesson": "indexes"
    },
    {
     "title": "PostgreSQL docs: Indexes",

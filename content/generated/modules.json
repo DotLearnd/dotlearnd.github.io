@@ -648,6 +648,15 @@
        "minutes": 12,
        "quiz": 7,
        "diagrams": 1
+      },
+      {
+       "slug": "dbt-and-the-modern-data-stack",
+       "title": "dbt and the modern data stack",
+       "summary": "How most analytics engineering and data engineering teams build warehouses today - ingestion tools, cloud warehouses, dbt models with ref and sources, staging, intermediate and mart layers, materialisations including incremental models, tests and documentation, and how it all runs in CI and production.",
+       "level": "intermediate",
+       "minutes": 17,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     },
@@ -705,6 +714,15 @@
        "minutes": 15,
        "quiz": 7,
        "diagrams": 1
+      },
+      {
+       "slug": "data-observability-and-incidents",
+       "title": "Data observability and data incidents",
+       "summary": "Keeping pipelines trustworthy once they are in production - the five signals (freshness, volume, schema, distribution, lineage), data SLAs, alerting without noise, a step-by-step playbook for a broken dashboard, safe backfills, and blameless postmortems for data teams.",
+       "level": "advanced",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     }
@@ -734,6 +752,15 @@
        "minutes": 12,
        "quiz": 7,
        "diagrams": 1
+      },
+      {
+       "slug": "sql-vs-nosql-and-database-types",
+       "title": "SQL versus NoSQL and the main database types",
+       "summary": "When to use a relational database and when another model fits better - document, key-value, wide-column, graph, search, time-series and vector databases, what ACID and BASE mean, schema-on-write versus schema-on-read, and a practical way to answer \"which database would you choose?\" in interviews.",
+       "level": "beginner",
+       "minutes": 15,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -758,6 +785,15 @@
        "minutes": 14,
        "quiz": 7,
        "diagrams": 1
+      },
+      {
+       "slug": "ctes-recursive-queries-and-pivots",
+       "title": "CTEs, recursive queries, pivots and advanced SQL",
+       "summary": "The SQL that separates good candidates from great ones - common table expressions for readable multi-step queries, recursive CTEs for hierarchies and date series, CASE-based pivots and FILTER, CROSS JOIN LATERAL for top-n per group, set operations, and conditional aggregation - with interview problems solved step by step.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -813,6 +849,15 @@
        "summary": "A repeatable method for \"design the database for X\" questions - entities, relationships, keys, constraints, indexes and trade-offs - worked through for a food delivery app, with the follow-up questions interviewers ask.",
        "level": "intermediate",
        "minutes": 16,
+       "quiz": 7,
+       "diagrams": 0
+      },
+      {
+       "slug": "query-optimisation-interview",
+       "title": "Query optimisation for interviews and real systems",
+       "summary": "How to make a slow query fast - reading EXPLAIN ANALYZE, sargable predicates, why functions on columns kill indexes, keyset versus OFFSET pagination, the N+1 query problem, join algorithms, statistics and VACUUM, partitioning and when to denormalise - with before and after examples.",
+       "level": "advanced",
+       "minutes": 17,
        "quiz": 7,
        "diagrams": 0
       }
