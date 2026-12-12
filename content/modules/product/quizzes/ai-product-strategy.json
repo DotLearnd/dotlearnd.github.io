@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Which task is the best fit for an AI feature?",
+    "options": [
+      "A rule that already works perfectly",
+      "High-volume drafting where users edit before sending",
+      "A one-off decision where any error is catastrophic",
+      "A task users do not want automated"
+    ],
+    "answer": 1,
+    "why": "Imperfect output is still useful when users can check and fix it."
+  },
+  {
+    "q": "Where should a new AI feature usually start on the automation scale?",
+    "options": [
+      "Suggest or draft, with the user deciding",
+      "Fully automatic",
+      "Act without reporting",
+      "Hidden from users"
+    ],
+    "answer": 0,
+    "why": "Start low, measure acceptance, and move up as trust grows."
+  },
+  {
+    "q": "What is a golden dataset for?",
+    "options": [
+      "Training marketing staff",
+      "Storing backups",
+      "Pricing the product",
+      "Checking quality before each prompt or model change ships"
+    ],
+    "answer": 3,
+    "why": "It turns 'is it good enough?' into a measurable release gate."
+  },
+  {
+    "q": "A task uses 3,000 input tokens at 1 dollar per million and 500 output at 5 dollars per million. What does one task cost?",
+    "options": [
+      "0.55 dollars",
+      "0.055 dollars",
+      "0.0055 dollars",
+      "5.5 dollars"
+    ],
+    "answer": 2,
+    "why": "0.003 + 0.0025 = 0.0055 dollars."
+  },
+  {
+    "q": "Which metric best shows an AI drafting feature creates value?",
+    "options": [
+      "Share of drafts sent with light or no edits",
+      "Number of drafts generated",
+      "Tokens used",
+      "Number of models tried"
+    ],
+    "answer": 0,
+    "why": "Usage alone can rise while value falls; acceptance shows usefulness."
+  },
+  {
+    "q": "Which lever lowers cost per task without changing the feature?",
+    "options": [
+      "Longer prompts",
+      "Routing easy cases to a smaller model",
+      "Removing caching",
+      "Generating several answers each time"
+    ],
+    "answer": 1,
+    "why": "Smaller models handle easy cases; larger ones are reserved for hard ones."
+  },
+  {
+    "q": "What most often makes an AI product hard to copy?",
+    "options": [
+      "Using a popular model API",
+      "A long prompt",
+      "A new logo",
+      "Proprietary data, workflow integration and feedback loops"
+    ],
+    "answer": 3,
+    "why": "Competitors can call the same model, but not your data and position."
+  }
+]

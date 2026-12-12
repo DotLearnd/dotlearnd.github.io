@@ -2596,6 +2596,18 @@
     "lesson": "interfaces-abstract-classes-composition"
    },
    {
+    "title": "Java SE 21: java.lang.Object",
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html",
+    "note": "the official equals and hashCode contracts",
+    "lesson": "equality-hashing-and-immutability"
+   },
+   {
+    "title": "Python data model",
+    "url": "https://docs.python.org/3/reference/datamodel.html",
+    "note": "how `__eq__` and `__hash__` work together",
+    "lesson": "equality-hashing-and-immutability"
+   },
+   {
     "title": "Wikipedia: SOLID",
     "url": "https://en.wikipedia.org/wiki/SOLID",
     "note": "",
@@ -2630,6 +2642,12 @@
     "url": "https://refactoring.guru/refactoring/smells",
     "note": "a catalogue of smells with refactorings for each",
     "lesson": "design-principles-beyond-solid"
+   },
+   {
+    "title": "Martin Fowler: Refactoring catalogue",
+    "url": "https://refactoring.com/catalog/",
+    "note": "short definitions of the standard refactorings",
+    "lesson": "code-smells-and-refactoring"
    },
    {
     "title": "Refactoring.Guru: Creational design patterns",
@@ -3026,6 +3044,12 @@
     "lesson": "execution-with-engineering"
    },
    {
+    "title": "Atlassian: product requirements documents",
+    "url": "https://www.atlassian.com/agile/product-management/requirements",
+    "note": "structure and a template for PRDs",
+    "lesson": "writing-prds-and-specs"
+   },
+   {
     "title": "Fermi problem on Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Fermi_problem",
     "note": "",
@@ -3060,6 +3084,18 @@
     "url": "https://www.lennysnewsletter.com/",
     "note": "product management advice, many free posts on interviews and frameworks",
     "lesson": "product-case-interviews"
+   },
+   {
+    "title": "Google PAIR: People + AI Guidebook",
+    "url": "https://pair.withgoogle.com/guidebook/",
+    "note": "patterns for designing AI products people trust",
+    "lesson": "ai-product-strategy"
+   },
+   {
+    "title": "OWASP Top 10 for LLM applications",
+    "url": "https://genai.owasp.org/llm-top-10/",
+    "note": "the main security risks of LLM features",
+    "lesson": "ai-product-strategy"
    }
   ],
   "security": [

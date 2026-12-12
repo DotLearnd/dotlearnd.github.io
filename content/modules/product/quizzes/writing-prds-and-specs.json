@@ -1,0 +1,79 @@
+[
+  {
+    "q": "What should a PRD start with?",
+    "options": [
+      "The database schema",
+      "The problem, who has it and evidence for it",
+      "The release date",
+      "The UI colours"
+    ],
+    "answer": 1,
+    "why": "A clear problem lets the team find the best solution."
+  },
+  {
+    "q": "Why list non-goals?",
+    "options": [
+      "To set scope and prevent creep",
+      "To fill space",
+      "To hide features from users",
+      "Because engineers require them"
+    ],
+    "answer": 0,
+    "why": "Non-goals settle what this version will not do."
+  },
+  {
+    "q": "Which is a testable acceptance criterion?",
+    "options": [
+      "The plan should be intuitive",
+      "Make it fast",
+      "Users will love it",
+      "Given a target date, when the user opens home, then up to 3 lessons for today are shown"
+    ],
+    "answer": 3,
+    "why": "Given, When, Then states exactly what must happen."
+  },
+  {
+    "q": "What is a guardrail metric?",
+    "options": [
+      "The main success metric",
+      "A metric chosen after launch",
+      "A metric that must not get worse, like crash rate",
+      "The number of story points"
+    ],
+    "answer": 2,
+    "why": "Guardrails catch harm the feature might cause elsewhere."
+  },
+  {
+    "q": "How much implementation detail should a PRD usually include?",
+    "options": [
+      "Describe what and why, and leave how to engineering unless a constraint matters",
+      "Every class and table",
+      "None at all, ever",
+      "Only the code"
+    ],
+    "answer": 0,
+    "why": "Engineers choose the how; explain constraints when they exist."
+  },
+  {
+    "q": "Engineering says the spec will not fit the deadline. What is a good response?",
+    "options": [
+      "Ask them to work weekends",
+      "Revisit must-haves, defer the rest, and update the PRD",
+      "Remove all acceptance criteria",
+      "Delay the launch without discussion"
+    ],
+    "answer": 1,
+    "why": "Scope is the lever; keep the doc in step with decisions."
+  },
+  {
+    "q": "What does the MoSCoW method do?",
+    "options": [
+      "Estimates effort in hours",
+      "Measures user satisfaction",
+      "Picks a tech stack",
+      "Sorts requirements into must, should, could and won't have"
+    ],
+    "answer": 3,
+    "why": "It makes priorities explicit for each release."
+  }
+]

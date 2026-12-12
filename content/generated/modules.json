@@ -1676,6 +1676,15 @@
        "minutes": 13,
        "quiz": 7,
        "diagrams": 1
+      },
+      {
+       "slug": "equality-hashing-and-immutability",
+       "title": "Equality, hashing and immutability",
+       "summary": "A favourite OOP interview area - identity versus equality, the equals and hashCode contract in Java, __eq__ and __hash__ in Python, why mutable keys break hash maps, writing immutable classes, defensive copies, value objects, records and frozen dataclasses.",
+       "level": "intermediate",
+       "minutes": 15,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -1698,6 +1707,15 @@
        "summary": "The other principles interviewers expect you to name and apply - DRY, KISS, YAGNI, the Law of Demeter, high cohesion and low coupling, composition over inheritance, and \"tell, don't ask\" - each with a bad and a fixed example and the code smells that point to them.",
        "level": "intermediate",
        "minutes": 15,
+       "quiz": 7,
+       "diagrams": 0
+      },
+      {
+       "slug": "code-smells-and-refactoring",
+       "title": "Code smells and refactoring",
+       "summary": "How to spot design problems in real code and fix them safely - the common smells (long methods, large classes, duplication, feature envy, primitive obsession, long parameter lists, switch on type), the refactorings that fix them, working with tests, and how to handle \"review this code\" interview rounds.",
+       "level": "intermediate",
+       "minutes": 16,
        "quiz": 7,
        "diagrams": 0
       }
@@ -1932,6 +1950,15 @@
        "minutes": 15,
        "quiz": 7,
        "diagrams": 1
+      },
+      {
+       "slug": "writing-prds-and-specs",
+       "title": "Writing PRDs and specs engineers can build from",
+       "summary": "How to write a product requirements document that gets the right thing built - the problem and evidence, goals and non-goals, users and stories, requirements with acceptance criteria, success metrics, open questions, working with engineering and design, and the PM interview tasks built around specs.",
+       "level": "intermediate",
+       "minutes": 15,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -1954,6 +1981,15 @@
        "summary": "How to run a product case from start to finish - clarify, users, problems, solutions, prioritise, measure - with two full worked cases (improve Swiggy reorders, design a product for first-time job seekers) and a guesstimate, plus the mistakes that cost candidates the offer.",
        "level": "intermediate",
        "minutes": 17,
+       "quiz": 7,
+       "diagrams": 0
+      },
+      {
+       "slug": "ai-product-strategy",
+       "title": "AI product strategy",
+       "summary": "How product managers decide where AI belongs and how to ship it well - picking problems AI suits, designing for wrong answers, evaluation as a product requirement, build versus buy, cost and latency per task, trust and safety, metrics, pricing, defensibility, and the AI product questions PM interviews now ask.",
+       "level": "advanced",
+       "minutes": 16,
        "quiz": 7,
        "diagrams": 0
       }

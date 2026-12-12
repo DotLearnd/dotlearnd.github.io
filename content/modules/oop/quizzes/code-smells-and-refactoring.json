@@ -1,0 +1,79 @@
+[
+  {
+    "q": "What does refactoring change?",
+    "options": [
+      "Behaviour and features",
+      "Structure, without changing behaviour",
+      "Only comments",
+      "The programming language"
+    ],
+    "answer": 1,
+    "why": "Refactoring improves design while keeping what the code does the same."
+  },
+  {
+    "q": "How should you start refactoring code that has no tests?",
+    "options": [
+      "Write characterisation tests for current behaviour",
+      "Rewrite it from scratch",
+      "Delete unused code first",
+      "Change everything in one commit"
+    ],
+    "answer": 0,
+    "why": "Tests that pin today's behaviour let you change structure safely."
+  },
+  {
+    "q": "A method mostly reads another object's fields. Which smell is this?",
+    "options": [
+      "Long parameter list",
+      "Speculative generality",
+      "Data clumps",
+      "Feature envy"
+    ],
+    "answer": 3,
+    "why": "Move the method to the class whose data it uses."
+  },
+  {
+    "q": "Which fix suits a method with commented sections like 'validate' and 'compute total'?",
+    "options": [
+      "Inline Method",
+      "Add more comments",
+      "Extract Method",
+      "Rename Class"
+    ],
+    "answer": 2,
+    "why": "Each section becomes a named, testable function."
+  },
+  {
+    "q": "Money stored as a double and currency as a string is an example of...",
+    "options": [
+      "Primitive obsession",
+      "Message chains",
+      "Shotgun surgery",
+      "Divergent change"
+    ],
+    "answer": 0,
+    "why": "A small Money value type validates once and avoids float errors."
+  },
+  {
+    "q": "When is a type switch most clearly a smell?",
+    "options": [
+      "When it appears once in a factory",
+      "When the same switch is repeated across many places",
+      "When it has a default branch",
+      "When it uses enums"
+    ],
+    "answer": 1,
+    "why": "Every new type then needs edits in many places."
+  },
+  {
+    "q": "In a 'review this code' round, what should you raise first?",
+    "options": [
+      "Variable naming style",
+      "Line length",
+      "Bracket placement",
+      "Bugs, security and other correctness risks"
+    ],
+    "answer": 3,
+    "why": "Correctness and risk matter more than style, then design, then readability."
+  }
+]

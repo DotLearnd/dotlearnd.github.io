@@ -1,0 +1,79 @@
+[
+  {
+    "q": "In Java, what does == compare for two object references?",
+    "options": [
+      "Their field values",
+      "Whether they are the same object",
+      "Their hash codes",
+      "Their string forms"
+    ],
+    "answer": 1,
+    "why": "== checks identity; equals checks logical value when overridden."
+  },
+  {
+    "q": "What must be true if a.equals(b) is true?",
+    "options": [
+      "a.hashCode() == b.hashCode()",
+      "a == b",
+      "a and b are the same class instance",
+      "a.toString() is empty"
+    ],
+    "answer": 0,
+    "why": "Equal objects must share a hash code for hash collections to work."
+  },
+  {
+    "q": "What does Python do if a class defines __eq__ but not __hash__?",
+    "options": [
+      "Uses identity hashing",
+      "Raises an error at class creation",
+      "Hashes the first attribute",
+      "Makes instances unhashable"
+    ],
+    "answer": 3,
+    "why": "Python sets __hash__ to None so the objects cannot be keys by accident."
+  },
+  {
+    "q": "A key in a HashMap has a field changed that its hashCode uses. What happens?",
+    "options": [
+      "The map updates automatically",
+      "The map throws an exception",
+      "Lookups for that key may fail",
+      "Nothing changes"
+    ],
+    "answer": 2,
+    "why": "The entry stays in its old bucket while lookups search the new one."
+  },
+  {
+    "q": "Which step is part of making a Java class immutable?",
+    "options": [
+      "Defensive copies of mutable inputs and outputs",
+      "Adding setters",
+      "Making fields protected",
+      "Overriding finalize"
+    ],
+    "answer": 0,
+    "why": "Without copies, callers can change internal state from outside."
+  },
+  {
+    "q": "Which Python type can be a dictionary key?",
+    "options": [
+      "list",
+      "dict",
+      "tuple of integers",
+      "set"
+    ],
+    "answer": 2,
+    "why": "Tuples of immutable items are hashable."
+  },
+  {
+    "q": "In domain design, how should a Money value object be compared?",
+    "options": [
+      "By memory address",
+      "By value, and it should be immutable",
+      "By a database id",
+      "It should not be compared"
+    ],
+    "answer": 1,
+    "why": "Value objects are defined by their values, unlike entities with identities."
+  }
+]

@@ -14,7 +14,8 @@
       "blurb": "The technical depth a TPM needs and how to ship with a team.",
       "articles": [
         "technical-depth-for-tpms",
-        "execution-with-engineering"
+        "execution-with-engineering",
+        "writing-prds-and-specs"
       ]
     },
     {
@@ -22,7 +23,8 @@
       "blurb": "Market sizing, competition, go-to-market and pricing questions.",
       "articles": [
         "product-strategy-and-estimation",
-        "product-case-interviews"
+        "product-case-interviews",
+        "ai-product-strategy"
       ]
     }
   ]
