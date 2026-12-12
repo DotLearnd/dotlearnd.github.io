@@ -29,17 +29,25 @@
 
 /* Progress rings */
 .ring { flex: none; overflow: visible; }
-.ring-track { fill: none; stroke: var(--surface-2); stroke-width: 9; }
+.ring-track { fill: color-mix(in srgb, var(--gold) 6%, transparent); stroke: var(--border-2); stroke-width: 9; }
 .ring-fill { fill: none; stroke: var(--gold); stroke-width: 9; stroke-linecap: round; transition: stroke-dashoffset 1.3s cubic-bezier(.2,.8,.2,1); filter: drop-shadow(0 0 6px color-mix(in srgb, var(--gold) 45%, transparent)); }
 .ring-text { fill: var(--text); font: 700 21px var(--mono); }
 .ring-row { display: flex; align-items: center; gap: 14px; padding: 8px 10px; border-radius: 14px; color: var(--text); border: 1px solid transparent; transition: background 0.2s, border-color 0.2s, transform 0.2s; }
 .ring-row:hover { background: var(--gold-soft); border-color: var(--gold-line); text-decoration: none; transform: translateX(3px); }
 
+.next-row { display: flex; align-items: center; gap: 12px; padding: 9px 10px; border-radius: 12px; color: var(--text); background: var(--bg-2); border: 1px solid var(--border); transition: border-color 0.2s, transform 0.2s, background 0.2s; }
+.next-row:hover { border-color: var(--gold-line); background: var(--gold-soft); text-decoration: none; transform: translateX(3px); }
+.next-title { display: block; font-weight: 600; font-size: 0.9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.next-dot { flex: none; width: 26px; height: 26px; border-radius: 50%; background: conic-gradient(var(--gold) var(--p, 0%), var(--border-2) 0); -webkit-mask: radial-gradient(circle, transparent 7px, #000 8px); mask: radial-gradient(circle, transparent 7px, #000 8px); }
+.next-go { color: var(--gold-ink); transition: transform 0.2s; }
+.next-row:hover .next-go { transform: translateX(4px); }
+.week-empty { margin: 0 0 6px; }
+
 /* Streak flame */
 .tile-streak { align-items: center; text-align: center; justify-content: center; }
 .streak-flame { transform: scale(var(--s, 1)); transform-origin: 50% 90%; margin: 4px 0; }
-.streak-flame .outer { fill: var(--surface-2); }
-.streak-flame .inner { fill: var(--border-2); }
+.streak-flame .outer { fill: var(--border-2); }
+.streak-flame .inner { fill: var(--surface-2); }
 .streak-flame.lit .outer { fill: var(--gold); filter: drop-shadow(0 0 10px color-mix(in srgb, var(--gold) 55%, transparent)); }
 .streak-flame.lit .inner { fill: #d5f5ef; }
 .streak-flame.lit { animation: flicker 1.6s ease-in-out infinite; }

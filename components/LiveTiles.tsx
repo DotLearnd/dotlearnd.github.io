@@ -89,6 +89,7 @@ export function WeekBars({ activity }: { activity: Record<string, number> }) {
   const name = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString('en', { weekday: 'short' });
   return (
     <div>
+      {total === 0 && <p className="small muted week-empty">Nothing done yet this week. One lesson lights up today&apos;s bar.</p>}
       <div className="week-bars" role="img" aria-label={`Last 7 days: ${total} things done`}>
         {days.map((d, i) => (
           <div key={d} className="wb">

@@ -59,7 +59,7 @@ function Landing() {
           ['🔥', 'Stay motivated', 'Streaks, points, badges, an activity heatmap and one global leaderboard.'],
           ['⇩', 'Works offline', 'Install it on your phone or laptop and read articles without internet.'],
         ].map(([ic, t, d]) => (
-          <div key={t} className="card feature"><span className="ic">{ic}</span><div><h3>{t}</h3><p className="muted small" style={{ margin: 0 }}>{d}</p></div></div>
+          <div key={t} className="card tile feature"><span className="ic">{ic}</span><div><h3>{t}</h3><p className="muted small" style={{ margin: 0 }}>{d}</p></div></div>
         ))}
       </section>
       <section className="section">
@@ -97,6 +97,12 @@ function Dashboard() {
     const next = inRole.find(m => { const pr = progressOf(state, m); return pr.done < pr.total; });
     return { id: r.id, name: r.name, ...t, next };
   });
+  // The next lesson in up to four of the learner's courses, so the paths tile shows where to go.
+  const upNext = liveMods.filter(m => m.id !== 'dsa').map(m => {
+    const pr = progressOf(state, m);
+    const next = startArticle(state.done, m.id, p.level);
+    return next && pr.done < pr.total ? { id: m.id, course: m.short || m.name, title: next.title, href: `/learn/${m.id}/${next.slug}/`, done: pr.done, total: pr.total, pct: pr.total ? Math.round((pr.done / pr.total) * 100) : 0 } : null;
+  }).filter((u): u is NonNullable<typeof u> => !!u).sort((a, b) => b.pct - a.pct).slice(0, 4);
   const rings = roleRings.length ? roleRings : liveMods.slice(0, 3).map(m => ({ id: m.id, name: m.name, ...progressOf(state, m), next: m }));
   return (
     <div className="page">
@@ -125,6 +131,20 @@ function Dashboard() {
               </Link>
             ))}
           </div>
+          {upNext.length > 0 && (
+            <>
+              <div className="tile-label" style={{ marginTop: 16 }}>Up next in your courses</div>
+              <div className="stack" style={{ gap: 6 }}>
+                {upNext.map(u => (
+                  <Link key={u.id} href={u.href} className="next-row">
+                    <span className="next-dot" style={{ ['--p' as string]: `${u.pct}%` }} aria-hidden="true" />
+                    <span style={{ minWidth: 0, flex: 1 }}><span className="next-title">{u.title}</span><span className="tiny muted">{u.course} · {u.done}/{u.total} read</span></span>
+                    <span className="next-go" aria-hidden="true">→</span>
+                  </Link>
+                ))}
+              </div>
+            </>
+          )}
         </div>
 
         <div className="card tile kpi tile-streak">
@@ -216,11 +236,11 @@ function Dashboard() {
 function landingLine() {
   const live = LIVE_SUBJECTS.filter(m => m.id !== 'dsa');
   const soon = MODULES.filter(m => m.status !== 'live');
-  if (!live.length) return 'DSA is live now. Databases, OS, networks, system design and 14 role paths are on the way.';
+  if (!live.length) return `DSA is live now. Databases, OS, networks, system design and ${ROLES.length} role paths are on the way.`;
   const names = live.slice(0, 5).map(m => m.short).join(', ') + (live.length > 5 ? ` and ${live.length - 5} more` : '');
   return soon.length
-    ? `DSA plus ${names}, across 14 role paths. More subjects are being written.`
-    : `DSA plus ${names}: every subject for all 14 role paths.`;
+    ? `DSA plus ${names}, across ${ROLES.length} role paths. More subjects are being written.`
+    : `DSA plus ${names}: every subject for all ${ROLES.length} role paths.`;
 }
 
 function greeting() {
