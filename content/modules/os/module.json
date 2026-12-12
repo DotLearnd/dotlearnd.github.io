@@ -3,22 +3,34 @@
     {
       "title": "Processes and scheduling",
       "blurb": "What a process and a thread really are, and how the OS decides who runs next.",
-      "articles": ["processes-and-threads", "cpu-scheduling"]
+      "articles": [
+        "processes-and-threads",
+        "cpu-scheduling"
+      ]
     },
     {
       "title": "Concurrency",
       "blurb": "Keep shared data correct with locks, semaphores and condition variables, and avoid deadlock.",
-      "articles": ["synchronisation", "deadlocks"]
+      "articles": [
+        "synchronisation",
+        "deadlocks"
+      ]
     },
     {
       "title": "Memory and storage",
       "blurb": "Paging, virtual memory and page replacement, then files, disks and I/O.",
-      "articles": ["memory-management", "file-systems-and-io"]
+      "articles": [
+        "memory-management",
+        "file-systems-and-io"
+      ]
     },
     {
       "title": "Interview practice",
       "blurb": "User and kernel mode, system calls, IPC and the OS questions interviewers love.",
-      "articles": ["os-interview-favourites"]
+      "articles": [
+        "os-interview-favourites",
+        "os-numericals-practice"
+      ]
     }
   ]
 }

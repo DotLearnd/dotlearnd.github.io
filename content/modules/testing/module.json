@@ -1,7 +1,29 @@
 {
   "sections": [
-    { "title": "Foundations", "blurb": "How testing fits into building software, and how to design test cases that find bugs.", "articles": ["testing-fundamentals", "test-design-techniques"] },
-    { "title": "Automation", "blurb": "Unit, integration, UI, API and performance tests, and the tools interviewers expect you to know.", "articles": ["test-pyramid-and-unit-testing", "ui-automation-selenium-playwright", "api-and-performance-testing"] },
-    { "title": "Strategy and interviews", "blurb": "Planning what to test, running tests in CI, and answering SDET interview questions.", "articles": ["test-strategy-ci-and-interview-questions"] }
+    {
+      "title": "Foundations",
+      "blurb": "How testing fits into building software, and how to design test cases that find bugs.",
+      "articles": [
+        "testing-fundamentals",
+        "test-design-techniques"
+      ]
+    },
+    {
+      "title": "Automation",
+      "blurb": "Unit, integration, UI, API and performance tests, and the tools interviewers expect you to know.",
+      "articles": [
+        "test-pyramid-and-unit-testing",
+        "ui-automation-selenium-playwright",
+        "api-and-performance-testing"
+      ]
+    },
+    {
+      "title": "Strategy and interviews",
+      "blurb": "Planning what to test, running tests in CI, and answering SDET interview questions.",
+      "articles": [
+        "test-strategy-ci-and-interview-questions",
+        "automation-frameworks-and-flaky-tests"
+      ]
+    }
   ]
 }

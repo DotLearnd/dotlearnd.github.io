@@ -3,17 +3,27 @@
     {
       "title": "Answering well",
       "blurb": "The structure behind every good behavioural answer, and how to prepare the stories you will tell.",
-      "articles": ["star-method", "story-bank", "hr-questions"]
+      "articles": [
+        "star-method",
+        "story-bank",
+        "hr-questions"
+      ]
     },
     {
       "title": "Harder rounds",
       "blurb": "Amazon's Leadership Principles and the questions that trip most candidates up.",
-      "articles": ["amazon-leadership-principles", "hard-behavioural-questions"]
+      "articles": [
+        "amazon-leadership-principles",
+        "hard-behavioural-questions"
+      ]
     },
     {
       "title": "Getting to the offer",
       "blurb": "Closing an interview well, comparing offers and negotiating salary in India.",
-      "articles": ["closing-and-offer-stage"]
+      "articles": [
+        "closing-and-offer-stage",
+        "salary-and-offer-negotiation"
+      ]
     }
   ]
 }

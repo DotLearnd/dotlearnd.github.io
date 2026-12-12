@@ -3,12 +3,22 @@
     {
       "title": "The method",
       "blurb": "A repeatable way to run a low-level design round, and the UML relationships you need to draw a class diagram.",
-      "articles": ["how-to-approach-lld-interview"]
+      "articles": [
+        "how-to-approach-lld-interview",
+        "uml-for-lld-interviews"
+      ]
     },
     {
       "title": "Classic designs",
       "blurb": "The designs interviewers ask most, each worked from requirements to entities, classes, code and extension questions.",
-      "articles": ["design-parking-lot", "design-elevator-system", "design-splitwise", "design-lru-cache-and-rate-limiter", "design-bookmyshow", "design-vending-machine"]
+      "articles": [
+        "design-parking-lot",
+        "design-elevator-system",
+        "design-splitwise",
+        "design-lru-cache-and-rate-limiter",
+        "design-bookmyshow",
+        "design-vending-machine"
+      ]
     }
   ]
 }

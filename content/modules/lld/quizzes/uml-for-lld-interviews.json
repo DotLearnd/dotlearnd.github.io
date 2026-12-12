@@ -1,0 +1,9 @@
+[
+  {"q": "In UML, what does the '-' symbol before an attribute mean?", "options": ["public", "private", "protected", "static"], "answer": 1, "why": "'+' is public, '-' private, '#' protected, '~' package."},
+  {"q": "A House has Rooms; deleting the House deletes its Rooms. Which relationship is this?", "options": ["Aggregation", "Association", "Composition", "Dependency"], "answer": 2, "why": "The part's lifetime depends on the whole, so it is composition (filled diamond)."},
+  {"q": "A Department has Professors, who still exist if the department closes. Which relationship?", "options": ["Aggregation", "Composition", "Inheritance", "Realisation"], "answer": 0, "why": "The parts can exist independently, so it is aggregation (hollow diamond)."},
+  {"q": "How is 'EmailNotifier implements Notifier' drawn?", "options": ["Filled diamond", "Solid line with a hollow triangle", "Plain line with 1..*", "Dashed line with a hollow triangle pointing at Notifier"], "answer": 3, "why": "Realisation uses a dashed line and a hollow triangle at the interface."},
+  {"q": "What does the multiplicity 0..5 on Member to Loan express?", "options": ["Exactly five loans", "A member can have between zero and five loans", "Five members per loan", "Loans last five days"], "answer": 1, "why": "It shows the borrowing limit directly on the diagram."},
+  {"q": "Why do loans point to BookCopy but reservations point to Book?", "options": ["A loan is for one physical item; a reservation is for any copy of the title", "Reservations are cheaper", "BookCopy has no id", "UML requires it"], "answer": 0, "why": "You borrow a specific copy but reserve the title."},
+  {"q": "When is a sequence diagram most useful in an LLD round?", "options": ["To list every class", "To show visibility", "To show the order of calls in one important flow", "To replace code"], "answer": 2, "why": "It shows who calls whom over time for a single use case."}
+]

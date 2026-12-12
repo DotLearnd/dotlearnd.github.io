@@ -1,0 +1,9 @@
+[
+  {"q": "A process arrives at 2, has burst 4 and completes at 11. What is its waiting time?", "options": ["9", "5", "7", "4"], "answer": 1, "why": "TAT = 11 − 2 = 9; WT = 9 − 4 = 5."},
+  {"q": "With a 4 KB page size and 32-bit logical addresses, how many bits are the offset?", "options": ["10", "20", "12", "16"], "answer": 2, "why": "4 KB = 2^12 bytes, so 12 offset bits and 20 page-number bits."},
+  {"q": "TLB 20 ns, memory 100 ns, hit ratio 90%, single-level page table. Effective access time?", "options": ["130 ns", "120 ns", "140 ns", "110 ns"], "answer": 0, "why": "0.9 × 120 + 0.1 × 220 = 108 + 22 = 130 ns."},
+  {"q": "Which algorithm can suffer from Belady's anomaly?", "options": ["LRU", "Optimal", "LFU with aging", "FIFO"], "answer": 3, "why": "FIFO is not a stack algorithm, so more frames can mean more faults."},
+  {"q": "A counting semaphore starts at 5. After 7 P and 3 V operations, what is its value?", "options": ["1", "-2", "15", "5"], "answer": 0, "why": "5 − 7 + 3 = 1."},
+  {"q": "How many times does printf run after four sequential fork() calls?", "options": ["4", "8", "16", "15"], "answer": 2, "why": "Each fork doubles the processes: 2^4 = 16."},
+  {"q": "Head at 50, requests 40 and 60 only. Using SSTF, which is served first?", "options": ["60, it is larger", "40 or 60, both are 10 away, so it depends on the tie-break rule", "Neither, SSTF waits", "40, always"], "answer": 1, "why": "Both are equally near; state the tie-breaking assumption in your answer."}
+]

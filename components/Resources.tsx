@@ -156,3 +156,31 @@ export function ResourcesPage() {
     </div>
   );
 }
+
+/** Under each module of a course: the blogs, docs and videos its lessons point to, in one list. */
+export function ModuleReading({ course, lessons, title }: { course: string; lessons: string[]; title: string }) {
+  const set = new Set(lessons);
+  const links = readingFor(course).filter(r => set.has(r.lesson));
+  const vids = VIDEOS.filter(v => lessons.some(l => v.in.includes(`${course}/${l}`)));
+  if (!links.length && !vids.length) return null;
+  const parts = [links.length ? `${links.length} read${links.length === 1 ? '' : 's'}` : '', vids.length ? `${vids.length} video${vids.length === 1 ? '' : 's'}` : ''].filter(Boolean).join(' and ');
+  return (
+    <details className="module-reading" aria-label={`Read and watch for ${title}`}>
+      <summary>Read and watch for this module <span className="muted">· {parts}</span></summary>
+      <ul className="res-list">
+        {vids.map(v => (
+          <li key={v.id} className="res-link">
+            <a href={watchUrl(v.id)} target="_blank" rel="noopener noreferrer">{v.title}</a>
+            <span className="small muted"> · video by {v.channel}</span>
+          </li>
+        ))}
+        {links.map(r => (
+          <li key={r.url} className="res-link">
+            <a href={r.url} target="_blank" rel="noopener noreferrer">{r.title}</a>
+            {r.note && <span className="small muted"> · {r.note}</span>}
+          </li>
+        ))}
+      </ul>
+    </details>
+  );
+}

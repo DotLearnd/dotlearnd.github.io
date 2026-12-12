@@ -5,7 +5,7 @@
 // that use it.
 import Link from 'next/link';
 import { ExtraContent } from './ExtraContent';
-import { CourseResources } from './Resources';
+import { CourseResources, ModuleReading } from './Resources';
 import { videosFor } from '@/lib/resources';
 import { useState } from 'react';
 import { useStore } from './Store';
@@ -150,6 +150,7 @@ export function ModuleOverview({ id }: { id: string }) {
                 );
               })}
             </div>
+            <ModuleReading course={id} lessons={s.articles.map(a => a.slug)} title={s.title} />
           </section>
         );
       })}

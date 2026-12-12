@@ -3,22 +3,35 @@
     {
       "title": "Foundations",
       "blurb": "How relational databases model data, and the core SQL you will write every day.",
-      "articles": ["relational-model-keys-and-er", "sql-basics"]
+      "articles": [
+        "relational-model-keys-and-er",
+        "sql-basics"
+      ]
     },
     {
       "title": "Querying like a pro",
       "blurb": "Combine tables with joins and subqueries, then summarise and rank rows with GROUP BY and window functions.",
-      "articles": ["joins-and-subqueries", "grouping-and-window-functions"]
+      "articles": [
+        "joins-and-subqueries",
+        "grouping-and-window-functions"
+      ]
     },
     {
       "title": "Designing and running databases",
       "blurb": "Normalise a schema, keep data correct under concurrency, and make queries fast with indexes.",
-      "articles": ["normalisation", "transactions-and-isolation", "indexes"]
+      "articles": [
+        "normalisation",
+        "transactions-and-isolation",
+        "indexes"
+      ]
     },
     {
       "title": "Interview practice",
       "blurb": "Ten classic SQL interview problems, solved and explained step by step.",
-      "articles": ["sql-interview-problems"]
+      "articles": [
+        "sql-interview-problems",
+        "schema-design-interview"
+      ]
     }
   ]
 }

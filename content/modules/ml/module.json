@@ -3,17 +3,29 @@
     {
       "title": "Classic machine learning",
       "blurb": "How models learn from data, the core algorithms, and how to tell whether a model is any good.",
-      "articles": ["ml-foundations", "linear-and-logistic-regression", "trees-ensembles-and-classic-algorithms", "evaluation-metrics"]
+      "articles": [
+        "ml-foundations",
+        "linear-and-logistic-regression",
+        "trees-ensembles-and-classic-algorithms",
+        "evaluation-metrics"
+      ]
     },
     {
       "title": "Deep learning and LLMs",
       "blurb": "Neural networks, transformers and large language models, and how to build applications on top of them.",
-      "articles": ["neural-networks-and-deep-learning", "transformers-and-llms", "building-llm-applications"]
+      "articles": [
+        "neural-networks-and-deep-learning",
+        "transformers-and-llms",
+        "building-llm-applications"
+      ]
     },
     {
       "title": "ML in production",
       "blurb": "Designing a complete ML system: framing, data, training, serving and monitoring.",
-      "articles": ["ml-system-design"]
+      "articles": [
+        "ml-system-design",
+        "mlops-deployment-and-monitoring"
+      ]
     }
   ]
 }

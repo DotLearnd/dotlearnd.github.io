@@ -1,0 +1,9 @@
+[
+  {"q": "How should a many-to-many relationship between orders and menu items be stored?", "options": ["A comma-separated list of item ids in orders", "A junction table such as order_items", "A JSON column on menu_items", "Duplicate the order row per item"], "answer": 1, "why": "A junction table holds one row per pair and can carry quantity and price."},
+  {"q": "Why copy unit_price into order_items?", "options": ["To save space", "Because joins are slow", "So past orders keep the price actually paid even if the menu changes", "It is required by SQL"], "answer": 2, "why": "It is a deliberate snapshot for history."},
+  {"q": "What is the safest type for money in a database?", "options": ["FLOAT", "Integer paise or a fixed DECIMAL", "TEXT", "DOUBLE PRECISION"], "answer": 1, "why": "Floating point cannot represent most decimal fractions exactly."},
+  {"q": "Which constraint stops a negative price?", "options": ["CHECK (price_paise > 0)", "UNIQUE", "PRIMARY KEY", "DEFAULT 0"], "answer": 0, "why": "A check constraint rejects rows that break the rule."},
+  {"q": "Which index best serves 'show this customer's latest orders'?", "options": ["(status)", "(total_paise)", "(created_at) alone", "(customer_id, created_at DESC)"], "answer": 3, "why": "It filters by customer and returns rows already sorted by time."},
+  {"q": "How do you keep a full history of an order's status changes?", "options": ["Overwrite the status column only", "An append-only order_status_events table", "Delete and re-insert the order", "Store it in a log file"], "answer": 1, "why": "Append a row per change; keep the current status on orders for fast reads."},
+  {"q": "In PostgreSQL, are foreign key columns indexed automatically?", "options": ["Yes, always", "Only for integers", "No, you usually add those indexes yourself", "Only on primary keys of the child"], "answer": 2, "why": "PostgreSQL indexes the referenced primary key but not the referencing column."}
+]

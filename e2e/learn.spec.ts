@@ -47,6 +47,9 @@ test.describe('Learn roadmap and modules', () => {
 
   test('LRN-10 a course shows free videos and links, and a video plays in the page', async ({ page }) => {
     await go(page, '/learn/ai-agents/');
+    const modReads = page.locator('details.module-reading').first();
+    await modReads.locator('summary').click();
+    await expect(modReads.getByRole('link').first()).toBeVisible();
     await page.getByRole('navigation', { name: 'In this course' }).getByRole('link', { name: /Watch and read/ }).click();
     const res = page.locator('#resources');
     await expect(res.getByRole('heading', { name: 'Videos' })).toBeVisible();

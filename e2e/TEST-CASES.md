@@ -62,7 +62,7 @@ Tests that are expected to fail today because of a known bug are marked **(bug)*
 | ID | Flow | Steps | Expected | Auto |
 |---|---|---|---|---|
 | LRN-01 | Paths and courses | `/learn/` (courses grouped, Path > Course > Module > Lesson strip), `/paths/`, then `/paths/sde/`; old `/learn/?role=backend` | Courses grouped; 9 path cards; SDE path lists courses in order with "Free videos for this path"; old link moves to `/paths/sde/` | yes (learn) |
-| LRN-10 | Free videos and links | `/learn/ml/#resources`, play a video; lesson `/learn/ai-agents/llm-calls/`; `/resources/` filtered to GTM | Watch and read shows videos, free courses, blogs and docs; play loads the youtube-nocookie player; lesson shows 2 videos; GTM filter shows 3 videos | yes (learn) |
+| LRN-10 | Free videos and links | Open a module's "Read and watch for this module" list; `/learn/ml/#resources`, play a video; lesson `/learn/ai-agents/llm-calls/`; `/resources/` filtered to GTM | Watch and read shows videos, free courses, blogs and docs; play loads the youtube-nocookie player; lesson shows 2 videos; GTM filter shows 3 videos | yes (learn) |
 | LRN-02 | Module overview | `/learn/dbms/` | Progress, sections, "Start reading" link to the first article | yes (learn) |
 | LRN-03 | Animated diagram | DBMS article with a diagram: Next, Back, Reset, Play | Step counter "Step i of N" moves; Reset returns to start; Play advances | yes (learn) |
 | LRN-04 | Mark as read | "Mark as read" on a module article | +10 points, "Read" badge, counted on the overview; unmark works | yes (learn) |

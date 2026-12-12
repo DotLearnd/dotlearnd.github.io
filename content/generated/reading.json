@@ -108,6 +108,18 @@
     "url": "https://opentelemetry.io/docs/",
     "note": "for tracing concepts",
     "lesson": "evals-observability-and-safety"
+   },
+   {
+    "title": "Prompt caching (Claude Platform Docs)",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+    "note": "how caching works, prices and rules",
+    "lesson": "cost-latency-and-reliability"
+   },
+   {
+    "title": "Latency optimization (OpenAI API docs)",
+    "url": "https://developers.openai.com/api/docs/guides/latency-optimization",
+    "note": "seven principles for faster LLM apps",
+    "lesson": "cost-latency-and-reliability"
    }
   ],
   "analytics": [
@@ -620,6 +632,18 @@
     "url": "https://www.pon.harvard.edu/category/daily/salary-negotiations/",
     "note": "",
     "lesson": "closing-and-offer-stage"
+   },
+   {
+    "title": "Ten Rules for Negotiating a Job Offer (Haseeb Qureshi)",
+    "url": "https://haseebq.com/my-ten-rules-for-negotiating-a-job-offer/",
+    "note": "the classic guide for software engineers",
+    "lesson": "salary-and-offer-negotiation"
+   },
+   {
+    "title": "Levels.fyi",
+    "url": "https://www.levels.fyi/",
+    "note": "real salary data by company and level, including India",
+    "lesson": "salary-and-offer-negotiation"
    }
   ],
   "cn": [
@@ -948,6 +972,18 @@
     "url": "https://docs.getdbt.com/docs/build/data-tests",
     "note": "",
     "lesson": "data-quality-and-sql"
+   },
+   {
+    "title": "Data contracts guide (datacontract.com)",
+    "url": "https://datacontract.com/",
+    "note": "the open data contract standard and tooling",
+    "lesson": "data-contracts-lineage-and-governance"
+   },
+   {
+    "title": "OpenLineage",
+    "url": "https://openlineage.io/docs/",
+    "note": "an open standard for collecting lineage from pipelines",
+    "lesson": "data-contracts-lineage-and-governance"
    }
   ],
   "dbms": [
@@ -1550,6 +1586,12 @@
     "url": "https://web.dev/articles/virtualize-long-lists-react-window",
     "note": "",
     "lesson": "frontend-system-design"
+   },
+   {
+    "title": "GreatFrontEnd",
+    "url": "https://www.greatfrontend.com/",
+    "note": "practice questions for frontend interviews (many free)",
+    "lesson": "frontend-machine-coding-round"
    }
   ],
   "gtm": [
@@ -1766,6 +1808,18 @@
     "url": "https://refactoring.guru/design-patterns/catalog",
     "note": "",
     "lesson": "how-to-approach-lld-interview"
+   },
+   {
+    "title": "UML class and object diagrams overview (uml-diagrams.org)",
+    "url": "https://www.uml-diagrams.org/class-diagrams-overview.html",
+    "note": "clear reference for every notation",
+    "lesson": "uml-for-lld-interviews"
+   },
+   {
+    "title": "Mermaid class diagrams",
+    "url": "https://mermaid.js.org/syntax/classDiagram.html",
+    "note": "draw UML class diagrams as text in Markdown",
+    "lesson": "uml-for-lld-interviews"
    },
    {
     "title": "Python docs: threading.Lock",
@@ -2014,6 +2068,18 @@
     "url": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning",
     "note": "",
     "lesson": "ml-system-design"
+   },
+   {
+    "title": "ML Ops: Machine Learning Operations (ml-ops.org)",
+    "url": "https://ml-ops.org/",
+    "note": "principles and the MLOps maturity model",
+    "lesson": "mlops-deployment-and-monitoring"
+   },
+   {
+    "title": "Made With ML",
+    "url": "https://madewithml.com/",
+    "note": "a free course from design to production MLOps",
+    "lesson": "mlops-deployment-and-monitoring"
    }
   ],
   "mobile": [
@@ -2258,6 +2324,18 @@
     "url": "https://www.freecodecamp.org/news/solid-principles-for-programming-and-software-design/",
     "note": "",
     "lesson": "solid-principles"
+   },
+   {
+    "title": "Yagni (Martin Fowler)",
+    "url": "https://martinfowler.com/bliki/Yagni.html",
+    "note": "what YAGNI means and what it does not",
+    "lesson": "design-principles-beyond-solid"
+   },
+   {
+    "title": "Code smells (Refactoring.Guru)",
+    "url": "https://refactoring.guru/refactoring/smells",
+    "note": "a catalogue of smells with refactorings for each",
+    "lesson": "design-principles-beyond-solid"
    },
    {
     "title": "Refactoring.Guru: Creational design patterns",
@@ -2640,6 +2718,18 @@
     "url": "https://en.wikipedia.org/wiki/Pricing_strategies",
     "note": "",
     "lesson": "product-strategy-and-estimation"
+   },
+   {
+    "title": "RICE scoring model (ProductPlan)",
+    "url": "https://www.productplan.com/glossary/rice-scoring-model/",
+    "note": "a simple, widely used prioritisation method",
+    "lesson": "product-case-interviews"
+   },
+   {
+    "title": "Lenny's Newsletter",
+    "url": "https://www.lennysnewsletter.com/",
+    "note": "product management advice, many free posts on interviews and frameworks",
+    "lesson": "product-case-interviews"
    }
   ],
   "security": [
@@ -2950,6 +3040,12 @@
     "url": "https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html",
     "note": "",
     "lesson": "test-strategy-ci-and-interview-questions"
+   },
+   {
+    "title": "Eradicating non-determinism in tests (Martin Fowler)",
+    "url": "https://martinfowler.com/articles/nonDeterminism.html",
+    "note": "the causes of flaky tests and how to remove them",
+    "lesson": "automation-frameworks-and-flaky-tests"
    }
   ]
  }

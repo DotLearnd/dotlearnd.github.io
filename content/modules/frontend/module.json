@@ -1,7 +1,30 @@
 {
   "sections": [
-    { "title": "The language and the platform", "blurb": "How JavaScript really runs, how the browser turns code into pixels, and how CSS lays out a page.", "articles": ["javascript-in-depth", "event-loop-and-async", "browser-dom-events-rendering", "css-layout"] },
-    { "title": "Building real apps", "blurb": "React from rendering to hooks, then making pages fast and usable by everyone.", "articles": ["react-fundamentals-and-hooks", "web-performance-and-accessibility"] },
-    { "title": "Design rounds", "blurb": "How to approach a frontend system design interview, with two worked designs.", "articles": ["frontend-system-design"] }
+    {
+      "title": "The language and the platform",
+      "blurb": "How JavaScript really runs, how the browser turns code into pixels, and how CSS lays out a page.",
+      "articles": [
+        "javascript-in-depth",
+        "event-loop-and-async",
+        "browser-dom-events-rendering",
+        "css-layout"
+      ]
+    },
+    {
+      "title": "Building real apps",
+      "blurb": "React from rendering to hooks, then making pages fast and usable by everyone.",
+      "articles": [
+        "react-fundamentals-and-hooks",
+        "web-performance-and-accessibility"
+      ]
+    },
+    {
+      "title": "Design rounds",
+      "blurb": "How to approach a frontend system design interview, with two worked designs.",
+      "articles": [
+        "frontend-system-design",
+        "frontend-machine-coding-round"
+      ]
+    }
   ]
 }

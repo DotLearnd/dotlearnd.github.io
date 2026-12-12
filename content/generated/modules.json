@@ -63,6 +63,15 @@
        "minutes": 15,
        "quiz": 7,
        "diagrams": 1
+      },
+      {
+       "slug": "cost-latency-and-reliability",
+       "title": "Cost, latency and reliability for LLM apps and agents",
+       "summary": "Where the money and the seconds go in an LLM feature, and the standard fixes - prompt caching, model routing, streaming, batching, retries with back-off, timeouts, fallbacks and budgets.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     }
@@ -389,6 +398,15 @@
        "minutes": 13,
        "quiz": 8,
        "diagrams": 1
+      },
+      {
+       "slug": "salary-and-offer-negotiation",
+       "title": "Reading an offer and negotiating salary (with Indian CTC explained)",
+       "summary": "How to read a CTC breakdown, what fixed pay, variable pay, joining bonus, ESOPs/RSUs, PF, gratuity and insurance really mean, how to compare two offers, and how to negotiate politely in writing and on calls.",
+       "level": "beginner",
+       "minutes": 15,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     }
@@ -552,6 +570,15 @@
        "minutes": 15,
        "quiz": 8,
        "diagrams": 2
+      },
+      {
+       "slug": "data-contracts-lineage-and-governance",
+       "title": "Data contracts, lineage, testing and governance",
+       "summary": "How teams keep data trustworthy as it flows between systems - data contracts between producers and consumers, tests in dbt, lineage graphs, freshness SLAs, ownership, PII handling and access control.",
+       "level": "intermediate",
+       "minutes": 15,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     }
@@ -653,6 +680,15 @@
        "minutes": 16,
        "quiz": 7,
        "diagrams": 1
+      },
+      {
+       "slug": "schema-design-interview",
+       "title": "Database schema design interviews, step by step",
+       "summary": "A repeatable method for \"design the database for X\" questions - entities, relationships, keys, constraints, indexes and trade-offs - worked through for a food delivery app, with the follow-up questions interviewers ask.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     }
@@ -878,6 +914,15 @@
        "minutes": 17,
        "quiz": 8,
        "diagrams": 2
+      },
+      {
+       "slug": "frontend-machine-coding-round",
+       "title": "The frontend machine coding round - debounce, autocomplete, infinite scroll and more",
+       "summary": "How the 60-90 minute machine coding round is judged, a plan for using the time, and worked solutions for the most asked problems - debounce and throttle, an autocomplete box, infinite scroll with IntersectionObserver, and a star rating widget.",
+       "level": "intermediate",
+       "minutes": 18,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     }
@@ -1055,6 +1100,15 @@
        "minutes": 14,
        "quiz": 7,
        "diagrams": 1
+      },
+      {
+       "slug": "uml-for-lld-interviews",
+       "title": "UML for low-level design interviews - class and sequence diagrams",
+       "summary": "The small part of UML you actually need in LLD rounds - classes, attributes and methods, visibility, the five relationships (association, aggregation, composition, inheritance, realisation), multiplicity, and sequence diagrams - with a worked library system.",
+       "level": "beginner",
+       "minutes": 14,
+       "quiz": 7,
+       "diagrams": 2
       }
      ]
     },
@@ -1210,6 +1264,15 @@
        "minutes": 18,
        "quiz": 8,
        "diagrams": 3
+      },
+      {
+       "slug": "mlops-deployment-and-monitoring",
+       "title": "MLOps - deploying, serving and monitoring models",
+       "summary": "What happens after the notebook - packaging a model, batch versus online serving, feature stores and training-serving skew, experiment tracking and a model registry, safe rollouts (shadow, canary, A/B), and monitoring for data drift, concept drift and silent failures.",
+       "level": "intermediate",
+       "minutes": 17,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     }
@@ -1331,6 +1394,15 @@
        "minutes": 16,
        "quiz": 7,
        "diagrams": 1
+      },
+      {
+       "slug": "design-principles-beyond-solid",
+       "title": "Design principles beyond SOLID - DRY, KISS, YAGNI, Law of Demeter, coupling and cohesion",
+       "summary": "The other principles interviewers expect you to name and apply - DRY, KISS, YAGNI, the Law of Demeter, high cohesion and low coupling, composition over inheritance, and \"tell, don't ask\" - each with a bad and a fixed example and the code smells that point to them.",
+       "level": "intermediate",
+       "minutes": 15,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -1456,6 +1528,15 @@
        "minutes": 15,
        "quiz": 8,
        "diagrams": 1
+      },
+      {
+       "slug": "os-numericals-practice",
+       "title": "OS numericals practice - scheduling, page replacement, TLB, paging and disk scheduling",
+       "summary": "Fully worked numericals of the kind asked in placement tests, GATE and interviews - round robin and SRTF with Gantt charts, FIFO, LRU and optimal page replacement, Belady's anomaly, effective access time, address translation, disk scheduling, semaphores and fork counts.",
+       "level": "intermediate",
+       "minutes": 20,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     }
@@ -1533,6 +1614,15 @@
        "minutes": 16,
        "quiz": 8,
        "diagrams": 1
+      },
+      {
+       "slug": "product-case-interviews",
+       "title": "Product case interviews, worked end to end",
+       "summary": "How to run a product case from start to finish - clarify, users, problems, solutions, prioritise, measure - with two full worked cases (improve Swiggy reorders, design a product for first-time job seekers) and a guesstimate, plus the mistakes that cost candidates the offer.",
+       "level": "intermediate",
+       "minutes": 17,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     }
@@ -1687,6 +1777,15 @@
        "minutes": 15,
        "quiz": 7,
        "diagrams": 1
+      },
+      {
+       "slug": "automation-frameworks-and-flaky-tests",
+       "title": "Designing an automation framework and fixing flaky tests",
+       "summary": "How to structure a UI and API automation framework that a team can maintain - page objects, fixtures, test data, configuration, reporting and CI - and how to find, fix and prevent flaky tests, with the framework questions SDET interviews ask.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     }

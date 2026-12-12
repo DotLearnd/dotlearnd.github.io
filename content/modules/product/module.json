@@ -1,7 +1,29 @@
 {
   "sections": [
-    { "title": "Thinking like a PM", "blurb": "Understanding users, framing problems and deciding what to build first.", "articles": ["product-sense", "prioritisation", "product-metrics"] },
-    { "title": "Working with engineering", "blurb": "The technical depth a TPM needs and how to ship with a team.", "articles": ["technical-depth-for-tpms", "execution-with-engineering"] },
-    { "title": "Strategy and estimation", "blurb": "Market sizing, competition, go-to-market and pricing questions.", "articles": ["product-strategy-and-estimation"] }
+    {
+      "title": "Thinking like a PM",
+      "blurb": "Understanding users, framing problems and deciding what to build first.",
+      "articles": [
+        "product-sense",
+        "prioritisation",
+        "product-metrics"
+      ]
+    },
+    {
+      "title": "Working with engineering",
+      "blurb": "The technical depth a TPM needs and how to ship with a team.",
+      "articles": [
+        "technical-depth-for-tpms",
+        "execution-with-engineering"
+      ]
+    },
+    {
+      "title": "Strategy and estimation",
+      "blurb": "Market sizing, competition, go-to-market and pricing questions.",
+      "articles": [
+        "product-strategy-and-estimation",
+        "product-case-interviews"
+      ]
+    }
   ]
 }

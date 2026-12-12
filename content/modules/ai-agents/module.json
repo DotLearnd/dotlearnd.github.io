@@ -3,17 +3,26 @@
     {
       "title": "Working with LLMs",
       "blurb": "What a model call really is: tokens, context, sampling, structured output and tool calling.",
-      "articles": ["llm-calls-for-engineers", "tool-calling-and-structured-output"]
+      "articles": [
+        "llm-calls-for-engineers",
+        "tool-calling-and-structured-output"
+      ]
     },
     {
       "title": "Building agents",
       "blurb": "From fixed workflows to agents that choose their own steps, and how they connect to the outside world.",
-      "articles": ["agent-patterns", "mcp-and-integrations"]
+      "articles": [
+        "agent-patterns",
+        "mcp-and-integrations"
+      ]
     },
     {
       "title": "Agents in production",
       "blurb": "Measuring quality, watching what agents do, and keeping them safe, cheap and fast.",
-      "articles": ["evals-observability-and-safety"]
+      "articles": [
+        "evals-observability-and-safety",
+        "cost-latency-and-reliability"
+      ]
     }
   ]
 }

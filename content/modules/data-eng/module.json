@@ -1,7 +1,29 @@
 {
   "sections": [
-    { "title": "Foundations", "blurb": "How analytical data is modelled and how it moves from source systems into a warehouse.", "articles": ["data-modelling-and-warehousing", "etl-elt-and-orchestration"] },
-    { "title": "Processing at scale", "blurb": "Where big data is stored, and how batch and streaming engines process it.", "articles": ["storage-formats-and-lakehouse", "batch-processing-with-spark", "streaming-and-kafka"] },
-    { "title": "Trustworthy data", "blurb": "Testing data, change data capture and the SQL patterns data engineers are asked about.", "articles": ["data-quality-and-sql"] }
+    {
+      "title": "Foundations",
+      "blurb": "How analytical data is modelled and how it moves from source systems into a warehouse.",
+      "articles": [
+        "data-modelling-and-warehousing",
+        "etl-elt-and-orchestration"
+      ]
+    },
+    {
+      "title": "Processing at scale",
+      "blurb": "Where big data is stored, and how batch and streaming engines process it.",
+      "articles": [
+        "storage-formats-and-lakehouse",
+        "batch-processing-with-spark",
+        "streaming-and-kafka"
+      ]
+    },
+    {
+      "title": "Trustworthy data",
+      "blurb": "Testing data, change data capture and the SQL patterns data engineers are asked about.",
+      "articles": [
+        "data-quality-and-sql",
+        "data-contracts-lineage-and-governance"
+      ]
+    }
   ]
 }

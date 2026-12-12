@@ -3,17 +3,27 @@
     {
       "title": "Foundations",
       "blurb": "Classes, objects, the four pillars and the tools OOP gives you for modelling: interfaces, abstract classes and composition.",
-      "articles": ["classes-objects-and-four-pillars", "interfaces-abstract-classes-composition"]
+      "articles": [
+        "classes-objects-and-four-pillars",
+        "interfaces-abstract-classes-composition"
+      ]
     },
     {
       "title": "Design principles",
       "blurb": "The SOLID principles, each shown as broken code and then fixed.",
-      "articles": ["solid-principles"]
+      "articles": [
+        "solid-principles",
+        "design-principles-beyond-solid"
+      ]
     },
     {
       "title": "Design patterns",
       "blurb": "The classic patterns interviewers ask about, grouped as creational, structural and behavioural.",
-      "articles": ["creational-patterns", "structural-patterns", "behavioural-patterns"]
+      "articles": [
+        "creational-patterns",
+        "structural-patterns",
+        "behavioural-patterns"
+      ]
     }
   ]
 }
