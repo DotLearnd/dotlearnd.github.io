@@ -67,6 +67,18 @@ function readJson(file) {
 }
 
 const modules = [];
+// Free reading links from each lesson's "## Further reading" list, gathered per course so
+// a course page can show its blogs and docs in one place.
+const reading = {};
+function furtherReading(body) {
+  const m = /^## Further reading\s*$([\s\S]*?)(?=^## |(?![\s\S]))/m.exec(body);
+  if (!m) return [];
+  const out = [];
+  for (const x of m[1].matchAll(/^[-*]\s+\[([^\]]+)\]\((https:\/\/[^)\s]+)\)(.*)$/gm)) {
+    out.push({ title: x[1].trim(), url: x[2], note: x[3].replace(/^[\s,.:;-]+/, '').replace(/\.$/, '').trim() });
+  }
+  return out;
+}
 const modDirs = fs.existsSync(modRoot)
   ? fs.readdirSync(modRoot).filter(d => visible(d) && d !== 'dsa' && fs.statSync(path.join(modRoot, d)).isDirectory()).sort()
   : [];
@@ -85,6 +97,10 @@ for (const id of modDirs) {
       if (!fs.existsSync(file)) continue;
       seen.add(slug);
       const { data, body } = parseFrontmatter(fs.readFileSync(file, 'utf8'));
+      for (const r of furtherReading(body)) {
+        const list = (reading[id] ||= []);
+        if (!list.some(x => x.url === r.url)) list.push({ ...r, lesson: slug });
+      }
       const quiz = readJson(path.join(dirPath, 'quizzes', slug + '.json'));
       list.push({
         slug,
@@ -101,6 +117,7 @@ for (const id of modDirs) {
   if (sections.length) modules.push({ id, sections });
 }
 fs.writeFileSync(path.join(root, 'content/generated/modules.json'), JSON.stringify({ modules }, null, 1));
+fs.writeFileSync(path.join(root, 'content/generated/reading.json'), JSON.stringify({ reading }, null, 1));
 
 const compRoot = path.join(root, 'content/companies');
 const companies = [];

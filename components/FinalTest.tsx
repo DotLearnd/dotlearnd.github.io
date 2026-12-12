@@ -35,7 +35,7 @@ export function FinalTest({ id, name, short, length, pools }: { id: string; name
   return (
     <div className="page">
       <nav className="small muted" style={{ marginBottom: 14 }} aria-label="Breadcrumb">
-        <Link href="/learn/">Learn</Link> <span className="faint">/</span> <Link href={`/learn/${id}/`}>{short}</Link> <span className="faint">/</span> <span>Final test</span>
+        <Link href="/learn/">Courses</Link> <span className="faint">/</span> <Link href={`/learn/${id}/`}>{short}</Link> <span className="faint">/</span> <span>Final test</span>
       </nav>
       <h1 style={{ marginBottom: 6 }}>Final test: {name}</h1>
       {length === 0 ? (

@@ -1,16 +1,17 @@
 'use client';
 import Link from 'next/link';
-import { useEffect, useState } from 'react';
+import { useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import { useStore } from './Store';
-import { MODULES, ROLES, modulesFor, roadmapFor, type Module } from '@/lib/catalog';
+import { COURSE_GROUPS, MODULES, ROLES, migrateRoles, modulesFor, type Module } from '@/lib/catalog';
+import { videosFor } from '@/lib/resources';
 import { ARTICLES, STEPS } from '@/lib/dsa';
-import { moduleArticles, moduleNeighbours, moduleProgress, parseModuleKey, startArticle } from '@/lib/modules';
+import { moduleArticles, moduleContent, moduleNeighbours, moduleProgress, parseModuleKey } from '@/lib/modules';
 import { addDays, dayKey, stepProgress, type State } from '@/lib/progress';
 import { moduleInfo } from '@/lib/catalog';
 
 /** Articles, and done/total (DSA counts path items, other modules count articles read). */
-function stats(state: State, m: Module) {
+export function stats(state: State, m: Module) {
   if (m.id === 'dsa') {
     const total = STEPS.reduce((a, s) => a + s.items.length, 0);
     const done = STEPS.reduce((a, s) => a + stepProgress(state, s.n).done, 0);
@@ -22,14 +23,14 @@ function stats(state: State, m: Module) {
 
 export function LearnHome() {
   const { ready, state } = useStore();
-  const mine = ready ? state.profile.roles : [];
-  const [role, setRole] = useState<string | null>(null);
-
   const router = useRouter();
-  // A link such as /learn/?role=backend opens that role's roadmap; "/" opens search.
+  // Old links such as /learn/?role=backend now open that role's path; "/" opens search.
   useEffect(() => {
     const r = new URLSearchParams(window.location.search).get('role');
-    if (r && ROLES.some(x => x.id === r)) setRole(r);
+    if (r) {
+      const id = ROLES.some(x => x.id === r) ? r : migrateRoles([r], []).roles[0];
+      if (id) router.replace(`/paths/${id}/`);
+    }
     const onKey = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement | null;
       if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey || (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))) return;
@@ -40,56 +41,81 @@ export function LearnHome() {
     return () => window.removeEventListener('keydown', onKey);
   }, [router]);
 
-  const chosen = role === '' ? null : role ?? (mine[0] || null);
-  const shown = chosen ? modulesFor([chosen]) : MODULES;
   const mineIds = new Set(ready && state.profile.onboarded ? modulesFor(state.profile.roles, state.profile.extraModules).map(m => m.id) : []);
-  const live = MODULES.filter(m => m.status === 'live');
+  const myPath = ready && state.profile.onboarded ? ROLES.find(r => state.profile.roles.includes(r.id)) : undefined;
+  const lessons = MODULES.reduce((n, m) => n + (m.id === 'dsa' ? ARTICLES.length : moduleArticles(m.id).length), 0);
   return (
     <div className="page wide">
       <div className="learn-split">
       <div className="learn-head">
-      <h1 style={{ marginBottom: 4 }}>Learn</h1>
-      <p className="muted" style={{ margin: 0 }}>Every subject is a course: chapters of short lessons, quizzes, practice and a final test. Courses are shared by the roles that need them. {live.length} of {MODULES.length} courses are live. Pick a role to see its roadmap.</p>
+      <h1 style={{ marginBottom: 4 }}>Courses</h1>
+      <p className="muted" style={{ margin: 0 }}>{MODULES.length} free courses with {lessons} lessons. Each course has modules of short lessons, quizzes, practice, free videos and a final test.</p>
+      <OrgStrip />
       </div>
       <SidePanel />
       <div className="learn-body">
-      <div className="chip-select" style={{ margin: '16px 0 22px' }}>
-        <button aria-pressed={chosen === null} onClick={() => setRole('')}>All subjects</button>
-        {ROLES.map(r => <button key={r.id} aria-pressed={chosen === r.id} onClick={() => setRole(r.id)} title={r.blurb}>{r.name}</button>)}
+      <div className="row" style={{ gap: 8, flexWrap: 'wrap', margin: '4px 0 18px' }}>
+        {myPath && <Link className="btn primary sm" href={`/paths/${myPath.id}/`}>Your path: {myPath.name} →</Link>}
+        <Link className="btn sm" href="/paths/">{myPath ? 'All paths' : 'Pick a path for your role'} →</Link>
+        <Link className="btn sm" href="/resources/">Free videos and courses →</Link>
       </div>
-
-      {chosen && <Roadmap roleId={chosen} />}
-
-      {chosen && <div className="section-head"><h2>Subjects for this role</h2></div>}
-      <div className="grid three">
-        {shown.map(m => {
-          const isLive = m.status === 'live';
-          const st = isLive ? stats(state, m) : null;
-          const body = (
-            <>
-              <div className="row between"><strong>{m.name}</strong>{isLive ? <span className="badge green">Live</span> : <span className="badge">Coming in stage {m.stage}</span>}</div>
-              <p className="small muted" style={{ margin: '8px 0 0' }}>{m.blurb}</p>
-              {st && (
-                <>
-                  <div className="row between" style={{ marginTop: 10 }}>
-                    <span className="count">{st.articles} lesson{st.articles === 1 ? '' : 's'}</span>
-                    {ready && <span className="count">{st.done}/{st.total} {st.unit}</span>}
-                  </div>
-                  <div className="bar thin" style={{ marginTop: 6 }}><span style={{ width: `${ready && st.total ? (st.done / st.total) * 100 : 0}%` }} /></div>
-                </>
-              )}
-              {mineIds.has(m.id) && <p className="tiny gold" style={{ margin: '8px 0 0' }}>In your plan</p>}
-            </>
-          );
-          return isLive
-            ? <Link key={m.id} href={`/learn/${m.id}/`} className="card hover module-card" style={{ color: 'var(--text)' }}>{body}</Link>
-            : <div key={m.id} className="card module-card" style={{ opacity: 0.75 }}>{body}</div>;
-        })}
-      </div>
+      {COURSE_GROUPS.map(g => {
+        const list = g.courses.map(id => MODULES.find(m => m.id === id)).filter((m): m is Module => !!m);
+        return (
+          <section key={g.id} className="course-group" aria-label={g.name}>
+            <div className="section-head"><div><h2 style={{ marginBottom: 2 }}>{g.name}</h2><span className="small muted">{g.blurb}</span></div></div>
+            <div className="grid three">
+              {list.map(m => <CourseCard key={m.id} m={m} mine={mineIds.has(m.id)} />)}
+            </div>
+          </section>
+        );
+      })}
       </div>
       </div>
     </div>
   );
+}
+
+/** The four levels of LearnD, in one line, so the words mean the same everywhere. */
+export function OrgStrip() {
+  return (
+    <ol className="org-strip" aria-label="How LearnD is organised">
+      <li><Link href="/paths/"><b>Path</b><span>for a role, an ordered list of courses</span></Link></li>
+      <li><Link href="/learn/"><b>Course</b><span>one subject, with a final test and badge</span></Link></li>
+      <li><span className="org-plain"><b>Module</b><span>a group of lessons inside a course</span></span></li>
+      <li><span className="org-plain"><b>Lesson</b><span>an article with a quiz, videos and links</span></span></li>
+    </ol>
+  );
+}
+
+export function CourseCard({ m, mine }: { m: Module; mine?: boolean }) {
+  const { ready, state } = useStore();
+  const isLive = m.status === 'live';
+  const st = isLive ? stats(state, m) : null;
+  const vids = videosFor(m.id).length;
+  const body = (
+    <>
+      <div className="row between"><strong>{m.name}</strong>{isLive ? null : <span className="badge">Coming soon</span>}</div>
+      <p className="small muted" style={{ margin: '8px 0 0' }}>{m.blurb}</p>
+      {st && (
+        <>
+          <div className="row between" style={{ marginTop: 10 }}>
+            <span className="count">{m.id === 'dsa' ? `${st.articles} lessons` : `${moduleContentSafe(m.id)} modules · ${st.articles} lessons`}{vids ? ` · ${vids} video${vids === 1 ? '' : 's'}` : ''}</span>
+            {ready && <span className="count">{st.done}/{st.total} {st.unit}</span>}
+          </div>
+          <div className="bar thin" style={{ marginTop: 6 }}><span style={{ width: `${ready && st.total ? (st.done / st.total) * 100 : 0}%` }} /></div>
+        </>
+      )}
+      {mine && <p className="tiny gold" style={{ margin: '8px 0 0' }}>In your plan</p>}
+    </>
+  );
+  return isLive
+    ? <Link href={`/learn/${m.id}/`} className="card hover module-card" style={{ color: 'var(--text)' }}>{body}</Link>
+    : <div className="card module-card" style={{ opacity: 0.75 }}>{body}</div>;
+}
+
+function moduleContentSafe(id: string) {
+  return moduleContent(id)?.sections.length || 0;
 }
 
 /** Where to pick up reading: the article after the one read most recently. */
@@ -117,7 +143,7 @@ function nextUp(state: State): { title: string; where: string; href: string; pct
   return { title: n.title, where: `DSA, article ${at + 1} of ${ARTICLES.length}`, href: `/learn/dsa/${n.slug}/`, pct: Math.round((at / ARTICLES.length) * 100) };
 }
 
-function SidePanel() {
+export function SidePanel() {
   const { ready, state, points, streak } = useStore();
   if (!ready) return <aside className="learn-side" aria-label="Your reading" />;
   const up = nextUp(state);
@@ -152,69 +178,3 @@ function SidePanel() {
   );
 }
 
-/** A role's modules in study order, with progress and a link to start where it makes sense. */
-function Roadmap({ roleId }: { roleId: string }) {
-  const { ready, state } = useStore();
-  const role = ROLES.find(r => r.id === roleId);
-  const order = roadmapFor(roleId);
-  if (!role || !order.length) return null;
-  const rows = order.map(m => {
-    const isLive = m.status === 'live';
-    const st = isLive ? stats(state, m) : null;
-    const complete = ready && !!st && st.total > 0 && st.done >= st.total;
-    return { m, isLive, st, complete };
-  });
-  const next = rows.find(r => r.isLive && !r.complete);
-  let startHref: string | null = null;
-  if (next) {
-    if (next.m.id === 'dsa') startHref = '/learn/dsa/';
-    else {
-      const a = startArticle(ready ? state.done : {}, next.m.id, ready ? state.profile.level : null);
-      startHref = a ? `/learn/${next.m.id}/${a.slug}/` : `/learn/${next.m.id}/`;
-    }
-  }
-  const started = ready && !!next?.st && next.st.done > 0;
-  return (
-    <section className="card" style={{ marginBottom: 26 }} aria-label={`${role.name} roadmap`}>
-      <div className="section-head" style={{ marginBottom: 6, flexWrap: 'wrap' }}>
-        <div>
-          <h2 style={{ marginBottom: 2 }}>Roadmap: {role.name}</h2>
-          <span className="small muted">{role.blurb} Fundamentals first, then the role&apos;s own subjects, then design and interview prep.</span>
-        </div>
-        {startHref && next && <Link href={startHref} className="btn primary sm">{started ? 'Continue' : 'Start'} {next.m.short} →</Link>}
-      </div>
-      <div className="roadmap">
-        {rows.map(({ m, isLive, st, complete }, k) => {
-          const isNext = next?.m.id === m.id;
-          const cls = `roadmap-step${complete ? ' done' : ''}${isNext ? ' next' : ''}${isLive ? '' : ' soon'}`;
-          const inner = (
-            <>
-              <span className="n">{complete ? '✓' : k + 1}</span>
-              <span style={{ minWidth: 0 }}>
-                <strong style={{ display: 'block' }}>{m.name}</strong>
-                {st ? (
-                  <>
-                    <span className="small muted">{ready ? `${st.done}/${st.total} ${st.unit}` : `${st.articles} articles`}</span>
-                    <span className="bar thin" style={{ display: 'block' }}><span style={{ width: `${ready && st.total ? (st.done / st.total) * 100 : 0}%` }} /></span>
-                  </>
-                ) : <span className="small muted">Being written</span>}
-              </span>
-              <span className="small gold nowrap">{isLive ? (complete ? 'Done' : isNext ? 'Up next' : 'Open') : ''}</span>
-            </>
-          );
-          return isLive
-            ? <Link key={m.id} href={`/learn/${m.id}/`} className={cls}>{inner}</Link>
-            : <div key={m.id} className={cls}>{inner}</div>;
-        })}
-      </div>
-      {role.focuses && (
-        <div className="focus-pick" style={{ marginTop: 14 }}>
-          <div className="small" style={{ marginBottom: 6 }}><strong>Pick a focus</strong> <span className="muted">to add its course to your plan, in Settings or when you set up.</span></div>
-          <div className="role-chips">
-            {role.focuses.map(f => <Link key={f.module} href={`/learn/${f.module}/`} className="link-chip">{f.label}</Link>)}
-          </div>
-        </div>
-      )}
-    </section>
-  );
-}

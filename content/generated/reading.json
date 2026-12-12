@@ -1,0 +1,2956 @@
+{
+ "reading": {
+  "ai-agents": [
+   {
+    "title": "Anthropic documentation",
+    "url": "https://docs.anthropic.com/",
+    "note": "on messages, streaming, prompt caching and token counting",
+    "lesson": "llm-calls-for-engineers"
+   },
+   {
+    "title": "OpenAI API documentation",
+    "url": "https://platform.openai.com/docs",
+    "note": "for the same ideas in another provider's API",
+    "lesson": "llm-calls-for-engineers"
+   },
+   {
+    "title": "The Illustrated Transformer",
+    "url": "https://jalammar.github.io/illustrated-transformer/",
+    "note": "by Jay Alammar, if you want to see what happens inside the model",
+    "lesson": "llm-calls-for-engineers"
+   },
+   {
+    "title": "Anthropic tool use documentation",
+    "url": "https://docs.anthropic.com/en/docs/build-with-claude/tool-use/overview",
+    "note": "",
+    "lesson": "tool-calling-and-structured-output"
+   },
+   {
+    "title": "OpenAI function calling guide",
+    "url": "https://platform.openai.com/docs/guides/function-calling",
+    "note": "",
+    "lesson": "tool-calling-and-structured-output"
+   },
+   {
+    "title": "JSON Schema getting started",
+    "url": "https://json-schema.org/learn/getting-started-step-by-step",
+    "note": "",
+    "lesson": "tool-calling-and-structured-output"
+   },
+   {
+    "title": "Pydantic documentation",
+    "url": "https://docs.pydantic.dev/",
+    "note": "",
+    "lesson": "tool-calling-and-structured-output"
+   },
+   {
+    "title": "Building effective agents",
+    "url": "https://www.anthropic.com/engineering/building-effective-agents",
+    "note": "from Anthropic, which describes these patterns",
+    "lesson": "agent-patterns"
+   },
+   {
+    "title": "LangGraph documentation",
+    "url": "https://langchain-ai.github.io/langgraph/",
+    "note": "for graph-based agent workflows",
+    "lesson": "agent-patterns"
+   },
+   {
+    "title": "OpenAI Agents SDK",
+    "url": "https://openai.github.io/openai-agents-python/",
+    "note": "",
+    "lesson": "agent-patterns"
+   },
+   {
+    "title": "ReAct: synergizing reasoning and acting in language models",
+    "url": "https://arxiv.org/abs/2210.03629",
+    "note": "the paper behind the think-act-observe loop",
+    "lesson": "agent-patterns"
+   },
+   {
+    "title": "Model Context Protocol documentation",
+    "url": "https://modelcontextprotocol.io/",
+    "note": "",
+    "lesson": "mcp-and-integrations"
+   },
+   {
+    "title": "MCP specification",
+    "url": "https://modelcontextprotocol.io/specification",
+    "note": "",
+    "lesson": "mcp-and-integrations"
+   },
+   {
+    "title": "MCP Python SDK",
+    "url": "https://github.com/modelcontextprotocol/python-sdk",
+    "note": "",
+    "lesson": "mcp-and-integrations"
+   },
+   {
+    "title": "OWASP Top 10 for LLM applications",
+    "url": "https://genai.owasp.org/llm-top-10/",
+    "note": "for prompt injection and related risks",
+    "lesson": "mcp-and-integrations"
+   },
+   {
+    "title": "Anthropic guide to creating strong evaluations",
+    "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/develop-tests",
+    "note": "",
+    "lesson": "evals-observability-and-safety"
+   },
+   {
+    "title": "OpenAI evals guide",
+    "url": "https://platform.openai.com/docs/guides/evals",
+    "note": "",
+    "lesson": "evals-observability-and-safety"
+   },
+   {
+    "title": "OpenTelemetry documentation",
+    "url": "https://opentelemetry.io/docs/",
+    "note": "for tracing concepts",
+    "lesson": "evals-observability-and-safety"
+   }
+  ],
+  "analytics": [
+   {
+    "title": "Khan Academy: Statistics and probability",
+    "url": "https://www.khanacademy.org/math/statistics-probability",
+    "note": "",
+    "lesson": "descriptive-statistics"
+   },
+   {
+    "title": "OpenIntro Statistics (free textbook)",
+    "url": "https://www.openintro.org/book/os/",
+    "note": "",
+    "lesson": "descriptive-statistics"
+   },
+   {
+    "title": "Seeing Theory: a visual introduction to probability and statistics",
+    "url": "https://seeing-theory.brown.edu/",
+    "note": "",
+    "lesson": "descriptive-statistics"
+   },
+   {
+    "title": "Wikipedia: Anscombe's quartet",
+    "url": "https://en.wikipedia.org/wiki/Anscombe%27s_quartet",
+    "note": "",
+    "lesson": "descriptive-statistics"
+   },
+   {
+    "title": "MIT OpenCourseWare 18.05: Introduction to Probability and Statistics",
+    "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+    "note": "",
+    "lesson": "probability-and-distributions"
+   },
+   {
+    "title": "Wikipedia: Central limit theorem",
+    "url": "https://en.wikipedia.org/wiki/Central_limit_theorem",
+    "note": "",
+    "lesson": "probability-and-distributions"
+   },
+   {
+    "title": "Evan Miller: How not to run an A/B test",
+    "url": "https://www.evanmiller.org/how-not-to-run-an-ab-test.html",
+    "note": "",
+    "lesson": "hypothesis-testing-and-ab-tests"
+   },
+   {
+    "title": "Evan Miller: sample size calculator",
+    "url": "https://www.evanmiller.org/ab-testing/sample-size.html",
+    "note": "",
+    "lesson": "hypothesis-testing-and-ab-tests"
+   },
+   {
+    "title": "Wikipedia: A/B testing",
+    "url": "https://en.wikipedia.org/wiki/A/B_testing",
+    "note": "",
+    "lesson": "hypothesis-testing-and-ab-tests"
+   },
+   {
+    "title": "PostgreSQL tutorial: window functions",
+    "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+    "note": "",
+    "lesson": "sql-for-analysis"
+   },
+   {
+    "title": "PostgreSQL reference: aggregate functions, including FILTER and PERCENTILE_CONT",
+    "url": "https://www.postgresql.org/docs/current/functions-aggregate.html",
+    "note": "",
+    "lesson": "sql-for-analysis"
+   },
+   {
+    "title": "PostgreSQL docs: WITH queries (CTEs)",
+    "url": "https://www.postgresql.org/docs/current/queries-with.html",
+    "note": "",
+    "lesson": "sql-for-analysis"
+   },
+   {
+    "title": "SQLBolt: interactive SQL lessons",
+    "url": "https://sqlbolt.com/",
+    "note": "",
+    "lesson": "sql-for-analysis"
+   },
+   {
+    "title": "Wikipedia: Goodhart's law",
+    "url": "https://en.wikipedia.org/wiki/Goodhart%27s_law",
+    "note": "",
+    "lesson": "metrics-and-product-sense"
+   },
+   {
+    "title": "Google Research: the HEART framework paper",
+    "url": "https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/",
+    "note": "",
+    "lesson": "metrics-and-product-sense"
+   },
+   {
+    "title": "Amplitude: the North Star Playbook",
+    "url": "https://amplitude.com/books/north-star",
+    "note": "",
+    "lesson": "metrics-and-product-sense"
+   },
+   {
+    "title": "Financial Times Visual Vocabulary (chart chooser)",
+    "url": "https://github.com/Financial-Times/chart-doctor/blob/main/visual-vocabulary/README.md",
+    "note": "",
+    "lesson": "data-visualisation-and-storytelling"
+   },
+   {
+    "title": "From Data to Viz: choosing a chart",
+    "url": "https://www.data-to-viz.com/",
+    "note": "",
+    "lesson": "data-visualisation-and-storytelling"
+   },
+   {
+    "title": "pandas user guide: 10 minutes to pandas",
+    "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+    "note": "",
+    "lesson": "data-visualisation-and-storytelling"
+   },
+   {
+    "title": "Microsoft Support: create a PivotTable",
+    "url": "https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576",
+    "note": "",
+    "lesson": "data-visualisation-and-storytelling"
+   }
+  ],
+  "aptitude": [
+   {
+    "title": "Greatest common divisor (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+    "note": "",
+    "lesson": "number-system-hcf-lcm"
+   },
+   {
+    "title": "Least common multiple (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Least_common_multiple",
+    "note": "",
+    "lesson": "number-system-hcf-lcm"
+   },
+   {
+    "title": "Divisibility rule (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Divisibility_rule",
+    "note": "",
+    "lesson": "number-system-hcf-lcm"
+   },
+   {
+    "title": "Modular arithmetic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Modular_arithmetic",
+    "note": "",
+    "lesson": "number-system-hcf-lcm"
+   },
+   {
+    "title": "Percentage (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Percentage",
+    "note": "",
+    "lesson": "percentages-profit-interest"
+   },
+   {
+    "title": "Compound interest (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Compound_interest",
+    "note": "",
+    "lesson": "percentages-profit-interest"
+   },
+   {
+    "title": "Interest (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Interest",
+    "note": "",
+    "lesson": "percentages-profit-interest"
+   },
+   {
+    "title": "Ratio (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ratio",
+    "note": "",
+    "lesson": "ratio-averages-mixtures-ages"
+   },
+   {
+    "title": "Alligation (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Alligation",
+    "note": "",
+    "lesson": "ratio-averages-mixtures-ages"
+   },
+   {
+    "title": "Weighted arithmetic mean (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Weighted_arithmetic_mean",
+    "note": "",
+    "lesson": "ratio-averages-mixtures-ages"
+   },
+   {
+    "title": "Speed (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Speed",
+    "note": "",
+    "lesson": "time-speed-distance-work"
+   },
+   {
+    "title": "Relative velocity (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Relative_velocity",
+    "note": "",
+    "lesson": "time-speed-distance-work"
+   },
+   {
+    "title": "Harmonic mean (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Harmonic_mean",
+    "note": "",
+    "lesson": "time-speed-distance-work"
+   },
+   {
+    "title": "Permutation (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Permutation",
+    "note": "",
+    "lesson": "permutations-combinations-probability"
+   },
+   {
+    "title": "Combination (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Combination",
+    "note": "",
+    "lesson": "permutations-combinations-probability"
+   },
+   {
+    "title": "Statistics and probability (Khan Academy)",
+    "url": "https://www.khanacademy.org/math/statistics-probability",
+    "note": "",
+    "lesson": "permutations-combinations-probability"
+   },
+   {
+    "title": "Syllogism (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Syllogism",
+    "note": "",
+    "lesson": "logical-reasoning"
+   },
+   {
+    "title": "Venn diagram (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Venn_diagram",
+    "note": "",
+    "lesson": "logical-reasoning"
+   },
+   {
+    "title": "Cardinal direction (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cardinal_direction",
+    "note": "",
+    "lesson": "logical-reasoning"
+   },
+   {
+    "title": "Reading comprehension (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+    "note": "",
+    "lesson": "verbal-ability-data-interpretation"
+   },
+   {
+    "title": "Pie chart (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Pie_chart",
+    "note": "",
+    "lesson": "verbal-ability-data-interpretation"
+   },
+   {
+    "title": "Testing effect (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Testing_effect",
+    "note": "",
+    "lesson": "verbal-ability-data-interpretation"
+   }
+  ],
+  "backend": [
+   {
+    "title": "HTTP request methods (MDN)",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods",
+    "note": "",
+    "lesson": "rest-api-design"
+   },
+   {
+    "title": "HTTP response status codes (MDN)",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
+    "note": "",
+    "lesson": "rest-api-design"
+   },
+   {
+    "title": "RFC 9457: Problem Details for HTTP APIs",
+    "url": "https://www.rfc-editor.org/rfc/rfc9457",
+    "note": "",
+    "lesson": "rest-api-design"
+   },
+   {
+    "title": "Introduction to GraphQL (graphql.org)",
+    "url": "https://graphql.org/learn/",
+    "note": "",
+    "lesson": "rest-api-design"
+   },
+   {
+    "title": "Introduction to gRPC (grpc.io)",
+    "url": "https://grpc.io/docs/what-is-grpc/introduction/",
+    "note": "",
+    "lesson": "rest-api-design"
+   },
+   {
+    "title": "Password Storage Cheat Sheet (OWASP)",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+    "note": "",
+    "lesson": "backend-authentication"
+   },
+   {
+    "title": "Session Management Cheat Sheet (OWASP)",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+    "note": "",
+    "lesson": "backend-authentication"
+   },
+   {
+    "title": "Using HTTP cookies (MDN)",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies",
+    "note": "",
+    "lesson": "backend-authentication"
+   },
+   {
+    "title": "OAuth 2.0 (oauth.net)",
+    "url": "https://oauth.net/2/",
+    "note": "",
+    "lesson": "backend-authentication"
+   },
+   {
+    "title": "RFC 7519: JSON Web Token",
+    "url": "https://www.rfc-editor.org/rfc/rfc7519",
+    "note": "",
+    "lesson": "backend-authentication"
+   },
+   {
+    "title": "Explicit locking (PostgreSQL docs)",
+    "url": "https://www.postgresql.org/docs/current/explicit-locking.html",
+    "note": "",
+    "lesson": "databases-from-the-backend"
+   },
+   {
+    "title": "Transaction isolation (PostgreSQL docs)",
+    "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+    "note": "",
+    "lesson": "databases-from-the-backend"
+   },
+   {
+    "title": "CREATE INDEX, including CONCURRENTLY (PostgreSQL docs)",
+    "url": "https://www.postgresql.org/docs/current/sql-createindex.html",
+    "note": "",
+    "lesson": "databases-from-the-backend"
+   },
+   {
+    "title": "About pool sizing (HikariCP wiki)",
+    "url": "https://github.com/brettwooldridge/HikariCP/wiki/About-Pool-Sizing",
+    "note": "",
+    "lesson": "databases-from-the-backend"
+   },
+   {
+    "title": "asyncio documentation (Python)",
+    "url": "https://docs.python.org/3/library/asyncio.html",
+    "note": "",
+    "lesson": "concurrency-and-async"
+   },
+   {
+    "title": "The Node.js event loop (Node.js docs)",
+    "url": "https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick",
+    "note": "",
+    "lesson": "concurrency-and-async"
+   },
+   {
+    "title": "Virtual threads (Oracle Java documentation)",
+    "url": "https://docs.oracle.com/en/java/javase/21/core/virtual-threads.html",
+    "note": "",
+    "lesson": "concurrency-and-async"
+   },
+   {
+    "title": "concurrent.futures (Python docs)",
+    "url": "https://docs.python.org/3/library/concurrent.futures.html",
+    "note": "",
+    "lesson": "concurrency-and-async"
+   },
+   {
+    "title": "HTTP caching (MDN)",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching",
+    "note": "",
+    "lesson": "caching-and-performance"
+   },
+   {
+    "title": "Cache-Control header (MDN)",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Cache-Control",
+    "note": "",
+    "lesson": "caching-and-performance"
+   },
+   {
+    "title": "Redis documentation",
+    "url": "https://redis.io/docs/latest/",
+    "note": "",
+    "lesson": "caching-and-performance"
+   },
+   {
+    "title": "Using EXPLAIN (PostgreSQL docs)",
+    "url": "https://www.postgresql.org/docs/current/using-explain.html",
+    "note": "",
+    "lesson": "caching-and-performance"
+   },
+   {
+    "title": "The practical test pyramid (martinfowler.com)",
+    "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+    "note": "",
+    "lesson": "testing-and-observability"
+   },
+   {
+    "title": "Monitoring distributed systems (Google SRE book)",
+    "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+    "note": "",
+    "lesson": "testing-and-observability"
+   },
+   {
+    "title": "OpenTelemetry documentation",
+    "url": "https://opentelemetry.io/docs/",
+    "note": "",
+    "lesson": "testing-and-observability"
+   },
+   {
+    "title": "Pact documentation (contract testing)",
+    "url": "https://docs.pact.io/",
+    "note": "",
+    "lesson": "testing-and-observability"
+   },
+   {
+    "title": "Alerting rules (Prometheus docs)",
+    "url": "https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/",
+    "note": "",
+    "lesson": "testing-and-observability"
+   },
+   {
+    "title": "The Twelve-Factor App",
+    "url": "https://12factor.net/",
+    "note": "",
+    "lesson": "production-readiness"
+   },
+   {
+    "title": "Timeouts, retries and backoff with jitter (Amazon Builders' Library)",
+    "url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
+    "note": "",
+    "lesson": "production-readiness"
+   },
+   {
+    "title": "CircuitBreaker (martinfowler.com)",
+    "url": "https://martinfowler.com/bliki/CircuitBreaker.html",
+    "note": "",
+    "lesson": "production-readiness"
+   },
+   {
+    "title": "Canary release (martinfowler.com)",
+    "url": "https://martinfowler.com/bliki/CanaryRelease.html",
+    "note": "",
+    "lesson": "production-readiness"
+   },
+   {
+    "title": "Configure liveness, readiness and startup probes (Kubernetes docs)",
+    "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/",
+    "note": "",
+    "lesson": "production-readiness"
+   }
+  ],
+  "behavioural": [
+   {
+    "title": "Situation, task, action, result (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Situation,_task,_action,_result",
+    "note": "",
+    "lesson": "star-method"
+   },
+   {
+    "title": "Amazon's guide to interviewing, including the STAR method",
+    "url": "https://www.aboutamazon.com/news/workplace/amazon-interview-guide",
+    "note": "",
+    "lesson": "star-method"
+   },
+   {
+    "title": "How we hire at AWS",
+    "url": "https://aws.amazon.com/careers/how-we-hire/",
+    "note": "",
+    "lesson": "star-method"
+   },
+   {
+    "title": "Amazon Leadership Principles (official)",
+    "url": "https://www.aboutamazon.com/about-us/leadership-principles",
+    "note": "",
+    "lesson": "story-bank"
+   },
+   {
+    "title": "Employment contract (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Employment_contract",
+    "note": "",
+    "lesson": "hr-questions"
+   },
+   {
+    "title": "Amazon Leadership Principles on amazon.jobs",
+    "url": "https://www.amazon.jobs/content/en/our-workplace/leadership-principles",
+    "note": "",
+    "lesson": "amazon-leadership-principles"
+   },
+   {
+    "title": "Tips from Amazon Bar Raisers",
+    "url": "https://www.aboutamazon.com/news/workplace/amazon-job-interview-questions-tips-bar-raisers",
+    "note": "",
+    "lesson": "amazon-leadership-principles"
+   },
+   {
+    "title": "Income Tax Department e-filing portal (tax calculators and current rules)",
+    "url": "https://www.incometax.gov.in/iec/foportal/",
+    "note": "",
+    "lesson": "closing-and-offer-stage"
+   },
+   {
+    "title": "Employees' Provident Fund Organisation (EPFO)",
+    "url": "https://www.epfindia.gov.in/",
+    "note": "",
+    "lesson": "closing-and-offer-stage"
+   },
+   {
+    "title": "Salary negotiation articles (Harvard Program on Negotiation)",
+    "url": "https://www.pon.harvard.edu/category/daily/salary-negotiations/",
+    "note": "",
+    "lesson": "closing-and-offer-stage"
+   }
+  ],
+  "cn": [
+   {
+    "title": "OSI model on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/OSI_model",
+    "note": "",
+    "lesson": "network-layers"
+   },
+   {
+    "title": "Internet protocol suite on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Internet_protocol_suite",
+    "note": "",
+    "lesson": "network-layers"
+   },
+   {
+    "title": "Cloudflare Learning Center: What is the network layer?",
+    "url": "https://www.cloudflare.com/learning/network-layer/what-is-the-network-layer/",
+    "note": "",
+    "lesson": "network-layers"
+   },
+   {
+    "title": "High Performance Browser Networking (free online book)",
+    "url": "https://hpbn.co/",
+    "note": "",
+    "lesson": "network-layers"
+   },
+   {
+    "title": "Classless Inter-Domain Routing on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing",
+    "note": "",
+    "lesson": "ip-addressing-and-subnetting"
+   },
+   {
+    "title": "RFC 1918: Address Allocation for Private Internets",
+    "url": "https://www.rfc-editor.org/rfc/rfc1918",
+    "note": "",
+    "lesson": "ip-addressing-and-subnetting"
+   },
+   {
+    "title": "Python ipaddress module documentation",
+    "url": "https://docs.python.org/3/library/ipaddress.html",
+    "note": "",
+    "lesson": "ip-addressing-and-subnetting"
+   },
+   {
+    "title": "IPv6 on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/IPv6",
+    "note": "",
+    "lesson": "ip-addressing-and-subnetting"
+   },
+   {
+    "title": "RFC 9293: Transmission Control Protocol",
+    "url": "https://www.rfc-editor.org/rfc/rfc9293",
+    "note": "",
+    "lesson": "tcp-and-udp"
+   },
+   {
+    "title": "RFC 5681: TCP Congestion Control",
+    "url": "https://www.rfc-editor.org/rfc/rfc5681",
+    "note": "",
+    "lesson": "tcp-and-udp"
+   },
+   {
+    "title": "RFC 9000: QUIC",
+    "url": "https://www.rfc-editor.org/rfc/rfc9000",
+    "note": "",
+    "lesson": "tcp-and-udp"
+   },
+   {
+    "title": "High Performance Browser Networking: Building Blocks of TCP",
+    "url": "https://hpbn.co/building-blocks-of-tcp/",
+    "note": "",
+    "lesson": "tcp-and-udp"
+   },
+   {
+    "title": "Beej's Guide to Network Programming",
+    "url": "https://beej.us/guide/bgnet/",
+    "note": "",
+    "lesson": "tcp-and-udp"
+   },
+   {
+    "title": "Cloudflare Learning Center: What is DNS?",
+    "url": "https://www.cloudflare.com/learning/dns/what-is-dns/",
+    "note": "",
+    "lesson": "dns"
+   },
+   {
+    "title": "Domain Name System on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Domain_Name_System",
+    "note": "",
+    "lesson": "dns"
+   },
+   {
+    "title": "RFC 1035: Domain Names, Implementation and Specification",
+    "url": "https://www.rfc-editor.org/rfc/rfc1035",
+    "note": "",
+    "lesson": "dns"
+   },
+   {
+    "title": "Root server information from root-servers.org",
+    "url": "https://root-servers.org/",
+    "note": "",
+    "lesson": "dns"
+   },
+   {
+    "title": "MDN: HTTP guides",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides",
+    "note": "",
+    "lesson": "http-https-and-tls"
+   },
+   {
+    "title": "MDN: HTTP response status codes",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status",
+    "note": "",
+    "lesson": "http-https-and-tls"
+   },
+   {
+    "title": "RFC 8446: TLS 1.3",
+    "url": "https://www.rfc-editor.org/rfc/rfc8446",
+    "note": "",
+    "lesson": "http-https-and-tls"
+   },
+   {
+    "title": "Cloudflare Learning Center: What happens in a TLS handshake?",
+    "url": "https://www.cloudflare.com/learning/ssl/what-happens-in-a-tls-handshake/",
+    "note": "",
+    "lesson": "http-https-and-tls"
+   },
+   {
+    "title": "The Illustrated TLS 1.3 Connection",
+    "url": "https://tls13.xargs.org/",
+    "note": "",
+    "lesson": "http-https-and-tls"
+   },
+   {
+    "title": "What happens when... (community-written deep dive on GitHub)",
+    "url": "https://github.com/alex/what-happens-when",
+    "note": "",
+    "lesson": "what-happens-when-you-type-a-url"
+   },
+   {
+    "title": "MDN: How browsers work",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/How_browsers_work",
+    "note": "",
+    "lesson": "what-happens-when-you-type-a-url"
+   },
+   {
+    "title": "web.dev: How browsers work, behind the scenes",
+    "url": "https://web.dev/articles/howbrowserswork",
+    "note": "",
+    "lesson": "what-happens-when-you-type-a-url"
+   },
+   {
+    "title": "MDN: Cross-Origin Resource Sharing (CORS)",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS",
+    "note": "",
+    "lesson": "apis-and-the-web-in-practice"
+   },
+   {
+    "title": "MDN: HTTP caching",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching",
+    "note": "",
+    "lesson": "apis-and-the-web-in-practice"
+   },
+   {
+    "title": "MDN: Using server-sent events",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events",
+    "note": "",
+    "lesson": "apis-and-the-web-in-practice"
+   },
+   {
+    "title": "MDN: The WebSocket API",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API",
+    "note": "",
+    "lesson": "apis-and-the-web-in-practice"
+   },
+   {
+    "title": "Cloudflare Learning Center: What is a CDN?",
+    "url": "https://www.cloudflare.com/learning/cdn/what-is-a-cdn/",
+    "note": "",
+    "lesson": "apis-and-the-web-in-practice"
+   }
+  ],
+  "data-eng": [
+   {
+    "title": "Wikipedia: Dimensional modeling",
+    "url": "https://en.wikipedia.org/wiki/Dimensional_modeling",
+    "note": "",
+    "lesson": "data-modelling-and-warehousing"
+   },
+   {
+    "title": "Wikipedia: Star schema",
+    "url": "https://en.wikipedia.org/wiki/Star_schema",
+    "note": "",
+    "lesson": "data-modelling-and-warehousing"
+   },
+   {
+    "title": "Wikipedia: Slowly changing dimension",
+    "url": "https://en.wikipedia.org/wiki/Slowly_changing_dimension",
+    "note": "",
+    "lesson": "data-modelling-and-warehousing"
+   },
+   {
+    "title": "Wikipedia: Data vault modeling",
+    "url": "https://en.wikipedia.org/wiki/Data_vault_modeling",
+    "note": "",
+    "lesson": "data-modelling-and-warehousing"
+   },
+   {
+    "title": "Apache Airflow documentation: DAGs",
+    "url": "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dags.html",
+    "note": "",
+    "lesson": "etl-elt-and-orchestration"
+   },
+   {
+    "title": "Apache Airflow documentation: best practices",
+    "url": "https://airflow.apache.org/docs/apache-airflow/stable/best-practices.html",
+    "note": "",
+    "lesson": "etl-elt-and-orchestration"
+   },
+   {
+    "title": "dbt documentation: what is dbt",
+    "url": "https://docs.getdbt.com/docs/introduction",
+    "note": "",
+    "lesson": "etl-elt-and-orchestration"
+   },
+   {
+    "title": "Wikipedia: Extract, load, transform",
+    "url": "https://en.wikipedia.org/wiki/Extract,_load,_transform",
+    "note": "",
+    "lesson": "etl-elt-and-orchestration"
+   },
+   {
+    "title": "Apache Parquet documentation",
+    "url": "https://parquet.apache.org/docs/",
+    "note": "",
+    "lesson": "storage-formats-and-lakehouse"
+   },
+   {
+    "title": "Apache Avro documentation",
+    "url": "https://avro.apache.org/docs/",
+    "note": "",
+    "lesson": "storage-formats-and-lakehouse"
+   },
+   {
+    "title": "Delta Lake documentation",
+    "url": "https://docs.delta.io/",
+    "note": "",
+    "lesson": "storage-formats-and-lakehouse"
+   },
+   {
+    "title": "Apache Iceberg documentation",
+    "url": "https://iceberg.apache.org/",
+    "note": "",
+    "lesson": "storage-formats-and-lakehouse"
+   },
+   {
+    "title": "Spark SQL, DataFrames and Datasets guide",
+    "url": "https://spark.apache.org/docs/latest/sql-programming-guide.html",
+    "note": "",
+    "lesson": "batch-processing-with-spark"
+   },
+   {
+    "title": "Spark performance tuning (AQE, joins, partitions)",
+    "url": "https://spark.apache.org/docs/latest/sql-performance-tuning.html",
+    "note": "",
+    "lesson": "batch-processing-with-spark"
+   },
+   {
+    "title": "Spark RDD programming guide",
+    "url": "https://spark.apache.org/docs/latest/rdd-programming-guide.html",
+    "note": "",
+    "lesson": "batch-processing-with-spark"
+   },
+   {
+    "title": "Spark cluster mode overview",
+    "url": "https://spark.apache.org/docs/latest/cluster-overview.html",
+    "note": "",
+    "lesson": "batch-processing-with-spark"
+   },
+   {
+    "title": "Apache Kafka documentation",
+    "url": "https://kafka.apache.org/documentation/",
+    "note": "",
+    "lesson": "streaming-and-kafka"
+   },
+   {
+    "title": "Spark Structured Streaming programming guide",
+    "url": "https://spark.apache.org/docs/latest/structured-streaming-programming-guide.html",
+    "note": "",
+    "lesson": "streaming-and-kafka"
+   },
+   {
+    "title": "Apache Flink: timely stream processing",
+    "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/",
+    "note": "",
+    "lesson": "streaming-and-kafka"
+   },
+   {
+    "title": "Confluent Developer: free Kafka courses",
+    "url": "https://developer.confluent.io/",
+    "note": "",
+    "lesson": "streaming-and-kafka"
+   },
+   {
+    "title": "PostgreSQL tutorial: window functions",
+    "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+    "note": "",
+    "lesson": "data-quality-and-sql"
+   },
+   {
+    "title": "PostgreSQL reference: window functions",
+    "url": "https://www.postgresql.org/docs/current/functions-window.html",
+    "note": "",
+    "lesson": "data-quality-and-sql"
+   },
+   {
+    "title": "Debezium documentation",
+    "url": "https://debezium.io/documentation/",
+    "note": "",
+    "lesson": "data-quality-and-sql"
+   },
+   {
+    "title": "dbt documentation: data tests",
+    "url": "https://docs.getdbt.com/docs/build/data-tests",
+    "note": "",
+    "lesson": "data-quality-and-sql"
+   }
+  ],
+  "dbms": [
+   {
+    "title": "PostgreSQL docs: Constraints",
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "note": "",
+    "lesson": "relational-model-keys-and-er"
+   },
+   {
+    "title": "Wikipedia: Relational model",
+    "url": "https://en.wikipedia.org/wiki/Relational_model",
+    "note": "",
+    "lesson": "relational-model-keys-and-er"
+   },
+   {
+    "title": "Wikipedia: Entity–relationship model",
+    "url": "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model",
+    "note": "",
+    "lesson": "relational-model-keys-and-er"
+   },
+   {
+    "title": "SQLBolt: interactive SQL lessons",
+    "url": "https://sqlbolt.com/",
+    "note": "",
+    "lesson": "relational-model-keys-and-er"
+   },
+   {
+    "title": "PostgreSQL tutorial: The SQL language",
+    "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
+    "note": "",
+    "lesson": "sql-basics"
+   },
+   {
+    "title": "PostgreSQL docs: Data manipulation",
+    "url": "https://www.postgresql.org/docs/current/dml.html",
+    "note": "",
+    "lesson": "sql-basics"
+   },
+   {
+    "title": "Wikipedia: Null in SQL and three-valued logic",
+    "url": "https://en.wikipedia.org/wiki/Null_%28SQL%29",
+    "note": "",
+    "lesson": "sql-basics"
+   },
+   {
+    "title": "PostgreSQL tutorial: Joins between tables",
+    "url": "https://www.postgresql.org/docs/current/tutorial-join.html",
+    "note": "",
+    "lesson": "joins-and-subqueries"
+   },
+   {
+    "title": "PostgreSQL docs: Subquery expressions (EXISTS, IN, ANY, ALL)",
+    "url": "https://www.postgresql.org/docs/current/functions-subquery.html",
+    "note": "",
+    "lesson": "joins-and-subqueries"
+   },
+   {
+    "title": "PostgreSQL docs: WITH queries (CTEs)",
+    "url": "https://www.postgresql.org/docs/current/queries-with.html",
+    "note": "",
+    "lesson": "joins-and-subqueries"
+   },
+   {
+    "title": "Use The Index, Luke: joins and how indexes help them",
+    "url": "https://use-the-index-luke.com/sql/join",
+    "note": "",
+    "lesson": "joins-and-subqueries"
+   },
+   {
+    "title": "PostgreSQL tutorial: Window functions",
+    "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+    "note": "",
+    "lesson": "grouping-and-window-functions"
+   },
+   {
+    "title": "PostgreSQL docs: Window function reference",
+    "url": "https://www.postgresql.org/docs/current/functions-window.html",
+    "note": "",
+    "lesson": "grouping-and-window-functions"
+   },
+   {
+    "title": "PostgreSQL docs: Aggregate functions",
+    "url": "https://www.postgresql.org/docs/current/functions-aggregate.html",
+    "note": "",
+    "lesson": "grouping-and-window-functions"
+   },
+   {
+    "title": "MySQL 8.0 manual: Window functions",
+    "url": "https://dev.mysql.com/doc/refman/8.0/en/window-functions.html",
+    "note": "",
+    "lesson": "grouping-and-window-functions"
+   },
+   {
+    "title": "Wikipedia: Database normalization",
+    "url": "https://en.wikipedia.org/wiki/Database_normalization",
+    "note": "",
+    "lesson": "normalisation"
+   },
+   {
+    "title": "Wikipedia: Boyce–Codd normal form",
+    "url": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+    "note": "",
+    "lesson": "normalisation"
+   },
+   {
+    "title": "Wikipedia: Functional dependency",
+    "url": "https://en.wikipedia.org/wiki/Functional_dependency",
+    "note": "",
+    "lesson": "normalisation"
+   },
+   {
+    "title": "PostgreSQL docs: Materialized views",
+    "url": "https://www.postgresql.org/docs/current/rules-materializedviews.html",
+    "note": "",
+    "lesson": "normalisation"
+   },
+   {
+    "title": "PostgreSQL docs: Transaction isolation",
+    "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+    "note": "",
+    "lesson": "transactions-and-isolation"
+   },
+   {
+    "title": "PostgreSQL docs: Explicit locking",
+    "url": "https://www.postgresql.org/docs/current/explicit-locking.html",
+    "note": "",
+    "lesson": "transactions-and-isolation"
+   },
+   {
+    "title": "MySQL 8.0 manual: InnoDB transaction isolation levels",
+    "url": "https://dev.mysql.com/doc/refman/8.0/en/innodb-transaction-isolation-levels.html",
+    "note": "",
+    "lesson": "transactions-and-isolation"
+   },
+   {
+    "title": "Wikipedia: Isolation (database systems)",
+    "url": "https://en.wikipedia.org/wiki/Isolation_%28database_systems%29",
+    "note": "",
+    "lesson": "transactions-and-isolation"
+   },
+   {
+    "title": "Use The Index, Luke: SQL indexing and tuning, free online book",
+    "url": "https://use-the-index-luke.com/",
+    "note": "",
+    "lesson": "indexes"
+   },
+   {
+    "title": "PostgreSQL docs: Indexes",
+    "url": "https://www.postgresql.org/docs/current/indexes.html",
+    "note": "",
+    "lesson": "indexes"
+   },
+   {
+    "title": "PostgreSQL docs: Using EXPLAIN",
+    "url": "https://www.postgresql.org/docs/current/using-explain.html",
+    "note": "",
+    "lesson": "indexes"
+   },
+   {
+    "title": "MySQL 8.0 manual: How MySQL uses indexes",
+    "url": "https://dev.mysql.com/doc/refman/8.0/en/mysql-indexes.html",
+    "note": "",
+    "lesson": "indexes"
+   },
+   {
+    "title": "LeetCode: SQL 50 study plan",
+    "url": "https://leetcode.com/studyplan/top-sql-50/",
+    "note": "",
+    "lesson": "sql-interview-problems"
+   },
+   {
+    "title": "PostgreSQL docs: DELETE",
+    "url": "https://www.postgresql.org/docs/current/sql-delete.html",
+    "note": "",
+    "lesson": "sql-interview-problems"
+   }
+  ],
+  "devops": [
+   {
+    "title": "The Linux Command Line, free book by William Shotts",
+    "url": "https://linuxcommand.org/tlcl.php",
+    "note": "",
+    "lesson": "linux-essentials"
+   },
+   {
+    "title": "Linux man pages online (man7.org)",
+    "url": "https://man7.org/linux/man-pages/",
+    "note": "",
+    "lesson": "linux-essentials"
+   },
+   {
+    "title": "The USE Method by Brendan Gregg",
+    "url": "https://www.brendangregg.com/usemethod.html",
+    "note": "",
+    "lesson": "linux-essentials"
+   },
+   {
+    "title": "Linux Performance Analysis in 60,000 Milliseconds (Netflix Tech Blog)",
+    "url": "https://netflixtechblog.com/linux-performance-analysis-in-60-000-milliseconds-accc10403c55",
+    "note": "",
+    "lesson": "linux-essentials"
+   },
+   {
+    "title": "Pro Git book (free, official)",
+    "url": "https://git-scm.com/book/en/v2",
+    "note": "",
+    "lesson": "git-and-ci-cd"
+   },
+   {
+    "title": "Atlassian Git tutorial: merging vs. rebasing",
+    "url": "https://www.atlassian.com/git/tutorials/merging-vs-rebasing",
+    "note": "",
+    "lesson": "git-and-ci-cd"
+   },
+   {
+    "title": "GitHub Actions documentation",
+    "url": "https://docs.github.com/en/actions",
+    "note": "",
+    "lesson": "git-and-ci-cd"
+   },
+   {
+    "title": "Docker docs: Get started",
+    "url": "https://docs.docker.com/get-started/",
+    "note": "",
+    "lesson": "docker-and-containers"
+   },
+   {
+    "title": "Docker docs: Building best practices",
+    "url": "https://docs.docker.com/build/building/best-practices/",
+    "note": "",
+    "lesson": "docker-and-containers"
+   },
+   {
+    "title": "Docker docs: Volumes",
+    "url": "https://docs.docker.com/engine/storage/volumes/",
+    "note": "",
+    "lesson": "docker-and-containers"
+   },
+   {
+    "title": "Docker docs: Networking overview",
+    "url": "https://docs.docker.com/engine/network/",
+    "note": "",
+    "lesson": "docker-and-containers"
+   },
+   {
+    "title": "Kubernetes documentation: Concepts",
+    "url": "https://kubernetes.io/docs/concepts/",
+    "note": "",
+    "lesson": "kubernetes"
+   },
+   {
+    "title": "Kubernetes Basics interactive tutorial",
+    "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+    "note": "",
+    "lesson": "kubernetes"
+   },
+   {
+    "title": "Configure liveness, readiness and startup probes",
+    "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/",
+    "note": "",
+    "lesson": "kubernetes"
+   },
+   {
+    "title": "AWS shared responsibility model",
+    "url": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+    "note": "",
+    "lesson": "cloud-fundamentals"
+   },
+   {
+    "title": "AWS Well-Architected Framework",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+    "note": "",
+    "lesson": "cloud-fundamentals"
+   },
+   {
+    "title": "Amazon VPC user guide",
+    "url": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html",
+    "note": "",
+    "lesson": "cloud-fundamentals"
+   },
+   {
+    "title": "Azure for AWS professionals (Microsoft Learn)",
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/aws-professional/",
+    "note": "",
+    "lesson": "cloud-fundamentals"
+   },
+   {
+    "title": "AWS IAM user guide",
+    "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html",
+    "note": "",
+    "lesson": "cloud-fundamentals"
+   },
+   {
+    "title": "Terraform documentation",
+    "url": "https://developer.hashicorp.com/terraform/docs",
+    "note": "",
+    "lesson": "infrastructure-as-code"
+   },
+   {
+    "title": "Terraform state documentation",
+    "url": "https://developer.hashicorp.com/terraform/language/state",
+    "note": "",
+    "lesson": "infrastructure-as-code"
+   },
+   {
+    "title": "HashiCorp Terraform tutorials",
+    "url": "https://developer.hashicorp.com/terraform/tutorials",
+    "note": "",
+    "lesson": "infrastructure-as-code"
+   },
+   {
+    "title": "OpenTofu documentation",
+    "url": "https://opentofu.org/docs/",
+    "note": "",
+    "lesson": "infrastructure-as-code"
+   },
+   {
+    "title": "Google SRE book (free online)",
+    "url": "https://sre.google/sre-book/table-of-contents/",
+    "note": "",
+    "lesson": "observability-and-sre"
+   },
+   {
+    "title": "The Site Reliability Workbook (free online)",
+    "url": "https://sre.google/workbook/table-of-contents/",
+    "note": "",
+    "lesson": "observability-and-sre"
+   },
+   {
+    "title": "OpenTelemetry documentation",
+    "url": "https://opentelemetry.io/docs/",
+    "note": "",
+    "lesson": "observability-and-sre"
+   },
+   {
+    "title": "Prometheus overview",
+    "url": "https://prometheus.io/docs/introduction/overview/",
+    "note": "",
+    "lesson": "observability-and-sre"
+   },
+   {
+    "title": "Principles of Chaos Engineering",
+    "url": "https://principlesofchaos.org/",
+    "note": "",
+    "lesson": "observability-and-sre"
+   }
+  ],
+  "fde": [
+   {
+    "title": "Palantir careers page for forward deployed software engineers",
+    "url": "https://www.palantir.com/careers/",
+    "note": "for the original description of the role",
+    "lesson": "what-fdes-do"
+   },
+   {
+    "title": "The Pragmatic Engineer",
+    "url": "https://newsletter.pragmaticengineer.com/",
+    "note": "which has covered how forward deployed teams work at AI companies",
+    "lesson": "what-fdes-do"
+   },
+   {
+    "title": "Y Combinator Startup School",
+    "url": "https://www.startupschool.org/",
+    "note": "for the product and customer thinking FDEs use daily",
+    "lesson": "what-fdes-do"
+   },
+   {
+    "title": "The Mom Test summary",
+    "url": "https://www.momtestbook.com/",
+    "note": "on asking questions that get honest answers from customers",
+    "lesson": "discovery-and-scoping"
+   },
+   {
+    "title": "Shape Up by Basecamp",
+    "url": "https://basecamp.com/shapeup",
+    "note": "for fixed-time, variable-scope planning",
+    "lesson": "discovery-and-scoping"
+   },
+   {
+    "title": "Atlassian guide to writing requirements",
+    "url": "https://www.atlassian.com/agile/product-management/requirements",
+    "note": "",
+    "lesson": "discovery-and-scoping"
+   },
+   {
+    "title": "Designing Data-Intensive Applications",
+    "url": "https://dataintensive.net/",
+    "note": "by Martin Kleppmann, for idempotency, events and data systems",
+    "lesson": "building-in-customer-environments"
+   },
+   {
+    "title": "Google SRE book",
+    "url": "https://sre.google/books/",
+    "note": "for monitoring, alerting and runbooks",
+    "lesson": "building-in-customer-environments"
+   },
+   {
+    "title": "OWASP API Security Top 10",
+    "url": "https://owasp.org/API-Security/",
+    "note": "",
+    "lesson": "building-in-customer-environments"
+   },
+   {
+    "title": "Tech Interview Handbook behavioural section",
+    "url": "https://www.techinterviewhandbook.org/behavioral-interview/",
+    "note": "",
+    "lesson": "fde-interviews"
+   },
+   {
+    "title": "LeetCode",
+    "url": "https://leetcode.com/",
+    "note": "for coding practice",
+    "lesson": "fde-interviews"
+   }
+  ],
+  "frontend": [
+   {
+    "title": "MDN: Closures",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures",
+    "note": "",
+    "lesson": "javascript-in-depth"
+   },
+   {
+    "title": "MDN: this",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this",
+    "note": "",
+    "lesson": "javascript-in-depth"
+   },
+   {
+    "title": "MDN: Inheritance and the prototype chain",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain",
+    "note": "",
+    "lesson": "javascript-in-depth"
+   },
+   {
+    "title": "MDN: Equality comparisons and sameness",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness",
+    "note": "",
+    "lesson": "javascript-in-depth"
+   },
+   {
+    "title": "The Modern JavaScript Tutorial",
+    "url": "https://javascript.info/",
+    "note": "",
+    "lesson": "javascript-in-depth"
+   },
+   {
+    "title": "MDN: Using promises",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises",
+    "note": "",
+    "lesson": "event-loop-and-async"
+   },
+   {
+    "title": "MDN: Using microtasks in JavaScript with queueMicrotask()",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide",
+    "note": "",
+    "lesson": "event-loop-and-async"
+   },
+   {
+    "title": "Jake Archibald: Tasks, microtasks, queues and schedules",
+    "url": "https://jakearchibald.com/2015/tasks-microtasks-queues-and-schedules/",
+    "note": "",
+    "lesson": "event-loop-and-async"
+   },
+   {
+    "title": "Node.js: The event loop, timers and process.nextTick()",
+    "url": "https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick",
+    "note": "",
+    "lesson": "event-loop-and-async"
+   },
+   {
+    "title": "MDN: Event bubbling",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Event_bubbling",
+    "note": "",
+    "lesson": "browser-dom-events-rendering"
+   },
+   {
+    "title": "MDN: Critical rendering path",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Critical_rendering_path",
+    "note": "",
+    "lesson": "browser-dom-events-rendering"
+   },
+   {
+    "title": "web.dev: Avoid large, complex layouts and layout thrashing",
+    "url": "https://web.dev/articles/avoid-large-complex-layouts-and-layout-thrashing",
+    "note": "",
+    "lesson": "browser-dom-events-rendering"
+   },
+   {
+    "title": "MDN: Web Storage API",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API",
+    "note": "",
+    "lesson": "browser-dom-events-rendering"
+   },
+   {
+    "title": "MDN: The box model",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model",
+    "note": "",
+    "lesson": "css-layout"
+   },
+   {
+    "title": "MDN: Specificity",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity",
+    "note": "",
+    "lesson": "css-layout"
+   },
+   {
+    "title": "CSS-Tricks: A Complete Guide to Flexbox",
+    "url": "https://css-tricks.com/snippets/css/a-guide-to-flexbox/",
+    "note": "",
+    "lesson": "css-layout"
+   },
+   {
+    "title": "CSS-Tricks: A Complete Guide to CSS Grid",
+    "url": "https://css-tricks.com/snippets/css/complete-guide-grid/",
+    "note": "",
+    "lesson": "css-layout"
+   },
+   {
+    "title": "web.dev: Learn CSS",
+    "url": "https://web.dev/learn/css",
+    "note": "",
+    "lesson": "css-layout"
+   },
+   {
+    "title": "React docs: State as a snapshot",
+    "url": "https://react.dev/learn/state-as-a-snapshot",
+    "note": "",
+    "lesson": "react-fundamentals-and-hooks"
+   },
+   {
+    "title": "React docs: You might not need an effect",
+    "url": "https://react.dev/learn/you-might-not-need-an-effect",
+    "note": "",
+    "lesson": "react-fundamentals-and-hooks"
+   },
+   {
+    "title": "React docs: Preserving and resetting state",
+    "url": "https://react.dev/learn/preserving-and-resetting-state",
+    "note": "",
+    "lesson": "react-fundamentals-and-hooks"
+   },
+   {
+    "title": "React docs: Reusing logic with custom hooks",
+    "url": "https://react.dev/learn/reusing-logic-with-custom-hooks",
+    "note": "",
+    "lesson": "react-fundamentals-and-hooks"
+   },
+   {
+    "title": "web.dev: Web Vitals",
+    "url": "https://web.dev/articles/vitals",
+    "note": "",
+    "lesson": "web-performance-and-accessibility"
+   },
+   {
+    "title": "web.dev: Optimize Largest Contentful Paint",
+    "url": "https://web.dev/articles/optimize-lcp",
+    "note": "",
+    "lesson": "web-performance-and-accessibility"
+   },
+   {
+    "title": "MDN: Lazy loading",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Lazy_loading",
+    "note": "",
+    "lesson": "web-performance-and-accessibility"
+   },
+   {
+    "title": "MDN: Accessibility",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility",
+    "note": "",
+    "lesson": "web-performance-and-accessibility"
+   },
+   {
+    "title": "W3C WAI: WCAG 2 overview",
+    "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+    "note": "",
+    "lesson": "web-performance-and-accessibility"
+   },
+   {
+    "title": "MDN: Intersection Observer API",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API",
+    "note": "",
+    "lesson": "frontend-system-design"
+   },
+   {
+    "title": "WAI-ARIA Authoring Practices: Combobox pattern",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/combobox/",
+    "note": "",
+    "lesson": "frontend-system-design"
+   },
+   {
+    "title": "MDN: AbortController",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/AbortController",
+    "note": "",
+    "lesson": "frontend-system-design"
+   },
+   {
+    "title": "web.dev: Virtualize large lists with react-window",
+    "url": "https://web.dev/articles/virtualize-long-lists-react-window",
+    "note": "",
+    "lesson": "frontend-system-design"
+   }
+  ],
+  "gtm": [
+   {
+    "title": "HubSpot developer documentation",
+    "url": "https://developers.hubspot.com/docs/api/overview",
+    "note": "to see a CRM API",
+    "lesson": "what-gtm-engineers-do"
+   },
+   {
+    "title": "Clay University",
+    "url": "https://www.clay.com/university",
+    "note": "for enrichment and workflow ideas",
+    "lesson": "what-gtm-engineers-do"
+   },
+   {
+    "title": "n8n documentation",
+    "url": "https://docs.n8n.io/",
+    "note": "an open-source workflow builder",
+    "lesson": "what-gtm-engineers-do"
+   },
+   {
+    "title": "HubSpot CRM API documentation",
+    "url": "https://developers.hubspot.com/docs/api/crm/understanding-the-crm",
+    "note": "",
+    "lesson": "crm-data-and-apis"
+   },
+   {
+    "title": "Salesforce developer documentation",
+    "url": "https://developer.salesforce.com/docs",
+    "note": "",
+    "lesson": "crm-data-and-apis"
+   },
+   {
+    "title": "Mode SQL tutorial",
+    "url": "https://mode.com/sql-tutorial/",
+    "note": "",
+    "lesson": "crm-data-and-apis"
+   },
+   {
+    "title": "scikit-learn logistic regression guide",
+    "url": "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
+    "note": "for a first scoring model",
+    "lesson": "enrichment-scoring-and-routing"
+   },
+   {
+    "title": "Google email sender guidelines",
+    "url": "https://support.google.com/a/answer/81126",
+    "note": "",
+    "lesson": "ai-outreach-and-measurement"
+   },
+   {
+    "title": "FTC CAN-SPAM compliance guide",
+    "url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business",
+    "note": "",
+    "lesson": "ai-outreach-and-measurement"
+   },
+   {
+    "title": "UK ICO guide to electronic marketing",
+    "url": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/",
+    "note": "",
+    "lesson": "ai-outreach-and-measurement"
+   },
+   {
+    "title": "Trustworthy Online Controlled Experiments",
+    "url": "https://experimentguide.com/",
+    "note": "for A/B testing",
+    "lesson": "ai-outreach-and-measurement"
+   }
+  ],
+  "hld": [
+   {
+    "title": "The System Design Primer (GitHub)",
+    "url": "https://github.com/donnemartin/system-design-primer",
+    "note": "",
+    "lesson": "system-design-interview-framework"
+   },
+   {
+    "title": "Latency numbers every programmer should know (gist)",
+    "url": "https://gist.github.com/jboner/2841832",
+    "note": "",
+    "lesson": "system-design-interview-framework"
+   },
+   {
+    "title": "Google SRE book, free online",
+    "url": "https://sre.google/sre-book/table-of-contents/",
+    "note": "",
+    "lesson": "system-design-interview-framework"
+   },
+   {
+    "title": "What is a CDN? (Cloudflare Learning Center)",
+    "url": "https://www.cloudflare.com/learning/cdn/what-is-a-cdn/",
+    "note": "",
+    "lesson": "scaling-basics"
+   },
+   {
+    "title": "What is load balancing? (Cloudflare Learning Center)",
+    "url": "https://www.cloudflare.com/learning/performance/what-is-load-balancing/",
+    "note": "",
+    "lesson": "scaling-basics"
+   },
+   {
+    "title": "Using nginx as an HTTP load balancer (nginx docs)",
+    "url": "https://nginx.org/en/docs/http/load_balancing.html",
+    "note": "",
+    "lesson": "scaling-basics"
+   },
+   {
+    "title": "Redis documentation",
+    "url": "https://redis.io/docs/latest/",
+    "note": "",
+    "lesson": "caching"
+   },
+   {
+    "title": "HTTP caching (MDN)",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching",
+    "note": "",
+    "lesson": "caching"
+   },
+   {
+    "title": "High availability, load balancing and replication (PostgreSQL docs)",
+    "url": "https://www.postgresql.org/docs/current/high-availability.html",
+    "note": "",
+    "lesson": "databases-at-scale"
+   },
+   {
+    "title": "CAP theorem (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/CAP_theorem",
+    "note": "",
+    "lesson": "databases-at-scale"
+   },
+   {
+    "title": "Amazon's Dynamo paper, introduced by Werner Vogels",
+    "url": "https://www.allthingsdistributed.com/2007/10/amazons_dynamo.html",
+    "note": "",
+    "lesson": "databases-at-scale"
+   },
+   {
+    "title": "Consistent hashing (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Consistent_hashing",
+    "note": "",
+    "lesson": "consistent-hashing"
+   },
+   {
+    "title": "Redis Cluster specification (Redis docs)",
+    "url": "https://redis.io/docs/latest/operate/oss_and_stack/reference/cluster-spec/",
+    "note": "",
+    "lesson": "consistent-hashing"
+   },
+   {
+    "title": "Apache Kafka documentation",
+    "url": "https://kafka.apache.org/documentation/",
+    "note": "",
+    "lesson": "messaging-and-async"
+   },
+   {
+    "title": "RabbitMQ tutorials",
+    "url": "https://www.rabbitmq.com/tutorials",
+    "note": "",
+    "lesson": "messaging-and-async"
+   },
+   {
+    "title": "Redirections in HTTP (MDN)",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Redirections",
+    "note": "",
+    "lesson": "design-url-shortener"
+   },
+   {
+    "title": "HTTP response status codes (MDN)",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
+    "note": "",
+    "lesson": "design-url-shortener"
+   },
+   {
+    "title": "The WebSocket API (MDN)",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API",
+    "note": "",
+    "lesson": "design-chat-app"
+   },
+   {
+    "title": "Signal protocol documentation",
+    "url": "https://signal.org/docs/",
+    "note": "",
+    "lesson": "design-chat-app"
+   },
+   {
+    "title": "Apache Cassandra documentation",
+    "url": "https://cassandra.apache.org/doc/latest/",
+    "note": "",
+    "lesson": "design-chat-app"
+   },
+   {
+    "title": "Redis data types: lists and sorted sets (Redis docs)",
+    "url": "https://redis.io/docs/latest/develop/data-types/",
+    "note": "",
+    "lesson": "design-news-feed"
+   }
+  ],
+  "lld": [
+   {
+    "title": "Wikipedia: Class diagram",
+    "url": "https://en.wikipedia.org/wiki/Class_diagram",
+    "note": "",
+    "lesson": "how-to-approach-lld-interview"
+   },
+   {
+    "title": "Wikipedia: Object composition (aggregation vs composition)",
+    "url": "https://en.wikipedia.org/wiki/Object_composition",
+    "note": "",
+    "lesson": "how-to-approach-lld-interview"
+   },
+   {
+    "title": "Refactoring.Guru: Design patterns catalogue",
+    "url": "https://refactoring.guru/design-patterns/catalog",
+    "note": "",
+    "lesson": "how-to-approach-lld-interview"
+   },
+   {
+    "title": "Python docs: threading.Lock",
+    "url": "https://docs.python.org/3/library/threading.html#lock-objects",
+    "note": "",
+    "lesson": "design-parking-lot"
+   },
+   {
+    "title": "Java tutorial: Synchronized methods",
+    "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/syncmeth.html",
+    "note": "",
+    "lesson": "design-parking-lot"
+   },
+   {
+    "title": "Refactoring.Guru: Strategy pattern",
+    "url": "https://refactoring.guru/design-patterns/strategy",
+    "note": "",
+    "lesson": "design-parking-lot"
+   },
+   {
+    "title": "Wikipedia: Elevator algorithm (SCAN)",
+    "url": "https://en.wikipedia.org/wiki/Elevator_algorithm",
+    "note": "",
+    "lesson": "design-elevator-system"
+   },
+   {
+    "title": "Wikipedia: LOOK algorithm",
+    "url": "https://en.wikipedia.org/wiki/LOOK_algorithm",
+    "note": "",
+    "lesson": "design-elevator-system"
+   },
+   {
+    "title": "Refactoring.Guru: State pattern",
+    "url": "https://refactoring.guru/design-patterns/state",
+    "note": "",
+    "lesson": "design-elevator-system"
+   },
+   {
+    "title": "Python docs: Floating-point arithmetic issues and limitations",
+    "url": "https://docs.python.org/3/tutorial/floatingpoint.html",
+    "note": "",
+    "lesson": "design-splitwise"
+   },
+   {
+    "title": "Java docs: BigDecimal",
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/math/BigDecimal.html",
+    "note": "",
+    "lesson": "design-splitwise"
+   },
+   {
+    "title": "Python docs: heapq",
+    "url": "https://docs.python.org/3/library/heapq.html",
+    "note": "",
+    "lesson": "design-splitwise"
+   },
+   {
+    "title": "LeetCode: LRU Cache problem",
+    "url": "https://leetcode.com/problems/lru-cache/",
+    "note": "",
+    "lesson": "design-lru-cache-and-rate-limiter"
+   },
+   {
+    "title": "Wikipedia: Cache replacement policies",
+    "url": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
+    "note": "",
+    "lesson": "design-lru-cache-and-rate-limiter"
+   },
+   {
+    "title": "Wikipedia: Token bucket",
+    "url": "https://en.wikipedia.org/wiki/Token_bucket",
+    "note": "",
+    "lesson": "design-lru-cache-and-rate-limiter"
+   },
+   {
+    "title": "Java docs: LinkedHashMap",
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/LinkedHashMap.html",
+    "note": "",
+    "lesson": "design-lru-cache-and-rate-limiter"
+   },
+   {
+    "title": "PostgreSQL docs: Explicit locking (row-level locks, FOR UPDATE)",
+    "url": "https://www.postgresql.org/docs/current/explicit-locking.html",
+    "note": "",
+    "lesson": "design-bookmyshow"
+   },
+   {
+    "title": "PostgreSQL docs: Transaction isolation",
+    "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+    "note": "",
+    "lesson": "design-bookmyshow"
+   },
+   {
+    "title": "Redis docs: SET command (NX and PX options)",
+    "url": "https://redis.io/docs/latest/commands/set/",
+    "note": "",
+    "lesson": "design-bookmyshow"
+   },
+   {
+    "title": "Wikipedia: State pattern",
+    "url": "https://en.wikipedia.org/wiki/State_pattern",
+    "note": "",
+    "lesson": "design-vending-machine"
+   },
+   {
+    "title": "Wikipedia: Change-making problem",
+    "url": "https://en.wikipedia.org/wiki/Change-making_problem",
+    "note": "",
+    "lesson": "design-vending-machine"
+   }
+  ],
+  "ml": [
+   {
+    "title": "Google Machine Learning Crash Course",
+    "url": "https://developers.google.com/machine-learning/crash-course",
+    "note": "",
+    "lesson": "ml-foundations"
+   },
+   {
+    "title": "scikit-learn: cross-validation",
+    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+    "note": "",
+    "lesson": "ml-foundations"
+   },
+   {
+    "title": "Bias-variance tradeoff (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bias%E2%80%93variance_tradeoff",
+    "note": "",
+    "lesson": "ml-foundations"
+   },
+   {
+    "title": "Rules of Machine Learning (Google)",
+    "url": "https://developers.google.com/machine-learning/guides/rules-of-ml",
+    "note": "",
+    "lesson": "ml-foundations"
+   },
+   {
+    "title": "scikit-learn user guide: linear models",
+    "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+    "note": "",
+    "lesson": "linear-and-logistic-regression"
+   },
+   {
+    "title": "CS231n notes: optimisation and linear classifiers",
+    "url": "https://cs231n.github.io/",
+    "note": "",
+    "lesson": "linear-and-logistic-regression"
+   },
+   {
+    "title": "scikit-learn: ensemble methods",
+    "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+    "note": "",
+    "lesson": "trees-ensembles-and-classic-algorithms"
+   },
+   {
+    "title": "XGBoost documentation",
+    "url": "https://xgboost.readthedocs.io/en/stable/",
+    "note": "",
+    "lesson": "trees-ensembles-and-classic-algorithms"
+   },
+   {
+    "title": "scikit-learn: clustering",
+    "url": "https://scikit-learn.org/stable/modules/clustering.html",
+    "note": "",
+    "lesson": "trees-ensembles-and-classic-algorithms"
+   },
+   {
+    "title": "scikit-learn: metrics and scoring",
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "note": "",
+    "lesson": "evaluation-metrics"
+   },
+   {
+    "title": "Google ML Crash Course: classification",
+    "url": "https://developers.google.com/machine-learning/crash-course/classification",
+    "note": "",
+    "lesson": "evaluation-metrics"
+   },
+   {
+    "title": "Precision and recall (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Precision_and_recall",
+    "note": "",
+    "lesson": "evaluation-metrics"
+   },
+   {
+    "title": "Receiver operating characteristic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Receiver_operating_characteristic",
+    "note": "",
+    "lesson": "evaluation-metrics"
+   },
+   {
+    "title": "3Blue1Brown: Neural networks series",
+    "url": "https://www.3blue1brown.com/topics/neural-networks",
+    "note": "",
+    "lesson": "neural-networks-and-deep-learning"
+   },
+   {
+    "title": "Andrej Karpathy: Neural Networks, Zero to Hero",
+    "url": "https://karpathy.ai/zero-to-hero.html",
+    "note": "",
+    "lesson": "neural-networks-and-deep-learning"
+   },
+   {
+    "title": "Deep Learning book by Goodfellow, Bengio and Courville (free online)",
+    "url": "https://www.deeplearningbook.org/",
+    "note": "",
+    "lesson": "neural-networks-and-deep-learning"
+   },
+   {
+    "title": "Attention Is All You Need (original paper)",
+    "url": "https://arxiv.org/abs/1706.03762",
+    "note": "",
+    "lesson": "transformers-and-llms"
+   },
+   {
+    "title": "The Illustrated Transformer by Jay Alammar",
+    "url": "https://jalammar.github.io/illustrated-transformer/",
+    "note": "",
+    "lesson": "transformers-and-llms"
+   },
+   {
+    "title": "Hugging Face Learn: free courses on transformers and LLMs",
+    "url": "https://huggingface.co/learn",
+    "note": "",
+    "lesson": "transformers-and-llms"
+   },
+   {
+    "title": "Building effective agents (Anthropic engineering blog)",
+    "url": "https://www.anthropic.com/engineering/building-effective-agents",
+    "note": "",
+    "lesson": "building-llm-applications"
+   },
+   {
+    "title": "Retrieval-augmented generation (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+    "note": "",
+    "lesson": "building-llm-applications"
+   },
+   {
+    "title": "pgvector: vector similarity search for PostgreSQL",
+    "url": "https://github.com/pgvector/pgvector",
+    "note": "",
+    "lesson": "building-llm-applications"
+   },
+   {
+    "title": "Google Cloud: MLOps continuous delivery and automation pipelines",
+    "url": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning",
+    "note": "",
+    "lesson": "ml-system-design"
+   }
+  ],
+  "mobile": [
+   {
+    "title": "Android Developers: The activity lifecycle",
+    "url": "https://developer.android.com/guide/components/activities/activity-lifecycle",
+    "note": "",
+    "lesson": "android-fundamentals"
+   },
+   {
+    "title": "Android Developers: Fragment lifecycle",
+    "url": "https://developer.android.com/guide/fragments/lifecycle",
+    "note": "",
+    "lesson": "android-fundamentals"
+   },
+   {
+    "title": "Android Developers: Intents and intent filters",
+    "url": "https://developer.android.com/guide/components/intents-filters",
+    "note": "",
+    "lesson": "android-fundamentals"
+   },
+   {
+    "title": "Android Developers: Jetpack Compose tutorial",
+    "url": "https://developer.android.com/develop/ui/compose/tutorial",
+    "note": "",
+    "lesson": "android-fundamentals"
+   },
+   {
+    "title": "Kotlin docs: Null safety",
+    "url": "https://kotlinlang.org/docs/null-safety.html",
+    "note": "",
+    "lesson": "android-fundamentals"
+   },
+   {
+    "title": "The Swift Programming Language: Automatic Reference Counting",
+    "url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/automaticreferencecounting/",
+    "note": "",
+    "lesson": "ios-fundamentals"
+   },
+   {
+    "title": "The Swift Programming Language: Structures and Classes",
+    "url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/classesandstructures/",
+    "note": "",
+    "lesson": "ios-fundamentals"
+   },
+   {
+    "title": "Apple Developer: Managing your app's life cycle",
+    "url": "https://developer.apple.com/documentation/uikit/managing-your-app-s-life-cycle",
+    "note": "",
+    "lesson": "ios-fundamentals"
+   },
+   {
+    "title": "Apple Developer: SwiftUI tutorials",
+    "url": "https://developer.apple.com/tutorials/swiftui",
+    "note": "",
+    "lesson": "ios-fundamentals"
+   },
+   {
+    "title": "Android Developers: Guide to app architecture",
+    "url": "https://developer.android.com/topic/architecture",
+    "note": "",
+    "lesson": "mobile-architecture"
+   },
+   {
+    "title": "Android Developers: Dependency injection with Hilt",
+    "url": "https://developer.android.com/training/dependency-injection/hilt-android",
+    "note": "",
+    "lesson": "mobile-architecture"
+   },
+   {
+    "title": "Android Developers: State and Jetpack Compose",
+    "url": "https://developer.android.com/develop/ui/compose/state",
+    "note": "",
+    "lesson": "mobile-architecture"
+   },
+   {
+    "title": "Apple Developer: Managing model data in your app",
+    "url": "https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app",
+    "note": "",
+    "lesson": "mobile-architecture"
+   },
+   {
+    "title": "Android Developers: Build an offline-first app",
+    "url": "https://developer.android.com/topic/architecture/data-layer/offline-first",
+    "note": "",
+    "lesson": "networking-storage-offline"
+   },
+   {
+    "title": "Android Developers: Save data in a local database using Room",
+    "url": "https://developer.android.com/training/data-storage/room",
+    "note": "",
+    "lesson": "networking-storage-offline"
+   },
+   {
+    "title": "Android Developers: WorkManager",
+    "url": "https://developer.android.com/develop/background-work/background-tasks/persistent",
+    "note": "",
+    "lesson": "networking-storage-offline"
+   },
+   {
+    "title": "Apple Developer: URLSession",
+    "url": "https://developer.apple.com/documentation/foundation/urlsession",
+    "note": "",
+    "lesson": "networking-storage-offline"
+   },
+   {
+    "title": "Apple Developer: Background Tasks",
+    "url": "https://developer.apple.com/documentation/backgroundtasks",
+    "note": "",
+    "lesson": "networking-storage-offline"
+   },
+   {
+    "title": "Android Developers: Improve app performance",
+    "url": "https://developer.android.com/topic/performance/improving-overview",
+    "note": "",
+    "lesson": "mobile-performance-and-testing"
+   },
+   {
+    "title": "Android Developers: Baseline Profiles overview",
+    "url": "https://developer.android.com/topic/performance/baselineprofiles/overview",
+    "note": "",
+    "lesson": "mobile-performance-and-testing"
+   },
+   {
+    "title": "Android Developers: Test apps on Android",
+    "url": "https://developer.android.com/training/testing",
+    "note": "",
+    "lesson": "mobile-performance-and-testing"
+   },
+   {
+    "title": "LeakCanary documentation",
+    "url": "https://square.github.io/leakcanary/",
+    "note": "",
+    "lesson": "mobile-performance-and-testing"
+   },
+   {
+    "title": "Apple Developer: Swift Testing",
+    "url": "https://developer.apple.com/xcode/swift-testing/",
+    "note": "",
+    "lesson": "mobile-performance-and-testing"
+   },
+   {
+    "title": "React Native: About the New Architecture",
+    "url": "https://reactnative.dev/architecture/landing-page",
+    "note": "",
+    "lesson": "cross-platform-and-shipping"
+   },
+   {
+    "title": "Flutter documentation",
+    "url": "https://docs.flutter.dev/",
+    "note": "",
+    "lesson": "cross-platform-and-shipping"
+   },
+   {
+    "title": "Kotlin Multiplatform overview",
+    "url": "https://kotlinlang.org/multiplatform/",
+    "note": "",
+    "lesson": "cross-platform-and-shipping"
+   },
+   {
+    "title": "Apple Developer: Release a version update in phases",
+    "url": "https://developer.apple.com/help/app-store-connect/update-your-app/release-a-version-update-in-phases/",
+    "note": "",
+    "lesson": "cross-platform-and-shipping"
+   },
+   {
+    "title": "fastlane documentation",
+    "url": "https://docs.fastlane.tools/",
+    "note": "",
+    "lesson": "cross-platform-and-shipping"
+   }
+  ],
+  "oop": [
+   {
+    "title": "Python tutorial: Classes",
+    "url": "https://docs.python.org/3/tutorial/classes.html",
+    "note": "",
+    "lesson": "classes-objects-and-four-pillars"
+   },
+   {
+    "title": "Java tutorial: Inheritance and interfaces",
+    "url": "https://docs.oracle.com/javase/tutorial/java/IandI/index.html",
+    "note": "",
+    "lesson": "classes-objects-and-four-pillars"
+   },
+   {
+    "title": "MDN: JavaScript classes",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes",
+    "note": "",
+    "lesson": "classes-objects-and-four-pillars"
+   },
+   {
+    "title": "cppreference: virtual function specifier",
+    "url": "https://en.cppreference.com/w/cpp/language/virtual",
+    "note": "",
+    "lesson": "classes-objects-and-four-pillars"
+   },
+   {
+    "title": "Java tutorial: Interfaces",
+    "url": "https://docs.oracle.com/javase/tutorial/java/IandI/createinterface.html",
+    "note": "",
+    "lesson": "interfaces-abstract-classes-composition"
+   },
+   {
+    "title": "Java tutorial: Abstract methods and classes",
+    "url": "https://docs.oracle.com/javase/tutorial/java/IandI/abstract.html",
+    "note": "",
+    "lesson": "interfaces-abstract-classes-composition"
+   },
+   {
+    "title": "Python docs: abc module",
+    "url": "https://docs.python.org/3/library/abc.html",
+    "note": "",
+    "lesson": "interfaces-abstract-classes-composition"
+   },
+   {
+    "title": "Wikipedia: Composition over inheritance",
+    "url": "https://en.wikipedia.org/wiki/Composition_over_inheritance",
+    "note": "",
+    "lesson": "interfaces-abstract-classes-composition"
+   },
+   {
+    "title": "Wikipedia: SOLID",
+    "url": "https://en.wikipedia.org/wiki/SOLID",
+    "note": "",
+    "lesson": "solid-principles"
+   },
+   {
+    "title": "Wikipedia: Liskov substitution principle",
+    "url": "https://en.wikipedia.org/wiki/Liskov_substitution_principle",
+    "note": "",
+    "lesson": "solid-principles"
+   },
+   {
+    "title": "Wikipedia: Dependency inversion principle",
+    "url": "https://en.wikipedia.org/wiki/Dependency_inversion_principle",
+    "note": "",
+    "lesson": "solid-principles"
+   },
+   {
+    "title": "freeCodeCamp: SOLID principles for programming and software design",
+    "url": "https://www.freecodecamp.org/news/solid-principles-for-programming-and-software-design/",
+    "note": "",
+    "lesson": "solid-principles"
+   },
+   {
+    "title": "Refactoring.Guru: Creational design patterns",
+    "url": "https://refactoring.guru/design-patterns/creational-patterns",
+    "note": "",
+    "lesson": "creational-patterns"
+   },
+   {
+    "title": "Wikipedia: Double-checked locking",
+    "url": "https://en.wikipedia.org/wiki/Double-checked_locking",
+    "note": "",
+    "lesson": "creational-patterns"
+   },
+   {
+    "title": "Wikipedia: Singleton pattern",
+    "url": "https://en.wikipedia.org/wiki/Singleton_pattern",
+    "note": "",
+    "lesson": "creational-patterns"
+   },
+   {
+    "title": "Python docs: copy module",
+    "url": "https://docs.python.org/3/library/copy.html",
+    "note": "",
+    "lesson": "creational-patterns"
+   },
+   {
+    "title": "Refactoring.Guru: Structural design patterns",
+    "url": "https://refactoring.guru/design-patterns/structural-patterns",
+    "note": "",
+    "lesson": "structural-patterns"
+   },
+   {
+    "title": "Wikipedia: Decorator pattern",
+    "url": "https://en.wikipedia.org/wiki/Decorator_pattern",
+    "note": "",
+    "lesson": "structural-patterns"
+   },
+   {
+    "title": "Wikipedia: Proxy pattern",
+    "url": "https://en.wikipedia.org/wiki/Proxy_pattern",
+    "note": "",
+    "lesson": "structural-patterns"
+   },
+   {
+    "title": "MDN: Proxy object in JavaScript",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy",
+    "note": "",
+    "lesson": "structural-patterns"
+   },
+   {
+    "title": "Refactoring.Guru: Behavioral design patterns",
+    "url": "https://refactoring.guru/design-patterns/behavioral-patterns",
+    "note": "",
+    "lesson": "behavioural-patterns"
+   },
+   {
+    "title": "Wikipedia: Observer pattern",
+    "url": "https://en.wikipedia.org/wiki/Observer_pattern",
+    "note": "",
+    "lesson": "behavioural-patterns"
+   },
+   {
+    "title": "Wikipedia: State pattern",
+    "url": "https://en.wikipedia.org/wiki/State_pattern",
+    "note": "",
+    "lesson": "behavioural-patterns"
+   },
+   {
+    "title": "MDN: Iteration protocols",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols",
+    "note": "",
+    "lesson": "behavioural-patterns"
+   }
+  ],
+  "os": [
+   {
+    "title": "OSTEP: The abstraction of a process",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf",
+    "note": "",
+    "lesson": "processes-and-threads"
+   },
+   {
+    "title": "OSTEP: Process API (fork, exec, wait)",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf",
+    "note": "",
+    "lesson": "processes-and-threads"
+   },
+   {
+    "title": "OSTEP: Limited direct execution and context switches",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf",
+    "note": "",
+    "lesson": "processes-and-threads"
+   },
+   {
+    "title": "Linux man page: fork(2)",
+    "url": "https://man7.org/linux/man-pages/man2/fork.2.html",
+    "note": "",
+    "lesson": "processes-and-threads"
+   },
+   {
+    "title": "OSTEP: Scheduling introduction",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf",
+    "note": "",
+    "lesson": "cpu-scheduling"
+   },
+   {
+    "title": "OSTEP: The multi-level feedback queue",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf",
+    "note": "",
+    "lesson": "cpu-scheduling"
+   },
+   {
+    "title": "Linux kernel docs: Scheduler",
+    "url": "https://docs.kernel.org/scheduler/index.html",
+    "note": "",
+    "lesson": "cpu-scheduling"
+   },
+   {
+    "title": "Wikipedia: Multilevel feedback queue",
+    "url": "https://en.wikipedia.org/wiki/Multilevel_feedback_queue",
+    "note": "",
+    "lesson": "cpu-scheduling"
+   },
+   {
+    "title": "OSTEP: Locks",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf",
+    "note": "",
+    "lesson": "synchronisation"
+   },
+   {
+    "title": "OSTEP: Condition variables",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf",
+    "note": "",
+    "lesson": "synchronisation"
+   },
+   {
+    "title": "OSTEP: Semaphores",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf",
+    "note": "",
+    "lesson": "synchronisation"
+   },
+   {
+    "title": "Python docs: threading",
+    "url": "https://docs.python.org/3/library/threading.html",
+    "note": "",
+    "lesson": "synchronisation"
+   },
+   {
+    "title": "cppreference: std::condition_variable",
+    "url": "https://en.cppreference.com/w/cpp/thread/condition_variable",
+    "note": "",
+    "lesson": "synchronisation"
+   },
+   {
+    "title": "OSTEP: Common concurrency problems (including deadlock)",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf",
+    "note": "",
+    "lesson": "deadlocks"
+   },
+   {
+    "title": "Wikipedia: Banker's algorithm",
+    "url": "https://en.wikipedia.org/wiki/Banker%27s_algorithm",
+    "note": "",
+    "lesson": "deadlocks"
+   },
+   {
+    "title": "Wikipedia: Dining philosophers problem",
+    "url": "https://en.wikipedia.org/wiki/Dining_philosophers_problem",
+    "note": "",
+    "lesson": "deadlocks"
+   },
+   {
+    "title": "cppreference: std::scoped_lock",
+    "url": "https://en.cppreference.com/w/cpp/thread/scoped_lock",
+    "note": "",
+    "lesson": "deadlocks"
+   },
+   {
+    "title": "OSTEP: Paging introduction",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf",
+    "note": "",
+    "lesson": "memory-management"
+   },
+   {
+    "title": "OSTEP: Translation lookaside buffers",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf",
+    "note": "",
+    "lesson": "memory-management"
+   },
+   {
+    "title": "OSTEP: Swapping policies (page replacement)",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf",
+    "note": "",
+    "lesson": "memory-management"
+   },
+   {
+    "title": "Wikipedia: Page replacement algorithm",
+    "url": "https://en.wikipedia.org/wiki/Page_replacement_algorithm",
+    "note": "",
+    "lesson": "memory-management"
+   },
+   {
+    "title": "OSTEP: File system implementation",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf",
+    "note": "",
+    "lesson": "file-systems-and-io"
+   },
+   {
+    "title": "OSTEP: Hard disk drives",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf",
+    "note": "",
+    "lesson": "file-systems-and-io"
+   },
+   {
+    "title": "OSTEP: RAID",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-raid.pdf",
+    "note": "",
+    "lesson": "file-systems-and-io"
+   },
+   {
+    "title": "Linux man page: inode(7)",
+    "url": "https://man7.org/linux/man-pages/man7/inode.7.html",
+    "note": "",
+    "lesson": "file-systems-and-io"
+   },
+   {
+    "title": "Linux man page: syscalls(2)",
+    "url": "https://man7.org/linux/man-pages/man2/syscalls.2.html",
+    "note": "",
+    "lesson": "os-interview-favourites"
+   },
+   {
+    "title": "Linux man page: epoll(7)",
+    "url": "https://man7.org/linux/man-pages/man7/epoll.7.html",
+    "note": "",
+    "lesson": "os-interview-favourites"
+   },
+   {
+    "title": "Linux man page: pipe(7)",
+    "url": "https://man7.org/linux/man-pages/man7/pipe.7.html",
+    "note": "",
+    "lesson": "os-interview-favourites"
+   },
+   {
+    "title": "Python docs: asyncio",
+    "url": "https://docs.python.org/3/library/asyncio.html",
+    "note": "",
+    "lesson": "os-interview-favourites"
+   }
+  ],
+  "product": [
+   {
+    "title": "Christensen Institute: Jobs to be Done",
+    "url": "https://www.christenseninstitute.org/theory/jobs-to-be-done/",
+    "note": "",
+    "lesson": "product-sense"
+   },
+   {
+    "title": "Nielsen Norman Group: When to use which user-experience research methods",
+    "url": "https://www.nngroup.com/articles/which-ux-research-methods/",
+    "note": "",
+    "lesson": "product-sense"
+   },
+   {
+    "title": "Design thinking on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Design_thinking",
+    "note": "",
+    "lesson": "product-sense"
+   },
+   {
+    "title": "Intercom: RICE, simple prioritization for product managers",
+    "url": "https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/",
+    "note": "",
+    "lesson": "prioritisation"
+   },
+   {
+    "title": "MoSCoW method on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/MoSCoW_method",
+    "note": "",
+    "lesson": "prioritisation"
+   },
+   {
+    "title": "Kano model on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kano_model",
+    "note": "",
+    "lesson": "prioritisation"
+   },
+   {
+    "title": "A/B testing on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/A/B_testing",
+    "note": "",
+    "lesson": "product-metrics"
+   },
+   {
+    "title": "Evan Miller: Sample size calculator for A/B tests",
+    "url": "https://www.evanmiller.org/ab-testing/sample-size.html",
+    "note": "",
+    "lesson": "product-metrics"
+   },
+   {
+    "title": "Cohort analysis on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cohort_analysis",
+    "note": "",
+    "lesson": "product-metrics"
+   },
+   {
+    "title": "MDN: An overview of HTTP",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+    "note": "",
+    "lesson": "technical-depth-for-tpms"
+   },
+   {
+    "title": "Google SRE book: Release engineering",
+    "url": "https://sre.google/sre-book/release-engineering/",
+    "note": "",
+    "lesson": "technical-depth-for-tpms"
+   },
+   {
+    "title": "Martin Fowler: Technical Debt Quadrant",
+    "url": "https://martinfowler.com/bliki/TechnicalDebtQuadrant.html",
+    "note": "",
+    "lesson": "technical-depth-for-tpms"
+   },
+   {
+    "title": "Martin Fowler's site: Feature Toggles (aka Feature Flags)",
+    "url": "https://martinfowler.com/articles/feature-toggles.html",
+    "note": "",
+    "lesson": "technical-depth-for-tpms"
+   },
+   {
+    "title": "The System Design Primer on GitHub",
+    "url": "https://github.com/donnemartin/system-design-primer",
+    "note": "",
+    "lesson": "technical-depth-for-tpms"
+   },
+   {
+    "title": "The Scrum Guide",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "note": "",
+    "lesson": "execution-with-engineering"
+   },
+   {
+    "title": "Atlassian: User stories with examples and a template",
+    "url": "https://www.atlassian.com/agile/project-management/user-stories",
+    "note": "",
+    "lesson": "execution-with-engineering"
+   },
+   {
+    "title": "Atlassian: Kanban",
+    "url": "https://www.atlassian.com/agile/kanban",
+    "note": "",
+    "lesson": "execution-with-engineering"
+   },
+   {
+    "title": "INVEST (mnemonic) on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/INVEST_%28mnemonic%29",
+    "note": "",
+    "lesson": "execution-with-engineering"
+   },
+   {
+    "title": "Fermi problem on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fermi_problem",
+    "note": "",
+    "lesson": "product-strategy-and-estimation"
+   },
+   {
+    "title": "Total addressable market on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Total_addressable_market",
+    "note": "",
+    "lesson": "product-strategy-and-estimation"
+   },
+   {
+    "title": "Porter's five forces analysis on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Porter%27s_five_forces_analysis",
+    "note": "",
+    "lesson": "product-strategy-and-estimation"
+   },
+   {
+    "title": "Pricing strategies on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pricing_strategies",
+    "note": "",
+    "lesson": "product-strategy-and-estimation"
+   }
+  ],
+  "security": [
+   {
+    "title": "OWASP Developer Guide",
+    "url": "https://owasp.org/www-project-developer-guide/",
+    "note": "",
+    "lesson": "security-foundations"
+   },
+   {
+    "title": "OWASP Cheat Sheet Series",
+    "url": "https://cheatsheetseries.owasp.org/",
+    "note": "",
+    "lesson": "security-foundations"
+   },
+   {
+    "title": "Information security on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Information_security",
+    "note": "",
+    "lesson": "security-foundations"
+   },
+   {
+    "title": "NIST Cybersecurity Framework",
+    "url": "https://www.nist.gov/cyberframework",
+    "note": "",
+    "lesson": "security-foundations"
+   },
+   {
+    "title": "OWASP Top 10:2025 introduction",
+    "url": "https://top10.owasp.org/2025/0x00_2025-Introduction/",
+    "note": "",
+    "lesson": "owasp-top-ten"
+   },
+   {
+    "title": "OWASP Top Ten project page",
+    "url": "https://owasp.org/www-project-top-ten/",
+    "note": "",
+    "lesson": "owasp-top-ten"
+   },
+   {
+    "title": "OWASP Application Security Verification Standard",
+    "url": "https://owasp.org/www-project-application-security-verification-standard/",
+    "note": "",
+    "lesson": "owasp-top-ten"
+   },
+   {
+    "title": "OWASP API Security Project",
+    "url": "https://owasp.org/www-project-api-security/",
+    "note": "",
+    "lesson": "owasp-top-ten"
+   },
+   {
+    "title": "OWASP SQL Injection Prevention Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+    "note": "",
+    "lesson": "injection-xss-csrf-ssrf"
+   },
+   {
+    "title": "OWASP Cross Site Scripting Prevention Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+    "note": "",
+    "lesson": "injection-xss-csrf-ssrf"
+   },
+   {
+    "title": "OWASP Cross-Site Request Forgery Prevention Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+    "note": "",
+    "lesson": "injection-xss-csrf-ssrf"
+   },
+   {
+    "title": "OWASP Server-Side Request Forgery Prevention Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html",
+    "note": "",
+    "lesson": "injection-xss-csrf-ssrf"
+   },
+   {
+    "title": "PortSwigger Web Security Academy (free labs)",
+    "url": "https://portswigger.net/web-security",
+    "note": "",
+    "lesson": "injection-xss-csrf-ssrf"
+   },
+   {
+    "title": "OWASP Password Storage Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+    "note": "",
+    "lesson": "authentication-and-authorisation"
+   },
+   {
+    "title": "OWASP Authentication Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+    "note": "",
+    "lesson": "authentication-and-authorisation"
+   },
+   {
+    "title": "OAuth 2.0 overview at oauth.net",
+    "url": "https://oauth.net/2/",
+    "note": "",
+    "lesson": "authentication-and-authorisation"
+   },
+   {
+    "title": "How OpenID Connect works, from the OpenID Foundation",
+    "url": "https://openid.net/foundation/how-connect-works/",
+    "note": "",
+    "lesson": "authentication-and-authorisation"
+   },
+   {
+    "title": "Introduction to JSON Web Tokens at jwt.io",
+    "url": "https://jwt.io/introduction",
+    "note": "",
+    "lesson": "authentication-and-authorisation"
+   },
+   {
+    "title": "OWASP Cryptographic Storage Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html",
+    "note": "",
+    "lesson": "cryptography-for-engineers"
+   },
+   {
+    "title": "Python cryptography library documentation",
+    "url": "https://cryptography.io/en/latest/",
+    "note": "",
+    "lesson": "cryptography-for-engineers"
+   },
+   {
+    "title": "libsodium documentation",
+    "url": "https://doc.libsodium.org/",
+    "note": "",
+    "lesson": "cryptography-for-engineers"
+   },
+   {
+    "title": "Crypto 101 (free book)",
+    "url": "https://www.crypto101.io/",
+    "note": "",
+    "lesson": "cryptography-for-engineers"
+   },
+   {
+    "title": "Public-key cryptography on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Public-key_cryptography",
+    "note": "",
+    "lesson": "cryptography-for-engineers"
+   },
+   {
+    "title": "OWASP Threat Modeling Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+    "note": "",
+    "lesson": "threat-modelling-and-incident-response"
+   },
+   {
+    "title": "OWASP Secrets Management Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+    "note": "",
+    "lesson": "threat-modelling-and-incident-response"
+   },
+   {
+    "title": "OWASP Logging Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+    "note": "",
+    "lesson": "threat-modelling-and-incident-response"
+   },
+   {
+    "title": "securitytxt.org, about RFC 9116",
+    "url": "https://securitytxt.org/",
+    "note": "",
+    "lesson": "threat-modelling-and-incident-response"
+   },
+   {
+    "title": "NIST SP 800-61, Incident Response Recommendations",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+    "note": "",
+    "lesson": "threat-modelling-and-incident-response"
+   }
+  ],
+  "testing": [
+   {
+    "title": "ISTQB Glossary of testing terms",
+    "url": "https://glossary.istqb.org/",
+    "note": "",
+    "lesson": "testing-fundamentals"
+   },
+   {
+    "title": "Software testing on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Software_testing",
+    "note": "",
+    "lesson": "testing-fundamentals"
+   },
+   {
+    "title": "Martin Fowler: The Practical Test Pyramid",
+    "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+    "note": "",
+    "lesson": "testing-fundamentals"
+   },
+   {
+    "title": "Equivalence partitioning on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Equivalence_partitioning",
+    "note": "",
+    "lesson": "test-design-techniques"
+   },
+   {
+    "title": "Boundary-value analysis on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Boundary-value_analysis",
+    "note": "",
+    "lesson": "test-design-techniques"
+   },
+   {
+    "title": "All-pairs testing on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/All-pairs_testing",
+    "note": "",
+    "lesson": "test-design-techniques"
+   },
+   {
+    "title": "Microsoft PICT, a pairwise test case generator, on GitHub",
+    "url": "https://github.com/microsoft/pict",
+    "note": "",
+    "lesson": "test-design-techniques"
+   },
+   {
+    "title": "Martin Fowler: Mocks Aren't Stubs",
+    "url": "https://martinfowler.com/articles/mocksArentStubs.html",
+    "note": "",
+    "lesson": "test-pyramid-and-unit-testing"
+   },
+   {
+    "title": "pytest documentation",
+    "url": "https://docs.pytest.org/en/stable/",
+    "note": "",
+    "lesson": "test-pyramid-and-unit-testing"
+   },
+   {
+    "title": "GoogleTest Primer",
+    "url": "https://google.github.io/googletest/primer.html",
+    "note": "",
+    "lesson": "test-pyramid-and-unit-testing"
+   },
+   {
+    "title": "Vitest guide",
+    "url": "https://vitest.dev/guide/",
+    "note": "",
+    "lesson": "test-pyramid-and-unit-testing"
+   },
+   {
+    "title": "Playwright: Locators",
+    "url": "https://playwright.dev/docs/locators",
+    "note": "",
+    "lesson": "ui-automation-selenium-playwright"
+   },
+   {
+    "title": "Playwright: Page object models",
+    "url": "https://playwright.dev/docs/pom",
+    "note": "",
+    "lesson": "ui-automation-selenium-playwright"
+   },
+   {
+    "title": "Selenium: Waiting strategies",
+    "url": "https://www.selenium.dev/documentation/webdriver/waits/",
+    "note": "",
+    "lesson": "ui-automation-selenium-playwright"
+   },
+   {
+    "title": "Selenium: Page object models",
+    "url": "https://www.selenium.dev/documentation/test_practices/encouraged/page_object_models/",
+    "note": "",
+    "lesson": "ui-automation-selenium-playwright"
+   },
+   {
+    "title": "MDN: HTTP response status codes",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
+    "note": "",
+    "lesson": "api-and-performance-testing"
+   },
+   {
+    "title": "Pact documentation",
+    "url": "https://docs.pact.io/",
+    "note": "",
+    "lesson": "api-and-performance-testing"
+   },
+   {
+    "title": "Grafana k6 documentation",
+    "url": "https://grafana.com/docs/k6/latest/",
+    "note": "",
+    "lesson": "api-and-performance-testing"
+   },
+   {
+    "title": "Apache JMeter user manual",
+    "url": "https://jmeter.apache.org/usermanual/index.html",
+    "note": "",
+    "lesson": "api-and-performance-testing"
+   },
+   {
+    "title": "REST Assured",
+    "url": "https://rest-assured.io/",
+    "note": "",
+    "lesson": "api-and-performance-testing"
+   },
+   {
+    "title": "Martin Fowler: Continuous Integration",
+    "url": "https://martinfowler.com/articles/continuousIntegration.html",
+    "note": "",
+    "lesson": "test-strategy-ci-and-interview-questions"
+   },
+   {
+    "title": "GitHub Actions documentation",
+    "url": "https://docs.github.com/en/actions",
+    "note": "",
+    "lesson": "test-strategy-ci-and-interview-questions"
+   },
+   {
+    "title": "Google Testing Blog: Flaky tests at Google and how we mitigate them",
+    "url": "https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html",
+    "note": "",
+    "lesson": "test-strategy-ci-and-interview-questions"
+   }
+  ]
+ }
+}

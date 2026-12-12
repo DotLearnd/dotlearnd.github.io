@@ -21,17 +21,50 @@ async function answerQuiz(page: Page, quiz: Locator): Promise<{ score: number; o
 }
 
 test.describe('Learn roadmap and modules', () => {
-  test('LRN-01 roadmap lists live subjects and a role shows its roadmap', async ({ page }) => {
+  test('LRN-01 courses are grouped, paths list the roles and a path shows its courses in order', async ({ page }) => {
     await go(page, '/learn/');
-    await expect(page.getByRole('heading', { level: 1, name: 'Learn' })).toBeVisible();
-    await page.getByRole('button', { name: 'All subjects' }).click();
-    const dbms = page.getByRole('link', { name: /Databases and SQL/ }).first();
-    await expect(dbms, 'Databases and SQL card missing from Learn').toBeVisible();
-    await page.getByRole('button', { name: 'Software engineer', exact: true }).click();
-    await expect(page.getByRole('heading', { name: /Roadmap: Software engineer/ }), 'Picking a role did not show its roadmap').toBeVisible();
-    await expect(page.getByRole('heading', { name: 'Subjects for this role' })).toBeVisible();
-    await page.getByRole('link', { name: /Databases and SQL/ }).first().click();
+    await expect(page.getByRole('heading', { level: 1, name: 'Courses' })).toBeVisible();
+    await expect(page.getByRole('list', { name: 'How LearnD is organised' })).toContainText('Path');
+    await expect(page.getByRole('region', { name: 'Core computer science' })).toBeVisible();
+    await expect(page.getByRole('region', { name: 'Data and AI' }).getByRole('link', { name: /AI agents and LLM engineering/ })).toBeVisible();
+    await page.getByRole('link', { name: /Pick a path for your role/ }).click();
+    await expect(page).toHaveURL(at('/paths/'));
+    await expect(page.getByRole('heading', { level: 1, name: 'Paths' })).toBeVisible();
+    for (const name of ['Software engineer', 'AI engineer (agentic)', 'Forward deployed engineer', 'GTM engineer']) {
+      await expect(page.getByRole('link', { name: new RegExp(name.replace(/[()]/g, '\\$&')) }).first(), `${name} path missing`).toBeVisible();
+    }
+    await page.getByRole('link', { name: /^Software engineer/ }).first().click();
+    await expect(page).toHaveURL(at('/paths/sde/'));
+    await expect(page.getByRole('heading', { level: 1, name: 'Software engineer' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Courses in order' })).toBeVisible();
+    await expect(page.getByRole('region', { name: 'Free videos for this path' }).locator('.video-card').first()).toBeVisible();
+    await page.getByRole('region', { name: 'Software engineer path' }).getByRole('link', { name: /Databases and SQL/ }).click();
     await expect(page).toHaveURL(at('/learn/dbms/'));
+    // Old role links still work.
+    await go(page, '/learn/?role=backend');
+    await expect(page).toHaveURL(at('/paths/sde/'));
+  });
+
+  test('LRN-10 a course shows free videos and links, and a video plays in the page', async ({ page }) => {
+    await go(page, '/learn/ai-agents/');
+    await page.getByRole('navigation', { name: 'In this course' }).getByRole('link', { name: /Watch and read/ }).click();
+    const res = page.locator('#resources');
+    await expect(res.getByRole('heading', { name: 'Videos' })).toBeVisible();
+    await expect(res.locator('.video-card', { hasText: 'Andrej Karpathy' }).first()).toBeVisible();
+    await expect(res.getByRole('heading', { name: 'Free courses and books' })).toBeVisible();
+    await expect(res.getByRole('link', { name: /Agentic AI/ })).toHaveAttribute('href', /deeplearning\.ai/);
+    await expect(res.getByRole('heading', { name: 'Blogs and docs' })).toBeVisible();
+    const first = res.locator('.video-card').first();
+    await first.getByRole('button', { name: /^Play / }).click();
+    await expect(first.locator('iframe'), 'Pressing play should load the YouTube player').toHaveAttribute('src', /youtube-nocookie\.com\/embed\//);
+    // A lesson shows its own videos under the article.
+    await go(page, '/learn/ai-agents/llm-calls-for-engineers/');
+    await expect(page.getByRole('region', { name: 'Watch' }).locator('.video-card')).toHaveCount(2);
+    // The Videos page filters by course.
+    await go(page, '/resources/');
+    await expect(page.getByRole('heading', { level: 1, name: 'Free resources' })).toBeVisible();
+    await page.getByRole('group', { name: 'Course' }).getByRole('button', { name: 'GTM', exact: true }).click();
+    await expect(page.locator('.video-card')).toHaveCount(3);
   });
 
   test('LRN-02 module overview shows progress, sections and a "Start reading" link', async ({ page }) => {
@@ -107,12 +140,12 @@ test.describe('Learn roadmap and modules', () => {
     await expect(page.locator('#quiz').getByText(`Best score: ${score}/${of}`), 'Best score lost after reload').toBeVisible();
   });
 
-  test('LRN-07 a subject is a course: chapters, numbered lessons, practice, and a final test that keeps the best score', async ({ page }) => {
+  test('LRN-07 a subject is a course: modules, numbered lessons, practice, and a final test that keeps the best score', async ({ page }) => {
     await seed(page, onboardedState());
     await go(page, '/learn/ai-agents/');
     await expect(page.getByRole('heading', { level: 1, name: 'AI agents and LLM engineering' })).toBeVisible();
-    await expect(page.getByText(/^Course · \d+ chapters · \d+ lessons · \d+ exercises · final test · about \d+ h$/), 'Course summary line missing').toBeVisible();
-    await expect(page.locator('.chapter-no', { hasText: 'Chapter 1' })).toBeVisible();
+    await expect(page.getByText(/^Course · \d+ modules · \d+ lessons · \d+ exercises · final test · about \d+ h$/), 'Course summary line missing').toBeVisible();
+    await expect(page.locator('.chapter-no', { hasText: 'Module 1' })).toBeVisible();
     await expect(page.locator('.lesson-no', { hasText: 'Lesson 1' })).toBeVisible();
     const practice = page.locator('#practice');
     await expect(practice.getByRole('link', { name: /Fit a chat into the context budget/ }), 'Course practice exercise missing').toBeVisible();
@@ -146,12 +179,12 @@ test.describe('Learn roadmap and modules', () => {
 
   test('LRN-09 roles saved before the merge move to the new roles', async ({ page }) => {
     await seed(page, onboardedState({ roles: ['backend', 'data-scientist', 'tpm'], extraModules: [] }));
-    await go(page, '/learn/');
-    await expect(page.getByRole('heading', { level: 1, name: 'Learn' })).toBeVisible();
+    await go(page, '/paths/');
+    await expect(page.getByRole('heading', { level: 1, name: 'Paths' })).toBeVisible();
     await expect.poll(async () => (await readState(page)).profile.roles, { message: 'Old roles were not moved' }).toEqual(['sde', 'ml-engineer']);
     const s = await readState(page);
     for (const m of ['backend', 'product', 'hld', 'analytics']) expect(s.profile.extraModules, `${m} should stay in the plan as a subject`).toContain(m);
-    await expect(page.getByRole('button', { name: 'Software engineer', exact: true })).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.locator('.path-card', { hasText: 'Your path' }).first()).toContainText('Software engineer');
   });
 
   test('LRN-06 discussion under an article asks visitors to sign in', async ({ page }) => {

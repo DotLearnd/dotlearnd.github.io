@@ -200,3 +200,16 @@ export function modulesFor(roleIds: string[], extra: string[] = []): Module[] {
   if (wanted.size === 0) MODULES.forEach(m => wanted.add(m.id));
   return MODULES.filter(m => wanted.has(m.id));
 }
+
+/** How the Courses page groups the catalogue. Every course belongs to one group. */
+export const COURSE_GROUPS: { id: string; name: string; blurb: string; courses: string[] }[] = [
+  { id: 'core', name: 'Core computer science', blurb: 'The fundamentals every software interview checks.', courses: ['dsa', 'oop', 'dbms', 'os', 'cn'] },
+  { id: 'engineering', name: 'Software design and engineering', blurb: 'Designing, building, shipping and securing real systems.', courses: ['lld', 'hld', 'backend', 'frontend', 'mobile', 'testing', 'devops', 'security'] },
+  { id: 'data-ai', name: 'Data and AI', blurb: 'Machine learning, LLMs and agents, data pipelines and analysis.', courses: ['ai-agents', 'ml', 'data-eng', 'analytics'] },
+  { id: 'field', name: 'Customer-facing and product roles', blurb: 'The newer roles that sit between engineering and customers.', courses: ['fde', 'gtm', 'product'] },
+  { id: 'prep', name: 'Interview rounds', blurb: 'Aptitude tests and behavioural rounds.', courses: ['aptitude', 'behavioural'] },
+];
+
+export function courseGroup(id: string) {
+  return COURSE_GROUPS.find(g => g.courses.includes(id));
+}

@@ -54,3 +54,4 @@ export function Logo({ size = 30 }: { size?: number }) {
     </svg>
   );
 }
+export const ISign = (p: SVGProps<SVGSVGElement>) => <svg {...base(p)}><path d="M12 3v18" /><path d="M5 6h11l3 2.5L16 11H5z" /><path d="M19 14H8l-3 2.5L8 19h11z" /></svg>;

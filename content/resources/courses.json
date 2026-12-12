@@ -1,0 +1,272 @@
+{
+ "note": "Free courses, books and guides. Each link was opened and checked before it was added.",
+ "courses": [
+  {
+   "title": "Neural Networks: Zero to Hero",
+   "by": "Andrej Karpathy",
+   "url": "https://karpathy.ai/zero-to-hero.html",
+   "in": [
+    "ml",
+    "ai-agents"
+   ]
+  },
+  {
+   "title": "Machine Learning Specialization",
+   "by": "Andrew Ng · Stanford and DeepLearning.AI on Coursera",
+   "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+   "in": [
+    "ml"
+   ]
+  },
+  {
+   "title": "Deep Learning Specialization",
+   "by": "Andrew Ng · DeepLearning.AI on Coursera",
+   "url": "https://www.coursera.org/specializations/deep-learning",
+   "in": [
+    "ml"
+   ]
+  },
+  {
+   "title": "Agentic AI",
+   "by": "Andrew Ng · DeepLearning.AI",
+   "url": "https://www.deeplearning.ai/courses/agentic-ai/",
+   "in": [
+    "ai-agents"
+   ]
+  },
+  {
+   "title": "Short courses on LLMs and agents",
+   "by": "DeepLearning.AI",
+   "url": "https://www.deeplearning.ai/short-courses/",
+   "in": [
+    "ai-agents",
+    "ml"
+   ]
+  },
+  {
+   "title": "LLM Course",
+   "by": "Hugging Face",
+   "url": "https://huggingface.co/learn/llm-course",
+   "in": [
+    "ai-agents",
+    "ml"
+   ]
+  },
+  {
+   "title": "Machine Learning Crash Course",
+   "by": "Google",
+   "url": "https://developers.google.com/machine-learning/crash-course",
+   "in": [
+    "ml"
+   ]
+  },
+  {
+   "title": "Practical Deep Learning for Coders",
+   "by": "fast.ai",
+   "url": "https://course.fast.ai/",
+   "in": [
+    "ml"
+   ]
+  },
+  {
+   "title": "Building effective agents",
+   "by": "Anthropic engineering blog",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "in": [
+    "ai-agents",
+    "fde"
+   ]
+  },
+  {
+   "title": "What is the Model Context Protocol?",
+   "by": "MCP docs",
+   "url": "https://modelcontextprotocol.io/introduction",
+   "in": [
+    "ai-agents",
+    "fde"
+   ]
+  },
+  {
+   "title": "Introduction to Algorithms (6.006)",
+   "by": "MIT OpenCourseWare",
+   "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+   "in": [
+    "dsa"
+   ]
+  },
+  {
+   "title": "NeetCode roadmap",
+   "by": "NeetCode",
+   "url": "https://neetcode.io/roadmap",
+   "in": [
+    "dsa"
+   ]
+  },
+  {
+   "title": "CS50x",
+   "by": "Harvard",
+   "url": "https://cs50.harvard.edu/x/",
+   "in": [
+    "dsa",
+    "backend"
+   ]
+  },
+  {
+   "title": "freeCodeCamp curriculum",
+   "by": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org/learn",
+   "in": [
+    "frontend",
+    "backend",
+    "python",
+    "analytics"
+   ]
+  },
+  {
+   "title": "Operating Systems: Three Easy Pieces",
+   "by": "Remzi and Andrea Arpaci-Dusseau (free book)",
+   "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+   "in": [
+    "os"
+   ]
+  },
+  {
+   "title": "Beej's Guide to Network Programming",
+   "by": "Brian Hall (free book)",
+   "url": "https://beej.us/guide/bgnet/",
+   "in": [
+    "cn"
+   ]
+  },
+  {
+   "title": "Design patterns",
+   "by": "Refactoring.Guru",
+   "url": "https://refactoring.guru/design-patterns",
+   "in": [
+    "oop",
+    "lld"
+   ]
+  },
+  {
+   "title": "The System Design Primer",
+   "by": "donnemartin on GitHub",
+   "url": "https://github.com/donnemartin/system-design-primer",
+   "in": [
+    "hld",
+    "backend"
+   ]
+  },
+  {
+   "title": "The Odin Project",
+   "by": "The Odin Project",
+   "url": "https://www.theodinproject.com/",
+   "in": [
+    "frontend"
+   ]
+  },
+  {
+   "title": "Android developer training",
+   "by": "Android Developers",
+   "url": "https://developer.android.com/courses",
+   "in": [
+    "mobile"
+   ]
+  },
+  {
+   "title": "Data Engineering Zoomcamp",
+   "by": "DataTalksClub (free, on GitHub)",
+   "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+   "in": [
+    "data-eng"
+   ]
+  },
+  {
+   "title": "Statistics and probability",
+   "by": "Khan Academy",
+   "url": "https://www.khanacademy.org/math/statistics-probability",
+   "in": [
+    "analytics"
+   ]
+  },
+  {
+   "title": "DevOps roadmap",
+   "by": "roadmap.sh",
+   "url": "https://roadmap.sh/devops",
+   "in": [
+    "devops"
+   ]
+  },
+  {
+   "title": "Site Reliability Engineering books",
+   "by": "Google (free to read)",
+   "url": "https://sre.google/books/",
+   "in": [
+    "devops"
+   ]
+  },
+  {
+   "title": "Web Security Academy",
+   "by": "PortSwigger",
+   "url": "https://portswigger.net/web-security",
+   "in": [
+    "security"
+   ]
+  },
+  {
+   "title": "QA roadmap",
+   "by": "roadmap.sh",
+   "url": "https://roadmap.sh/qa",
+   "in": [
+    "testing"
+   ]
+  },
+  {
+   "title": "The Practical Test Pyramid",
+   "by": "Martin Fowler",
+   "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+   "in": [
+    "testing"
+   ]
+  },
+  {
+   "title": "Playwright docs",
+   "by": "Playwright",
+   "url": "https://playwright.dev/docs/intro",
+   "in": [
+    "testing"
+   ]
+  },
+  {
+   "title": "Product manager roadmap",
+   "by": "roadmap.sh",
+   "url": "https://roadmap.sh/product-manager",
+   "in": [
+    "product"
+   ]
+  },
+  {
+   "title": "Clay University",
+   "by": "Clay",
+   "url": "https://university.clay.com/",
+   "in": [
+    "gtm"
+   ]
+  },
+  {
+   "title": "Aptitude questions and answers",
+   "by": "IndiaBix",
+   "url": "https://www.indiabix.com/aptitude/questions-and-answers/",
+   "in": [
+    "aptitude"
+   ]
+  },
+  {
+   "title": "Amazon Leadership Principles",
+   "by": "Amazon",
+   "url": "https://www.aboutamazon.com/about-us/leadership-principles",
+   "in": [
+    "behavioural"
+   ]
+  }
+ ]
+}

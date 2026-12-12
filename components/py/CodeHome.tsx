@@ -4,6 +4,8 @@ import Link from 'next/link';
 import { useStore } from '../Store';
 import { PY_EXERCISES, pyKey, pyPoints } from '@/lib/py-exercises';
 import { ICheck, IChevron, ICode } from '../icons';
+import { VideoCard } from '../Resources';
+import { videosFor } from '@/lib/resources';
 
 export function CodeHome() {
   const { ready, isDone } = useStore();
@@ -24,6 +26,13 @@ export function CodeHome() {
         </span>
         <IChevron width={18} className="faint" />
       </Link>
+
+      {videosFor('python').length > 0 && (
+        <section className="section" aria-label="New to Python">
+          <div className="section-head"><h2 style={{ margin: 0 }}>New to Python?</h2><span className="small muted">A free full course to start with</span></div>
+          <div className="video-grid">{videosFor('python').map(v => <VideoCard key={v.id} v={v} />)}</div>
+        </section>
+      )}
 
       <div className="section-head section">
         <h2 style={{ margin: 0 }}>Exercises</h2>

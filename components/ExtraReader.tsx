@@ -34,7 +34,7 @@ export function ExtraReader() {
   const mod = moduleById(item.module_id);
   return (
     <div className="page narrow">
-      <nav className="crumbs small"><Link href="/learn/">Learn</Link> <span className="faint">/</span> <span className="muted">{mod?.name || item.module_id}</span></nav>
+      <nav className="crumbs small"><Link href="/learn/">Courses</Link> <span className="faint">/</span> <span className="muted">{mod?.name || item.module_id}</span></nav>
       <h1 style={{ marginBottom: 6 }}>{item.title}</h1>
       <div className="row wrap small muted" style={{ gap: 8, marginBottom: 18 }}>
         <span className="badge gold">{item.level}</span>

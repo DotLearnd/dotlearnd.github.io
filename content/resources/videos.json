@@ -1,0 +1,421 @@
+{
+ "note": "Every video id here was checked on YouTube (title and channel) before it was added. Add a video by its 11-character id; scripts/check-resources.ts checks the format and the course and lesson names.",
+ "videos": [
+  {
+   "id": "8hly31xKli0",
+   "title": "Algorithms and Data Structures Tutorial - Full Course for Beginners",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "dsa"
+   ]
+  },
+  {
+   "id": "RBSGKlAvoiM",
+   "title": "Data Structures Easy to Advanced Course - Full Tutorial from a Google Engineer",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "dsa"
+   ]
+  },
+  {
+   "id": "0IAPZzGSbME",
+   "title": "1. Introduction to Algorithms",
+   "channel": "Abdul Bari",
+   "in": [
+    "dsa"
+   ]
+  },
+  {
+   "id": "ZA-tUyM_y7s",
+   "title": "1. Algorithms and Computation",
+   "channel": "MIT OpenCourseWare",
+   "in": [
+    "dsa"
+   ]
+  },
+  {
+   "id": "HXV3zeQKqGY",
+   "title": "SQL Tutorial - Full Database Course for Beginners",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "dbms/sql-basics",
+    "analytics/sql-for-analysis"
+   ]
+  },
+  {
+   "id": "ztHopE5Wnpc",
+   "title": "Database Design Course - Learn how to design and plan a database for beginners",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "dbms/normalisation"
+   ]
+  },
+  {
+   "id": "vBURTt97EkA",
+   "title": "Introduction to Operating Systems",
+   "channel": "Neso Academy",
+   "in": [
+    "os/processes-and-threads"
+   ]
+  },
+  {
+   "id": "qiQR5rTSshw",
+   "title": "Computer Networking Course - Network Engineering [CompTIA Network+ Exam Prep]",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "cn/network-layers"
+   ]
+  },
+  {
+   "id": "Ej_02ICOIgs",
+   "title": "Object Oriented Programming with Python - Full Course for Beginners",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "oop/classes-objects-and-four-pillars"
+   ]
+  },
+  {
+   "id": "v9ejT8FO-7I",
+   "title": "Strategy Pattern – Design Patterns (ep 1)",
+   "channel": "Christopher Okhravi",
+   "in": [
+    "oop/behavioural-patterns",
+    "lld"
+   ]
+  },
+  {
+   "id": "i7twT3x5yv8",
+   "title": "System Design Interview: A Step-By-Step Guide",
+   "channel": "ByteByteGo",
+   "in": [
+    "hld/system-design-interview-framework"
+   ]
+  },
+  {
+   "id": "m8Icp_Cid5o",
+   "title": "System Design for Beginners Course",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "hld/scaling-basics"
+   ]
+  },
+  {
+   "id": "K0Ta65OqQkY",
+   "title": "What is LOAD BALANCING?",
+   "channel": "Gaurav Sen",
+   "in": [
+    "hld/scaling-basics",
+    "backend/caching-and-performance"
+   ]
+  },
+  {
+   "id": "zaRkONvyGr8",
+   "title": "What is CONSISTENT HASHING and Where is it used?",
+   "channel": "Gaurav Sen",
+   "in": [
+    "hld/consistent-hashing"
+   ]
+  },
+  {
+   "id": "GZvSYJDk-us",
+   "title": "APIs for Beginners - How to use an API (Full Course / Tutorial)",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "backend/rest-api-design",
+    "gtm/crm-data-and-apis"
+   ]
+  },
+  {
+   "id": "rfscVS0vtbw",
+   "title": "Learn Python - Full Course for Beginners [Tutorial]",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "backend",
+    "python"
+   ]
+  },
+  {
+   "id": "PkZNo7MFNFg",
+   "title": "Learn JavaScript - Full Course for Beginners",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "frontend/javascript-in-depth"
+   ]
+  },
+  {
+   "id": "bMknfKXIFA8",
+   "title": "React Course - Beginner's Tutorial for React JavaScript Library [2022]",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "frontend/react-fundamentals-and-hooks"
+   ]
+  },
+  {
+   "id": "Tn6-PIqc4UM",
+   "title": "React in 100 Seconds",
+   "channel": "Fireship",
+   "in": [
+    "frontend/react-fundamentals-and-hooks"
+   ]
+  },
+  {
+   "id": "OXGznpKZ_sA",
+   "title": "CSS Tutorial – Full Course for Beginners",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "frontend/css-layout"
+   ]
+  },
+  {
+   "id": "fis26HvvDII",
+   "title": "Android Development for Beginners - Full Course",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "mobile/android-fundamentals"
+   ]
+  },
+  {
+   "id": "VPvVD8t02U8",
+   "title": "Flutter Course for Beginners – 37-hour Cross Platform App Development Tutorial",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "mobile/cross-platform-and-shipping"
+   ]
+  },
+  {
+   "id": "PHsC_t0j1dU",
+   "title": "Data Engineering Course for Beginners",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "data-eng"
+   ]
+  },
+  {
+   "id": "xxpc-HPKN28",
+   "title": "Statistics - A Full University Course on Data Science Basics",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "analytics/descriptive-statistics"
+   ]
+  },
+  {
+   "id": "r-uOLxNrNk8",
+   "title": "Data Analysis with Python - Full Course for Beginners (Numpy, Pandas, Matplotlib, Seaborn)",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "analytics/data-visualisation-and-storytelling"
+   ]
+  },
+  {
+   "id": "i_LwzRVP7bg",
+   "title": "Machine Learning for Everybody – Full Course",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "ml/ml-foundations"
+   ]
+  },
+  {
+   "id": "yIYKR4sgzI8",
+   "title": "StatQuest: Logistic Regression",
+   "channel": "StatQuest with Josh Starmer",
+   "in": [
+    "ml/linear-and-logistic-regression"
+   ]
+  },
+  {
+   "id": "aircAruvnKk",
+   "title": "But what is a neural network? | Deep learning chapter 1",
+   "channel": "3Blue1Brown",
+   "in": [
+    "ml/neural-networks-and-deep-learning"
+   ]
+  },
+  {
+   "id": "IHZwWFHWa-w",
+   "title": "Gradient descent, how neural networks learn | Deep Learning Chapter 2",
+   "channel": "3Blue1Brown",
+   "in": [
+    "ml/neural-networks-and-deep-learning"
+   ]
+  },
+  {
+   "id": "Ilg3gGewQ5U",
+   "title": "Backpropagation, intuitively | Deep Learning Chapter 3",
+   "channel": "3Blue1Brown",
+   "in": [
+    "ml/neural-networks-and-deep-learning"
+   ]
+  },
+  {
+   "id": "VMj-3S1tku0",
+   "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+   "channel": "Andrej Karpathy",
+   "in": [
+    "ml/neural-networks-and-deep-learning"
+   ]
+  },
+  {
+   "id": "wjZofJX0v4M",
+   "title": "Transformers, the tech behind LLMs | Deep Learning Chapter 5",
+   "channel": "3Blue1Brown",
+   "in": [
+    "ml/transformers-and-llms"
+   ]
+  },
+  {
+   "id": "eMlx5fFNoYc",
+   "title": "Attention in transformers, step-by-step | Deep Learning Chapter 6",
+   "channel": "3Blue1Brown",
+   "in": [
+    "ml/transformers-and-llms"
+   ]
+  },
+  {
+   "id": "kCc8FmEb1nY",
+   "title": "Let's build GPT: from scratch, in code, spelled out.",
+   "channel": "Andrej Karpathy",
+   "in": [
+    "ml/transformers-and-llms"
+   ]
+  },
+  {
+   "id": "l8pRSuU81PU",
+   "title": "Let's reproduce GPT-2 (124M)",
+   "channel": "Andrej Karpathy",
+   "in": [
+    "ml"
+   ]
+  },
+  {
+   "id": "7xTGNNLPyMI",
+   "title": "Deep Dive into LLMs like ChatGPT",
+   "channel": "Andrej Karpathy",
+   "in": [
+    "ml/building-llm-applications",
+    "ai-agents"
+   ]
+  },
+  {
+   "id": "5p248yoa3oE",
+   "title": "Andrew Ng: Opportunities in AI - 2023",
+   "channel": "Stanford Online",
+   "in": [
+    "ml"
+   ]
+  },
+  {
+   "id": "zjkBMFhNj_g",
+   "title": "[1hr Talk] Intro to Large Language Models",
+   "channel": "Andrej Karpathy",
+   "in": [
+    "ai-agents/llm-calls-for-engineers",
+    "ml/transformers-and-llms"
+   ]
+  },
+  {
+   "id": "EWvNQjAaOHw",
+   "title": "How I use LLMs",
+   "channel": "Andrej Karpathy",
+   "in": [
+    "ai-agents/llm-calls-for-engineers"
+   ]
+  },
+  {
+   "id": "zduSFxRajkE",
+   "title": "Let's build the GPT Tokenizer",
+   "channel": "Andrej Karpathy",
+   "in": [
+    "ai-agents/llm-calls-for-engineers"
+   ]
+  },
+  {
+   "id": "sal78ACtGTc",
+   "title": "What's next for AI agentic workflows ft. Andrew Ng of AI Fund",
+   "channel": "Sequoia Capital",
+   "in": [
+    "ai-agents/agent-patterns"
+   ]
+  },
+  {
+   "id": "uhJJgc-0iTQ",
+   "title": "Building more effective AI agents",
+   "channel": "Anthropic",
+   "in": [
+    "ai-agents/agent-patterns"
+   ]
+  },
+  {
+   "id": "LCEmiRjPEtQ",
+   "title": "Andrej Karpathy: Software Is Changing (Again)",
+   "channel": "Y Combinator",
+   "in": [
+    "ai-agents"
+   ]
+  },
+  {
+   "id": "fqMOX6JJhGo",
+   "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "devops/docker-and-containers"
+   ]
+  },
+  {
+   "id": "3c-iBn73dDE",
+   "title": "Docker Tutorial for Beginners [FULL COURSE in 3 Hours]",
+   "channel": "TechWorld with Nana",
+   "in": [
+    "devops/docker-and-containers"
+   ]
+  },
+  {
+   "id": "X48VuDVv0do",
+   "title": "Kubernetes Tutorial for Beginners [FULL COURSE in 4 Hours]",
+   "channel": "TechWorld with Nana",
+   "in": [
+    "devops/kubernetes"
+   ]
+  },
+  {
+   "id": "3Kq1MIfTWCE",
+   "title": "Full Ethical Hacking Course - Network Penetration Testing for Beginners (2019)",
+   "channel": "freeCodeCamp.org",
+   "in": [
+    "security"
+   ]
+  },
+  {
+   "id": "5OYy_UtINo4",
+   "title": "The Role of a Forward Deployed Software Engineer",
+   "channel": "Palantir",
+   "in": [
+    "fde/what-fdes-do"
+   ]
+  },
+  {
+   "id": "Byv311hdoHE",
+   "title": "The Dirty Secret of Forward Deployed Engineering — Natalie Meurer, Sierra",
+   "channel": "AI Engineer",
+   "in": [
+    "fde/what-fdes-do",
+    "fde/building-in-customer-environments"
+   ]
+  },
+  {
+   "id": "FMFhO8kuqHY",
+   "title": "What Is a GTM Engineer? How Clay Runs GTM Engineering with Alex Lindahl and Austen Allred",
+   "channel": "Gauntlet AI",
+   "in": [
+    "gtm/what-gtm-engineers-do"
+   ]
+  },
+  {
+   "id": "Cf2X0og7HcY",
+   "title": "What Is a GTM Engineer? Clay's Kareem Amin on AI-Native Growth",
+   "channel": "TechCrunch",
+   "in": [
+    "gtm/what-gtm-engineers-do"
+   ]
+  }
+ ]
+}

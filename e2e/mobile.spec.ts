@@ -6,10 +6,13 @@ test.describe('Phone', () => {
     await go(page, '/');
     const tabs = page.getByRole('navigation', { name: 'Quick links' });
     await expect(tabs, 'No bottom tabs on a phone-sized screen').toBeVisible();
-    await tabs.getByRole('link', { name: 'Learn', exact: true }).click();
+    await tabs.getByRole('link', { name: 'Courses', exact: true }).click();
     await expect(page).toHaveURL(at('/learn/'));
-    await expect(page.getByRole('heading', { level: 1, name: 'Learn' })).toBeVisible();
-    await expect(tabs.getByRole('link', { name: 'Learn', exact: true })).toHaveAttribute('aria-current', 'page');
+    await expect(page.getByRole('heading', { level: 1, name: 'Courses' })).toBeVisible();
+    await expect(tabs.getByRole('link', { name: 'Courses', exact: true })).toHaveAttribute('aria-current', 'page');
+    await tabs.getByRole('link', { name: 'Paths', exact: true }).click();
+    await expect(page).toHaveURL(at('/paths/'));
+    await expect(page.getByRole('heading', { level: 1, name: 'Paths' })).toBeVisible();
     // The sheet is hidden (and out of the accessibility tree) until More opens it.
     const sheet = page.locator('aside.rail');
     const more = tabs.getByRole('button', { name: 'More' });

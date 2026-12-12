@@ -4,7 +4,7 @@ import { usePathname, useRouter } from 'next/navigation';
 import { useEffect, useState, type ReactNode } from 'react';
 import { useStore } from './Store';
 import { Reveal } from './Motion';
-import { IHome, IBook, IPath, ICode, ICalendar, IChart, ITrophy, ISettings, ISun, IMoon, IMore, IFlame, IStar, ISearch, IBuilding, IMic, IFile, IShield, ITerminal, Logo } from './icons';
+import { IHome, IBook, IPath, ICode, ICalendar, IChart, ITrophy, ISettings, ISun, IMoon, IMore, IFlame, IStar, ISearch, IBuilding, IMic, IFile, IShield, ITerminal, IVideo, ISign, Logo } from './icons';
 import { useMe } from './useMe';
 
 type NavItem = { href: string; label: string; title?: string; icon: typeof IHome };
@@ -12,10 +12,12 @@ type NavItem = { href: string; label: string; title?: string; icon: typeof IHome
 // The icon rail, top to bottom. Labels are short so they fit under the icons; title gives the full name.
 const NAV_STUDY: NavItem[] = [
   { href: '/', label: 'Home', icon: IHome },
-  { href: '/learn/', label: 'Learn', icon: IBook },
+  { href: '/paths/', label: 'Paths', icon: ISign },
+  { href: '/learn/', label: 'Courses', icon: IBook },
   { href: '/learn/dsa/', label: 'DSA', title: 'DSA path', icon: IPath },
   { href: '/practice/', label: 'Practice', icon: ICode },
   { href: '/code/', label: 'Python', icon: ITerminal },
+  { href: '/resources/', label: 'Videos', title: 'Free resources', icon: IVideo },
   { href: '/companies/', label: 'Companies', icon: IBuilding },
   { href: '/mock/', label: 'Mock', title: 'Mock interview', icon: IMic },
   { href: '/resume/', label: 'Resume', icon: IFile },
@@ -28,7 +30,7 @@ const NAV_YOU: NavItem[] = [
 const NAV_SETTINGS: NavItem = { href: '/settings/', label: 'Settings', icon: ISettings };
 const NAV_ADMIN: NavItem = { href: '/admin/', label: 'Admin', icon: IShield };
 // Phones get these as bottom tabs; the rest sit behind More.
-const TABS: NavItem[] = [NAV_STUDY[0], NAV_STUDY[1], NAV_STUDY[3], NAV_YOU[0]];
+const TABS: NavItem[] = [NAV_STUDY[0], NAV_STUDY[1], NAV_STUDY[2], NAV_STUDY[4]];
 const ALL: NavItem[] = [...NAV_STUDY, ...NAV_YOU, NAV_SETTINGS, NAV_ADMIN, { href: '/search/', label: 'Search', icon: ISearch }];
 
 export function useTheme() {

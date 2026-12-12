@@ -3,10 +3,12 @@
 import { test, expect, go, at, seed, onboardedState, readState } from './helpers';
 
 const NAV: { label: string; path: string; h1: RegExp }[] = [
-  { label: 'Learn', path: '/learn/', h1: /^Learn$/ },
+  { label: 'Paths', path: '/paths/', h1: /^Paths$/ },
+  { label: 'Courses', path: '/learn/', h1: /^Courses$/ },
   { label: 'DSA', path: '/learn/dsa/', h1: /Data structures and algorithms/ },
   { label: 'Practice', path: '/practice/', h1: /^Practice$/ },
   { label: 'Python', path: '/code/', h1: /^Python$/ },
+  { label: 'Videos', path: '/resources/', h1: /^Free resources$/ },
   { label: 'Companies', path: '/companies/', h1: /Company guides/ },
   { label: 'Mock', path: '/mock/', h1: /Mock interview/ },
   { label: 'Resume', path: '/resume/', h1: /Resume builder/ },

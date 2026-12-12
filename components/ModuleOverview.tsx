@@ -5,6 +5,8 @@
 // that use it.
 import Link from 'next/link';
 import { ExtraContent } from './ExtraContent';
+import { CourseResources } from './Resources';
+import { videosFor } from '@/lib/resources';
 import { useState } from 'react';
 import { useStore } from './Store';
 import { moduleContent, moduleArticles, moduleKey, moduleProgress, startArticle } from '@/lib/modules';
@@ -53,17 +55,23 @@ export function ModuleOverview({ id }: { id: string }) {
   return (
     <div className="page">
       <nav className="small muted" style={{ marginBottom: 14 }} aria-label="Breadcrumb">
-        <Link href="/learn/">Learn</Link> <span className="faint">/</span> <span>{info.short}</span>
+        <Link href="/learn/">Courses</Link> <span className="faint">/</span> <span>{info.short}</span>
       </nav>
       <div className="mod-head">
         <div>
-          <div className="small gold" style={{ fontWeight: 650 }}>Course · {content.sections.length} chapters · {all.length} lessons{exercises.length ? ` · ${exercises.length} exercises` : ''}{course.testLength ? ' · final test' : ''} · about {Math.max(1, Math.round(minutes / 60))} h</div>
+          <div className="small gold" style={{ fontWeight: 650 }}>Course · {content.sections.length} modules · {all.length} lessons{exercises.length ? ` · ${exercises.length} exercises` : ''}{course.testLength ? ' · final test' : ''} · about {Math.max(1, Math.round(minutes / 60))} h</div>
           <h1 style={{ marginBottom: 6 }}>{info.name}</h1>
           {info.blurb && <p className="muted" style={{ margin: 0, maxWidth: '62ch' }}>{info.blurb}</p>}
         </div>
-        <button className="btn sm" onClick={download} title="Download every article in this module for offline reading">Save for offline</button>
+        <button className="btn sm" onClick={download} title="Download every lesson in this course for offline reading">Save for offline</button>
       </div>
       {offline && <p className="small muted" role="status">{offline}</p>}
+      <nav className="course-jump" aria-label="In this course">
+        <a href={`#section-${slugish(content.sections[0].title)}`}>Modules <b>{content.sections.length}</b></a>
+        {exercises.length > 0 && <a href="#practice">Practice <b>{exercises.length}</b></a>}
+        {videosFor(id).length > 0 && <a href="#resources">Watch and read <b>{videosFor(id).length} video{videosFor(id).length === 1 ? '' : 's'}</b></a>}
+        {course.testLength > 0 && <a href="#final-test">Final test</a>}
+      </nav>
 
       {ready && course.complete && (
         <div className="card course-done" role="status" style={{ marginBottom: 16 }}>
@@ -111,7 +119,7 @@ export function ModuleOverview({ id }: { id: string }) {
         return (
           <section key={s.title + k} className="mod-section" id={`section-${slugish(s.title)}`} style={{ scrollMarginTop: 80 }}>
             <div className="mod-section-head">
-              <h2><span className="chapter-no">Chapter {k + 1}</span> {s.title}</h2>
+              <h2><span className="chapter-no">Module {k + 1}</span> {s.title}</h2>
               <span className="small muted">{sp.read}/{sp.total} read</span>
               <div className="bar" role="progressbar" aria-valuenow={pct(sp.read, sp.total)} aria-valuemin={0} aria-valuemax={100} aria-label={`${s.title} progress`}><span style={{ width: `${pct(sp.read, sp.total)}%` }} /></div>
             </div>
@@ -172,6 +180,8 @@ export function ModuleOverview({ id }: { id: string }) {
         </section>
       )}
 
+      <CourseResources course={id} />
+
       {course.testLength > 0 && (
         <section className="mod-section" id="final-test" style={{ scrollMarginTop: 80 }}>
           <div className="card start-here final-card">
@@ -192,9 +202,9 @@ export function ModuleOverview({ id }: { id: string }) {
 
       {roles.length > 0 && (
         <section className="section card">
-          <h3>Roles that use this course</h3>
+          <h3>Paths that use this course</h3>
           <div className="role-chips">
-            {roles.map(r => <Link key={r.id} href={`/learn/?role=${r.id}`} className="link-chip">{r.name}</Link>)}
+            {roles.map(r => <Link key={r.id} href={`/paths/${r.id}/`} className="link-chip">{r.name}</Link>)}
           </div>
         </section>
       )}

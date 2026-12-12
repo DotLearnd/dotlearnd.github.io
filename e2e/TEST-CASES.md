@@ -22,7 +22,7 @@ Tests that are expected to fail today because of a known bug are marked **(bug)*
 |---|---|---|---|---|
 | PUB-01 | Landing page | Open `/` as a new visitor | Pitch heading, "Get started" and second call to action, no console errors. Also on a phone. | yes (public) |
 | PUB-02 | Landing visualizer | On `/`, press Next / Previous on the demo | Step counter moves forward and back | yes (public) |
-| PUB-03 | Rail links | Click each icon rail link (Home, Learn, DSA, Practice, Python, Companies, Mock, Resume, Planner, Progress, Ranks, Settings) | Each opens its page with a heading, the link is marked current | yes (public, 12 tests) |
+| PUB-03 | Rail links | Click each icon rail link (Home, Paths, Courses, DSA, Practice, Python, Videos, Companies, Mock, Resume, Planner, Progress, Ranks, Settings) | Each opens its page with a heading, the link is marked current | yes (public, 14 tests) |
 | PUB-03b | Top bar search | Click the top bar search, then press Ctrl K on another page | Both open `/search/` | yes (public) |
 | PUB-04 | 404 | Open `/no-such-page-e2e/` | HTTP 404, "Page not found" and "Go home" link that works | yes (public) |
 | PUB-05 | Theme | Press the theme button, reload | Light theme applied and kept after reload | yes (public) |
@@ -61,15 +61,16 @@ Tests that are expected to fail today because of a known bug are marked **(bug)*
 
 | ID | Flow | Steps | Expected | Auto |
 |---|---|---|---|---|
-| LRN-01 | Roadmap | `/learn/`, pick "Software engineer" (one of the 9 roles) | Live courses listed; role roadmap shown | yes (learn) |
+| LRN-01 | Paths and courses | `/learn/` (courses grouped, Path > Course > Module > Lesson strip), `/paths/`, then `/paths/sde/`; old `/learn/?role=backend` | Courses grouped; 9 path cards; SDE path lists courses in order with "Free videos for this path"; old link moves to `/paths/sde/` | yes (learn) |
+| LRN-10 | Free videos and links | `/learn/ml/#resources`, play a video; lesson `/learn/ai-agents/llm-calls/`; `/resources/` filtered to GTM | Watch and read shows videos, free courses, blogs and docs; play loads the youtube-nocookie player; lesson shows 2 videos; GTM filter shows 3 videos | yes (learn) |
 | LRN-02 | Module overview | `/learn/dbms/` | Progress, sections, "Start reading" link to the first article | yes (learn) |
 | LRN-03 | Animated diagram | DBMS article with a diagram: Next, Back, Reset, Play | Step counter "Step i of N" moves; Reset returns to start; Play advances | yes (learn) |
 | LRN-04 | Mark as read | "Mark as read" on a module article | +10 points, "Read" badge, counted on the overview; unmark works | yes (learn) |
 | LRN-05 | Module quiz | Answer every question | Score ring x/n, "Best score" saved and kept after reload; passing marks the article read | yes (learn) |
 | LRN-06 | Discussion (visitor) | Scroll to Discussion while signed out | "Sign in to join the discussion", no Post button, list loads | yes (learn) |
-| LRN-07 | Course and final test | `/learn/ai-agents/`: chapters, practice link, then the final test | Practice lists "Fit a chat into the context budget"; final test has 15 questions; score saved and "Best x/15" kept after reload | yes (learn) |
+| LRN-07 | Course and final test | `/learn/ai-agents/`: modules, practice link, then the final test | Practice lists "Fit a chat into the context budget"; final test has 15 questions; score saved and "Best x/15" kept after reload | yes (learn) |
 | LRN-08 | Course complete | Every lesson read and final test 15/15 | "Course complete" banner; Progress shows "AI agents course" and "Course graduate" badges earned | yes (learn) |
-| LRN-09 | Old roles move over | Saved roles backend, data-scientist, tpm | Roles become Software engineer and ML engineer; backend, product, hld, analytics added as extra courses | yes (learn) |
+| LRN-09 | Old roles move over | Saved roles backend, data-scientist, tpm | Roles become Software engineer and ML engineer; backend, product, hld, analytics added as extra courses; `/paths/` marks "Your path" | yes (learn) |
 | DSA-01 | Code tabs | Switch language on a DSA article, reload | Every code block switches; choice remembered. Also on a phone | yes (learn) |
 | DSA-02 | Visualizer | Next, Prev, Start, scrubber, Play, speed, custom input, bad input | Steps move; custom input runs; bad input shows an error | yes (learn) |
 | DSA-03 | DSA path | `/learn/dsa/`, expand a step | Lists its articles and problems (Two Sum in step 3) | yes (learn) |
@@ -195,7 +196,7 @@ These load Pyodide (about 10 MB) from cdn.jsdelivr.net on the first run, so they
 
 | ID | Flow | Steps | Expected | Auto |
 |---|---|---|---|---|
-| MOB-01 | Bottom tabs and More | Pixel 7: tap the Learn tab, then More and a link, then More and outside | Tabs navigate and mark the current one; More opens the full menu, which closes after a tap or a tap outside | yes (mobile) |
+| MOB-01 | Bottom tabs and More | Pixel 7: tap the Courses tab, then the Paths tab, then More and a link, then More and outside | Tabs navigate and mark the current one; More opens the full menu, which closes after a tap or a tap outside | yes (mobile) |
 | MOB-02 | Article | Open a DSA article | No sideways scroll; code and quiz fit | yes (mobile) |
 | MOB-03 | Diagram | Module article with a diagram | Fits the screen | yes (mobile) |
 | MOB-04 | Dashboard / planner | Open both | Usable, no overflow | yes (mobile) |

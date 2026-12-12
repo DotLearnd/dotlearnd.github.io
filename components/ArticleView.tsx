@@ -13,6 +13,7 @@ import { Quiz, type Q } from './Quiz';
 import { ProblemRow } from './ProblemRow';
 import { useStore } from './Store';
 import { Comments } from './Comments';
+import { LessonVideos } from './Resources';
 import { PY_EXERCISES, pyKey } from '@/lib/py-exercises';
 
 interface Shared {
@@ -48,7 +49,7 @@ export function ArticleView(props: DsaProps | ModuleProps) {
   const isModule = props.module !== undefined;
   const base = isModule ? `/learn/${props.module.id}/` : '/learn/dsa/';
   const crumbs: Crumb[] = isModule
-    ? [{ href: '/learn/', label: 'Learn' }, { href: base, label: props.module.name }, ...(props.section ? [{ href: base + '#section-' + slugish(props.section), label: props.section }] : [])]
+    ? [{ href: '/learn/', label: 'Courses' }, { href: base, label: props.module.name }, ...(props.section ? [{ href: base + '#section-' + slugish(props.section), label: props.section }] : [])]
     : [{ href: '/learn/dsa/', label: 'DSA path' }, ...(props.step ? [{ href: `/learn/dsa/#step-${props.step.n}`, label: `Step ${props.step.n}: ${props.step.title}` }] : [])];
   const readKey = isModule ? moduleKey.article(props.module.id, meta.slug) : keyFor.article(meta.slug);
   const quizKey = isModule ? moduleKey.quiz(props.module.id, meta.slug) : keyFor.quiz(meta.slug);
@@ -114,6 +115,8 @@ export function ArticleView(props: DsaProps | ModuleProps) {
             </div>
             <button className={`btn ${read ? '' : 'primary'}`} onClick={() => toggle(readKey, POINTS.article)}>{read ? 'Mark as unread' : 'Mark as read'}</button>
           </div>
+
+          {isModule && <LessonVideos course={props.module.id} lesson={meta.slug} />}
 
           {quiz.length > 0 && (
             <section className="section" id="quiz" style={{ scrollMarginTop: 80 }}>
