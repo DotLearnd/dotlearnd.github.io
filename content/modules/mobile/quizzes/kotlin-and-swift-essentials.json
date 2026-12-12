@@ -1,0 +1,79 @@
+[
+  {
+    "q": "What does Kotlin's `!!` or Swift's force unwrap `!` do when the value is missing?",
+    "options": [
+      "Returns an empty string",
+      "Crashes the app",
+      "Skips the line",
+      "Returns zero"
+    ],
+    "answer": 1,
+    "why": "Both throw at runtime, so use them only when nil is truly impossible."
+  },
+  {
+    "q": "In Swift, what happens when you assign a struct to a new variable and change it?",
+    "options": [
+      "The original changes too",
+      "Compilation fails",
+      "The original is unchanged because structs are copied",
+      "Both variables become nil"
+    ],
+    "answer": 2,
+    "why": "Structs are value types."
+  },
+  {
+    "q": "Which Kotlin feature generates equals, hashCode, toString and copy?",
+    "options": [
+      "data class",
+      "object",
+      "sealed interface",
+      "companion object"
+    ],
+    "answer": 0,
+    "why": "Data classes are built for holding values."
+  },
+  {
+    "q": "Why model screen state with a sealed class or an enum with associated values?",
+    "options": [
+      "It makes apps faster",
+      "It removes the need for tests",
+      "It avoids using classes",
+      "The compiler checks every state is handled"
+    ],
+    "answer": 3,
+    "why": "Exhaustive when or switch forces you to handle new states."
+  },
+  {
+    "q": "What causes a retain cycle in Swift?",
+    "options": [
+      "Two objects holding strong references to each other",
+      "Using structs",
+      "Calling async functions",
+      "Using optionals"
+    ],
+    "answer": 0,
+    "why": "ARC cannot free objects whose counts never drop to zero."
+  },
+  {
+    "q": "How do you usually break a closure retain cycle?",
+    "options": [
+      "Make the closure static",
+      "Capture self as weak in the capture list",
+      "Use a struct for the closure",
+      "Call the closure twice"
+    ],
+    "answer": 1,
+    "why": "[weak self] stops the closure keeping self alive."
+  },
+  {
+    "q": "Why launch Android work in viewModelScope?",
+    "options": [
+      "It runs work on the main thread only",
+      "It makes network calls faster",
+      "Work is cancelled when the ViewModel is cleared",
+      "It replaces Retrofit"
+    ],
+    "answer": 2,
+    "why": "Tying coroutines to a lifecycle avoids leaks and wasted work."
+  }
+]

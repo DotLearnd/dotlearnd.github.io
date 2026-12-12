@@ -1,7 +1,31 @@
 {
   "sections": [
-    { "title": "Platform foundations", "blurb": "The languages, components and lifecycles of Android and iOS apps.", "articles": ["android-fundamentals", "ios-fundamentals"] },
-    { "title": "Building solid apps", "blurb": "Architecture patterns, networking, storage and working offline.", "articles": ["mobile-architecture", "networking-storage-offline"] },
-    { "title": "Quality and shipping", "blurb": "Keeping apps fast and lean, testing them, choosing a stack and getting releases out safely.", "articles": ["mobile-performance-and-testing", "cross-platform-and-shipping"] }
+    {
+      "title": "Platform foundations",
+      "blurb": "The languages, components and lifecycles of Android and iOS apps.",
+      "articles": [
+        "android-fundamentals",
+        "ios-fundamentals",
+        "kotlin-and-swift-essentials"
+      ]
+    },
+    {
+      "title": "Building solid apps",
+      "blurb": "Architecture patterns, networking, storage and working offline.",
+      "articles": [
+        "mobile-architecture",
+        "networking-storage-offline",
+        "mobile-security"
+      ]
+    },
+    {
+      "title": "Quality and shipping",
+      "blurb": "Keeping apps fast and lean, testing them, choosing a stack and getting releases out safely.",
+      "articles": [
+        "mobile-performance-and-testing",
+        "cross-platform-and-shipping",
+        "mobile-system-design-interview"
+      ]
+    }
   ]
 }

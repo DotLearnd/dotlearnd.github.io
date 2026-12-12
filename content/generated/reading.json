@@ -2408,6 +2408,18 @@
     "lesson": "ios-fundamentals"
    },
    {
+    "title": "Kotlin docs: basic syntax",
+    "url": "https://kotlinlang.org/docs/basic-syntax.html",
+    "note": "the official tour of the language",
+    "lesson": "kotlin-and-swift-essentials"
+   },
+   {
+    "title": "The Swift Programming Language",
+    "url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/",
+    "note": "Apple's official book on Swift",
+    "lesson": "kotlin-and-swift-essentials"
+   },
+   {
     "title": "Android Developers: Guide to app architecture",
     "url": "https://developer.android.com/topic/architecture",
     "note": "",
@@ -2460,6 +2472,18 @@
     "url": "https://developer.apple.com/documentation/backgroundtasks",
     "note": "",
     "lesson": "networking-storage-offline"
+   },
+   {
+    "title": "OWASP Mobile Application Security (MASVS and MASTG)",
+    "url": "https://mas.owasp.org/",
+    "note": "the standard and the testing guide",
+    "lesson": "mobile-security"
+   },
+   {
+    "title": "OWASP: Secrets Management Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+    "note": "why secrets belong on the server",
+    "lesson": "mobile-security"
    },
    {
     "title": "Android Developers: Improve app performance",

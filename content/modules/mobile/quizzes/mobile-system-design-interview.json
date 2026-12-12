@@ -1,0 +1,79 @@
+[
+  {
+    "q": "What should the UI observe in an offline-first app?",
+    "options": [
+      "The network response directly",
+      "The local database, which the network updates",
+      "A static JSON file",
+      "Push notification payloads"
+    ],
+    "answer": 1,
+    "why": "One source of truth keeps screens consistent and works offline."
+  },
+  {
+    "q": "Why give offline messages a client-generated id?",
+    "options": [
+      "So retries do not create duplicates on the server",
+      "To sort messages alphabetically",
+      "To save storage",
+      "Because servers cannot generate ids"
+    ],
+    "answer": 0,
+    "why": "The server can recognise a resend of the same message."
+  },
+  {
+    "q": "Which pagination style suits a chat history where new messages keep arriving?",
+    "options": [
+      "Page numbers",
+      "Offset and limit",
+      "Cursor-based pagination",
+      "Loading everything at once"
+    ],
+    "answer": 2,
+    "why": "Cursors stay stable when items are inserted."
+  },
+  {
+    "q": "How should an app treat a push notification about a new message?",
+    "options": [
+      "As the only copy of the message",
+      "As a reason to delete the cache",
+      "As something to ignore in the background",
+      "As a hint to sync, since delivery is not guaranteed"
+    ],
+    "answer": 3,
+    "why": "Push can be delayed or dropped, so the app fetches the real data."
+  },
+  {
+    "q": "Why are staged rollouts important for mobile apps?",
+    "options": [
+      "They make builds smaller",
+      "A bad build stays on phones until users update",
+      "Stores require them for every release",
+      "They replace testing"
+    ],
+    "answer": 1,
+    "why": "Catching problems with a few users limits the damage."
+  },
+  {
+    "q": "Which tool should an Android app use for deferrable background sync?",
+    "options": [
+      "A never-ending service",
+      "A busy loop on the main thread",
+      "WorkManager",
+      "An AlarmManager that fires every second"
+    ],
+    "answer": 2,
+    "why": "WorkManager respects battery limits and survives restarts."
+  },
+  {
+    "q": "What is a common real-time setup for a chat app?",
+    "options": [
+      "WebSocket in the foreground, push in the background, delta sync on open",
+      "Polling every second",
+      "Email notifications",
+      "Only push notifications"
+    ],
+    "answer": 0,
+    "why": "Each part covers a gap left by the others."
+  }
+]

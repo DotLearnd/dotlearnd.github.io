@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Where should a payment provider's secret key live?",
+    "options": [
+      "In the app's strings file",
+      "Obfuscated in the binary",
+      "On your server; the app calls your server",
+      "In SharedPreferences"
+    ],
+    "answer": 2,
+    "why": "Anything in the app can be extracted by decompiling it."
+  },
+  {
+    "q": "Where should an iOS app store an access token?",
+    "options": [
+      "The Keychain",
+      "UserDefaults",
+      "A text file in Documents",
+      "The app's Info.plist"
+    ],
+    "answer": 0,
+    "why": "The Keychain is encrypted secure storage managed by the system."
+  },
+  {
+    "q": "What is the main risk of certificate pinning?",
+    "options": [
+      "It slows down every request",
+      "It makes HTTPS optional",
+      "It removes the need for a server",
+      "Rotating certificates without updating pins breaks the app"
+    ],
+    "answer": 3,
+    "why": "Pin public keys and include a backup pin to plan for rotation."
+  },
+  {
+    "q": "Why should mobile OAuth use PKCE?",
+    "options": [
+      "It makes tokens last longer",
+      "A mobile app cannot keep a client secret",
+      "It removes the login screen",
+      "It encrypts the database"
+    ],
+    "answer": 1,
+    "why": "PKCE stops a stolen authorisation code being used by another app."
+  },
+  {
+    "q": "Which links prove that your app owns a domain?",
+    "options": [
+      "Custom URL schemes",
+      "Short links",
+      "Android App Links and iOS Universal Links",
+      "Push notification links"
+    ],
+    "answer": 2,
+    "why": "Any app can register a custom scheme; verified links check domain ownership."
+  },
+  {
+    "q": "What is the risk of a WebView JavaScript bridge?",
+    "options": [
+      "Pages loaded in the WebView may call native code you exposed",
+      "It uses too much battery",
+      "It disables HTTPS",
+      "It breaks deep links"
+    ],
+    "answer": 0,
+    "why": "Expose the minimum and check where content came from."
+  },
+  {
+    "q": "How strong is root or jailbreak detection on its own?",
+    "options": [
+      "It stops all attacks",
+      "It replaces server checks",
+      "It is required by both app stores",
+      "It is one layer that determined attackers can bypass"
+    ],
+    "answer": 3,
+    "why": "Real protection stays on the server, helped by attestation."
+  }
+]

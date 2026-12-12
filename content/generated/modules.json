@@ -1572,6 +1572,15 @@
        "minutes": 16,
        "quiz": 8,
        "diagrams": 1
+      },
+      {
+       "slug": "kotlin-and-swift-essentials",
+       "title": "Kotlin and Swift essentials for interviews",
+       "summary": "The language features Android and iOS interviews test - null safety and optionals, value and reference types, data classes and structs, sealed classes and enums with associated values, closures and lambdas, extensions, coroutines and async/await, and memory management with ARC and retain cycles.",
+       "level": "beginner",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -1596,6 +1605,15 @@
        "minutes": 16,
        "quiz": 8,
        "diagrams": 1
+      },
+      {
+       "slug": "mobile-security",
+       "title": "Mobile app security",
+       "summary": "What mobile interviews expect you to know about security - why the app binary is public, storing secrets with the Keychain and Android Keystore, HTTPS rules and certificate pinning, safe authentication tokens, deep links and intents, WebViews, logging, tampering and root detection, and the OWASP MASVS checklist.",
+       "level": "intermediate",
+       "minutes": 15,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     },
@@ -1620,6 +1638,15 @@
        "minutes": 17,
        "quiz": 8,
        "diagrams": 2
+      },
+      {
+       "slug": "mobile-system-design-interview",
+       "title": "The mobile system design interview",
+       "summary": "How to run a mobile system design round - clarifying requirements, drawing the client architecture, offline-first data and sync, API shape for phones, pagination, images, push notifications, background work, battery and data limits, releases and feature flags - with a full worked example of a chat app.",
+       "level": "advanced",
+       "minutes": 18,
+       "quiz": 7,
+       "diagrams": 1
       }
      ]
     }
