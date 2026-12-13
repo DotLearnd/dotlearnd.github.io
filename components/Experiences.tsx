@@ -147,7 +147,7 @@ export function Experiences({ company, companyName }: { company: string; company
     if (!rows?.length) return;
     try {
       const r = await listExperiences(company, { before: rows[rows.length - 1].id, limit: PAGE });
-      setRows(cur => [...(cur || []), ...r]);
+      setRows(cur => { const have = new Set((cur || []).map(x => x.id)); return [...(cur || []), ...r.filter(x => !have.has(x.id))]; });
       setMore(r.length === PAGE);
     } catch (e) { toast(friendlyError(e)); }
   };
@@ -157,7 +157,7 @@ export function Experiences({ company, companyName }: { company: string; company
     try {
       if (mode === 'new') {
         const row = await postExperience(company, f);
-        setRows(cur => [row, ...(cur || [])]);
+        setRows(cur => [row, ...(cur || []).filter(r => r.id !== row.id)]);
         toast('Thanks for sharing. Your post is live.', 'gold');
       } else if (typeof mode === 'number') {
         await editExperience(mode, f);

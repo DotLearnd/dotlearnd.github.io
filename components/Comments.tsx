@@ -87,7 +87,7 @@ export function Comments({ target, title }: { target: string; title?: string }) 
     setPosting(true);
     try {
       const row = await postComment(target, draft);
-      setItems(cur => [row, ...(cur || [])]);
+      setItems(cur => [row, ...(cur || []).filter(c => c.id !== row.id)]);
       setTotal(n => (n || 0) + 1);
       setDraft('');
     } catch (e) {
