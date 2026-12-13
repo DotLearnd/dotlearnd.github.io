@@ -2298,6 +2298,83 @@
    ]
   },
   {
+   "id": "projects",
+   "sections": [
+    {
+     "title": "First builds",
+     "blurb": "Two small web services you can finish in an evening: short links, and the limiter that protects them.",
+     "articles": [
+      {
+       "slug": "build-a-url-shortener",
+       "title": "Build a URL shortener",
+       "summary": "Build a working link shortener in four checkpoints: short codes with base62, a store with custom aliases, expiry and click counts, a small HTTP server that redirects, and a database table so links survive a restart.",
+       "level": "beginner",
+       "minutes": 25,
+       "quiz": 10,
+       "diagrams": 1
+      },
+      {
+       "slug": "build-a-rate-limiter",
+       "title": "Build a rate limiter",
+       "summary": "Build the piece of code that says \"slow down\" to a busy client. You write a fixed-window counter, see why it lets bursts through, replace it with a token bucket, keep one bucket per client, and put it in front of a web server that answers 429 with Retry-After.",
+       "level": "intermediate",
+       "minutes": 25,
+       "quiz": 10,
+       "diagrams": 1
+      }
+     ]
+    },
+    {
+     "title": "Storage and real time",
+     "blurb": "A database you can restart without losing data, and a chat that shows new messages as they arrive.",
+     "articles": [
+      {
+       "slug": "build-a-key-value-store",
+       "title": "Build a key-value store that survives a crash",
+       "summary": "Build a tiny Redis: get, set and delete with expiry, an append-only log so data survives a restart, compaction to keep the log small, and a TCP server you can talk to with nc. Along the way you learn why databases write logs and what fsync really buys you.",
+       "level": "intermediate",
+       "minutes": 28,
+       "quiz": 10,
+       "diagrams": 2
+      },
+      {
+       "slug": "build-a-chat-app",
+       "title": "Build a real-time chat app",
+       "summary": "Build a group chat with rooms, message history, unread counts and an online list, then make it feel live with long polling and a one-page web client. You learn how servers push updates, why message IDs beat timestamps, and when to reach for WebSockets.",
+       "level": "intermediate",
+       "minutes": 30,
+       "quiz": 10,
+       "diagrams": 1
+      }
+     ]
+    },
+    {
+     "title": "Background work and search",
+     "blurb": "The worker system behind every \"we'll email you\", and the search box that finishes your sentence.",
+     "articles": [
+      {
+       "slug": "build-a-job-queue",
+       "title": "Build a job queue",
+       "summary": "Build the background worker system behind every \"we'll email you when it's ready\". You write a queue that hands out jobs in time order, retries failures with exponential backoff, buries hopeless jobs in a dead letter list, takes back jobs from workers that crash, and then make it durable in SQLite with several worker processes.",
+       "level": "intermediate",
+       "minutes": 30,
+       "quiz": 10,
+       "diagrams": 1
+      },
+      {
+       "slug": "build-search-autocomplete",
+       "title": "Build search autocomplete",
+       "summary": "Build the box that finishes your sentence as you type. You store phrases in a trie, rank them by how often people search them, make lookups fast by keeping the best few at every node, learn from new searches, and serve it with a page that waits for typing to pause and drops stale answers.",
+       "level": "intermediate",
+       "minutes": 30,
+       "quiz": 10,
+       "diagrams": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "security",
    "sections": [
     {

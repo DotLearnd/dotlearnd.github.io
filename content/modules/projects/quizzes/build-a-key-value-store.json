@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Why store a key's expiry as an absolute moment rather than seconds left?",
+  "options": [
+   "It uses less space",
+   "Clocks require it",
+   "It stays correct when the log is replayed later",
+   "It is faster to compare strings"
+  ],
+  "answer": 2,
+  "why": "Seconds left is wrong one second after it is written."
+ },
+ {
+  "q": "What is lazy expiry?",
+  "options": [
+   "Checking and deleting an expired key when it is read",
+   "A job that deletes keys every hour",
+   "Never deleting keys",
+   "Deleting keys on write"
+  ],
+  "answer": 0,
+  "why": "Cheap, but unread keys stay in memory."
+ },
+ {
+  "q": "Why is appending to a log faster than saving the whole dataset after each change?",
+  "options": [
+   "Logs are compressed",
+   "Disks prefer small files",
+   "It skips fsync",
+   "One line costs the same however much data there is, and writes are sequential"
+  ],
+  "answer": 3,
+  "why": "A full save grows with the data."
+ },
+ {
+  "q": "During replay, what should a SET whose expiry has already passed do?",
+  "options": [
+   "Be ignored completely",
+   "Remove any older value of that key",
+   "Restore the key",
+   "Stop the replay"
+  ],
+  "answer": 1,
+  "why": "When it happened, it overwrote the older value."
+ },
+ {
+  "q": "How should replay treat a half-written last line?",
+  "options": [
+   "Crash with an error",
+   "Skip it",
+   "Delete the whole log",
+   "Treat it as a DEL"
+  ],
+  "answer": 1,
+  "why": "A crash can cut the last write short."
+ },
+ {
+  "q": "Why write the compacted log to a temp file and rename it?",
+  "options": [
+   "Renames are faster than writes",
+   "To keep a backup forever",
+   "Temp files skip fsync",
+   "A rename is atomic, so a crash leaves either the old or the new file whole"
+  ],
+  "answer": 3,
+  "why": "Editing in place could leave a broken mix."
+ },
+ {
+  "q": "What does fsync guarantee?",
+  "options": [
+   "Buffered data reaches the physical disk before it returns",
+   "The file is compressed",
+   "Other processes can read it",
+   "The write is replicated"
+  ],
+  "answer": 0,
+  "why": "Without it, a power cut can lose acknowledged writes."
+ },
+ {
+  "q": "Redis's default appendfsync everysec setting can lose how much data in a crash?",
+  "options": [
+   "Nothing",
+   "The whole log",
+   "Up to about one second of writes",
+   "One key"
+  ],
+  "answer": 2,
+  "why": "It trades a little safety for much higher write speed."
+ },
+ {
+  "q": "Why did the starter route every write through one _append method?",
+  "options": [
+   "Python requires it",
+   "To make it thread safe",
+   "To sort the log",
+   "The disk version can override it without touching the rest"
+  ],
+  "answer": 3,
+  "why": "One seam swaps memory for a real file."
+ },
+ {
+  "q": "Why does the server hold a lock around each command?",
+  "options": [
+   "To limit clients",
+   "So commands never interleave and the log order matches the changes",
+   "To speed up reads",
+   "Sockets need it"
+  ],
+  "answer": 1,
+  "why": "A single-threaded event loop gives the same guarantee."
+ }
+]

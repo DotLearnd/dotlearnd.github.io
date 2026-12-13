@@ -1,0 +1,28 @@
+{
+  "sections": [
+    {
+      "title": "First builds",
+      "blurb": "Two small web services you can finish in an evening: short links, and the limiter that protects them.",
+      "articles": [
+        "build-a-url-shortener",
+        "build-a-rate-limiter"
+      ]
+    },
+    {
+      "title": "Storage and real time",
+      "blurb": "A database you can restart without losing data, and a chat that shows new messages as they arrive.",
+      "articles": [
+        "build-a-key-value-store",
+        "build-a-chat-app"
+      ]
+    },
+    {
+      "title": "Background work and search",
+      "blurb": "The worker system behind every \"we'll email you\", and the search box that finishes your sentence.",
+      "articles": [
+        "build-a-job-queue",
+        "build-search-autocomplete"
+      ]
+    }
+  ]
+}

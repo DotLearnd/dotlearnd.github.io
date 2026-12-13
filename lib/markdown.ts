@@ -20,6 +20,7 @@ import swift from 'highlight.js/lib/languages/swift';
 import go from 'highlight.js/lib/languages/go';
 import dockerfile from 'highlight.js/lib/languages/dockerfile';
 import plaintext from 'highlight.js/lib/languages/plaintext';
+import xml from 'highlight.js/lib/languages/xml';
 import type { ArticleMeta } from './dsa';
 import { parseSeq, parseFlow, type SeqDiagram, type FlowDiagram } from './diagram';
 import type { Q } from '@/components/Quiz';
@@ -39,6 +40,8 @@ hljs.registerLanguage('swift', swift);
 hljs.registerLanguage('go', go);
 hljs.registerLanguage('dockerfile', dockerfile);
 hljs.registerLanguage('plaintext', plaintext);
+hljs.registerLanguage('xml', xml);
+hljs.registerAliases(['html'], { languageName: 'xml' });
 hljs.registerAliases(['text', 'txt'], { languageName: 'plaintext' });
 
 export const CODE_LANGS = ['python', 'cpp', 'java', 'javascript'] as const;

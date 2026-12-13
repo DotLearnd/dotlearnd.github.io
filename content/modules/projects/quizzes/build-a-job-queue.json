@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Why does a web server put a welcome email in a job queue instead of sending it during the request?",
+  "options": [
+   "Emails cannot be sent from web servers",
+   "Queues make emails smaller",
+   "The user gets an answer at once, and the email is retried if the service is down",
+   "It stops the email from being sent twice"
+  ],
+  "answer": 2,
+  "why": "Slow, failure-prone work moves out of the request path."
+ },
+ {
+  "q": "Why does reserve() use a min-heap of (run_at, id)?",
+  "options": [
+   "The earliest job is always on top, and adding or taking costs O(log n)",
+   "It keeps jobs sorted by kind",
+   "Heaps remove items from the middle cheaply",
+   "It stops duplicate jobs"
+  ],
+  "answer": 0,
+  "why": "If the top is not ready, nothing behind it is either."
+ },
+ {
+  "q": "How does the queue cancel a job without removing it from the middle of the heap?",
+  "options": [
+   "It rebuilds the heap",
+   "It sets the run time to zero",
+   "It cannot cancel jobs",
+   "It marks the job cancelled and skips its entry when it is popped"
+  ],
+  "answer": 3,
+  "why": "This is lazy deletion."
+ },
+ {
+  "q": "What does an idempotency key on enqueue prevent?",
+  "options": [
+   "Jobs running out of order",
+   "A retried request adding the same job twice",
+   "Jobs failing",
+   "Workers crashing"
+  ],
+  "answer": 1,
+  "why": "The second enqueue with the same key returns the existing job's ID."
+ },
+ {
+  "q": "With base_delay 2 and max_delay 30, how long does a job with attempts left wait after its fourth failed attempt?",
+  "options": [
+   "8 seconds",
+   "16 seconds",
+   "30 seconds",
+   "32 seconds"
+  ],
+  "answer": 1,
+  "why": "2 × 2^(4 − 1) = 16, which is under the cap of 30."
+ },
+ {
+  "q": "Why add jitter to the backoff?",
+  "options": [
+   "To make retries faster",
+   "To make the checks predictable",
+   "To use fewer attempts",
+   "So thousands of jobs that failed together do not all retry at the same moment"
+  ],
+  "answer": 3,
+  "why": "Spreading retries avoids a thundering herd when the service recovers."
+ },
+ {
+  "q": "What is a poison message?",
+  "options": [
+   "A job that can never succeed and would retry forever without a limit",
+   "A job with a virus in it",
+   "A job that is too large",
+   "A cancelled job"
+  ],
+  "answer": 0,
+  "why": "The dead letter list stops it using up workers."
+ },
+ {
+  "q": "What happens to a job whose worker's lease runs out?",
+  "options": [
+   "It is deleted",
+   "It is marked done",
+   "It is treated as a failure and retried or moved to the dead list",
+   "It waits forever"
+  ],
+  "answer": 2,
+  "why": "That is how a crashed worker's job is not lost."
+ },
+ {
+  "q": "Why do complete() and fail() take the attempt number?",
+  "options": [
+   "To count retries",
+   "To pick the backoff",
+   "To find the job in the heap",
+   "So a slow worker whose lease ran out cannot record a result for a job that has moved on"
+  ],
+  "answer": 3,
+  "why": "Only the current attempt may finish the job."
+ },
+ {
+  "q": "In the SQLite worker, why does claim() find and take a job in one UPDATE with RETURNING?",
+  "options": [
+   "SQLite has no SELECT",
+   "A separate SELECT then UPDATE lets two workers read and take the same job",
+   "It is required by WAL mode",
+   "It makes the job run faster"
+  ],
+  "answer": 1,
+  "why": "In PostgreSQL the same idea is SELECT ... FOR UPDATE SKIP LOCKED."
+ }
+]

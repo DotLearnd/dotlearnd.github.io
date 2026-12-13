@@ -31,6 +31,8 @@ const CATALOGUE: Omit<Module, 'status'>[] = [
     blurb: 'Turning requirements into classes: parking lot, elevator, splitwise and more.' },
   { id: 'hld', name: 'System design', short: 'HLD', stage: 3,
     blurb: 'Scaling, caching, queues, databases at scale and classic design questions.' },
+  { id: 'projects', name: 'Build it: app projects', short: 'Build it', stage: 3,
+    blurb: 'Learn by building six small apps, from a URL shortener to search autocomplete, with checkpoints and code in four languages.' },
   { id: 'backend', name: 'Backend engineering', short: 'Backend', stage: 3,
     blurb: 'APIs, auth, caching, concurrency, testing and production readiness.' },
   { id: 'frontend', name: 'Frontend engineering', short: 'Frontend', stage: 3,
@@ -82,7 +84,7 @@ export interface Role {
 // Nine roles, kept few on purpose: overlapping titles share one role and pick a focus instead.
 export const ROLES: Role[] = [
   { id: 'sde', name: 'Software engineer', blurb: 'Product engineering roles: SDE, backend, frontend, full stack, mobile and SDET.',
-    modules: ['dsa', 'oop', 'dbms', 'os', 'cn', 'lld', 'hld', 'aptitude', 'behavioural'],
+    modules: ['dsa', 'oop', 'dbms', 'os', 'cn', 'lld', 'hld', 'projects', 'aptitude', 'behavioural'],
     focuses: [
       { module: 'backend', label: 'Backend' },
       { module: 'frontend', label: 'Frontend' },
@@ -205,6 +207,7 @@ export function modulesFor(roleIds: string[], extra: string[] = []): Module[] {
 export const COURSE_GROUPS: { id: string; name: string; blurb: string; courses: string[] }[] = [
   { id: 'core', name: 'Core computer science', blurb: 'The fundamentals every software interview checks.', courses: ['dsa', 'oop', 'dbms', 'os', 'cn'] },
   { id: 'engineering', name: 'Software design and engineering', blurb: 'Designing, building, shipping and securing real systems.', courses: ['lld', 'hld', 'backend', 'frontend', 'mobile', 'testing', 'devops', 'security'] },
+  { id: 'build', name: 'Learn by building', blurb: 'Small apps you build step by step, each one a system design question in miniature.', courses: ['projects'] },
   { id: 'data-ai', name: 'Data and AI', blurb: 'Machine learning, LLMs and agents, data pipelines and analysis.', courses: ['ai-agents', 'ml', 'data-eng', 'analytics'] },
   { id: 'field', name: 'Customer-facing and product roles', blurb: 'The newer roles that sit between engineering and customers.', courses: ['fde', 'gtm', 'product'] },
   { id: 'prep', name: 'Interview rounds', blurb: 'Aptitude tests and behavioural rounds.', courses: ['aptitude', 'behavioural'] },

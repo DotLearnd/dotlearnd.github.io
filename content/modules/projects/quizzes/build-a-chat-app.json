@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Why does a client ask for messages after an ID rather than after a timestamp?",
+  "options": [
+   "Timestamps take more space",
+   "Browsers cannot send times",
+   "IDs only increase, so nothing is skipped or shown twice",
+   "IDs are encrypted"
+  ],
+  "answer": 2,
+  "why": "Two messages can share a millisecond and clocks can be adjusted."
+ },
+ {
+  "q": "Why can since() use binary search to find where to start?",
+  "options": [
+   "The list is sorted by ID because IDs only grow",
+   "Messages are stored in a hash map",
+   "Rooms are small",
+   "Python sorts lists automatically"
+  ],
+  "answer": 0,
+  "why": "Sorted, increasing IDs let you halve the search each step."
+ },
+ {
+  "q": "What does the limit on since() protect against?",
+  "options": [
+   "Users posting too fast",
+   "Long user names",
+   "Duplicate IDs",
+   "A client that was away for a week pulling every message in one reply"
+  ],
+  "answer": 3,
+  "why": "The client simply asks again from the last ID it got."
+ },
+ {
+  "q": "Why must mark_read never move a user's pointer backwards?",
+  "options": [
+   "It would delete messages",
+   "A slow, old request could make read messages look unread again",
+   "It would change message IDs",
+   "Binary search would break"
+  ],
+  "answer": 1,
+  "why": "Taking the larger of the old and new value makes the update safe in any order."
+ },
+ {
+  "q": "Which messages count as unread for a user?",
+  "options": [
+   "All messages in the room",
+   "Messages after their read pointer, not counting their own",
+   "Messages from the last 30 seconds",
+   "Only messages that mention them"
+  ],
+  "answer": 1,
+  "why": "You have obviously read what you wrote yourself."
+ },
+ {
+  "q": "How does the app decide a user is online?",
+  "options": [
+   "They have the page open in a tab the server can see",
+   "They posted a message today",
+   "Their unread count is zero",
+   "They were seen in the last 30 seconds, kept fresh by a heartbeat"
+  ],
+  "answer": 3,
+  "why": "Every poll counts as a heartbeat, so a closed tab drops off after the window."
+ },
+ {
+  "q": "In long polling, what does the server do when there are no new messages?",
+  "options": [
+   "Holds the request open until a message arrives or a timeout passes",
+   "Returns an error",
+   "Closes the connection at once",
+   "Sends the whole history again"
+  ],
+  "answer": 0,
+  "why": "The page gets an answer the moment something is posted, without asking every second."
+ },
+ {
+  "q": "What wakes the waiting long-poll requests when someone posts?",
+  "options": [
+   "A timer that fires every second",
+   "The browser refreshing",
+   "notify_all on a shared condition variable",
+   "A new thread per message"
+  ],
+  "answer": 2,
+  "why": "Each waiter wakes, checks for new messages and returns them."
+ },
+ {
+  "q": "Why does the page insert messages with textContent rather than innerHTML?",
+  "options": [
+   "It is faster",
+   "innerHTML does not support Unicode",
+   "textContent keeps line breaks",
+   "So a message containing HTML cannot run script in readers' browsers"
+  ],
+  "answer": 3,
+  "why": "innerHTML with user text is the classic cross-site scripting hole."
+ },
+ {
+  "q": "With two chat servers, how does a message posted on one reach waiters on the other?",
+  "options": [
+   "Clients poll both servers",
+   "Each server publishes it to a pub/sub channel per room that all servers subscribe to",
+   "The database emails the other server",
+   "It cannot, so one server is required"
+  ],
+  "answer": 1,
+  "why": "Redis pub/sub or Kafka fans messages out across servers."
+ }
+]

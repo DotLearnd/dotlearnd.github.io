@@ -1,0 +1,112 @@
+[
+ {
+  "q": "With a fixed window of 3 requests per 10 seconds, how many requests can arrive between second 9 and second 10?",
+  "options": [
+   "3",
+   "10",
+   "6",
+   "1"
+  ],
+  "answer": 2,
+  "why": "Three at the end of one window and three at the start of the next."
+ },
+ {
+  "q": "What two numbers does a token bucket keep per client?",
+  "options": [
+   "Tokens and the last update time",
+   "Count and window number",
+   "A list of request times",
+   "Capacity and rate"
+  ],
+  "answer": 0,
+  "why": "Capacity and rate are shared settings, not per-client state."
+ },
+ {
+  "q": "How does a token bucket refill without a timer?",
+  "options": [
+   "A thread adds one token a second",
+   "It never refills",
+   "It resets every minute",
+   "It adds elapsed time times the rate when a request arrives, capped at capacity"
+  ],
+  "answer": 3,
+  "why": "Lazy refill is O(1) and needs no background work."
+ },
+ {
+  "q": "What happens if you forget to cap tokens at the capacity?",
+  "options": [
+   "Requests are always refused",
+   "A long idle client returns with a huge burst allowance",
+   "Nothing changes",
+   "Memory grows"
+  ],
+  "answer": 1,
+  "why": "An hour of idle time would become thousands of tokens."
+ },
+ {
+  "q": "With tokens at 0.4 and a rate of 2 per second, how long must the client wait?",
+  "options": [
+   "0.6 seconds",
+   "0.3 seconds",
+   "1 second",
+   "0.2 seconds"
+  ],
+  "answer": 1,
+  "why": "It needs 0.6 more tokens at 2 per second, so 0.3 seconds."
+ },
+ {
+  "q": "Why is it safe to delete a bucket idle for at least capacity divided by rate seconds?",
+  "options": [
+   "Idle clients never return",
+   "It saves CPU",
+   "Buckets expire by law",
+   "It would have refilled to full, so a new full bucket is the same"
+  ],
+  "answer": 3,
+  "why": "Deleting it changes no future answer."
+ },
+ {
+  "q": "Which status code tells a client it is over its limit?",
+  "options": [
+   "429",
+   "403",
+   "503",
+   "400"
+  ],
+  "answer": 0,
+  "why": "429 Too Many Requests, usually with Retry-After."
+ },
+ {
+  "q": "Why round Retry-After up rather than down?",
+  "options": [
+   "Headers must be even",
+   "It makes the limit stricter forever",
+   "So a polite client does not retry a moment too early",
+   "Browsers ignore decimals in all headers"
+  ],
+  "answer": 2,
+  "why": "Rounding down would make the retry fail again."
+ },
+ {
+  "q": "Why use a monotonic clock in a limiter?",
+  "options": [
+   "It is more precise",
+   "It is required by HTTP",
+   "It is faster to read",
+   "The wall clock can jump during time sync"
+  ],
+  "answer": 3,
+  "why": "Elapsed-time maths needs time that only moves forward."
+ },
+ {
+  "q": "With two servers each holding their own buckets, what happens to a client's limit?",
+  "options": [
+   "It halves",
+   "It roughly doubles",
+   "It stays exact",
+   "It becomes zero"
+  ],
+  "answer": 1,
+  "why": "Each server allows the full limit; shared counters fix this."
+ }
+]

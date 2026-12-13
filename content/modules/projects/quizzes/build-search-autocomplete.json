@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Why is a trie a good fit for autocomplete?",
+  "options": [
+   "It sorts phrases by count automatically",
+   "It uses less memory than a list",
+   "Every phrase with the same beginning shares one path, so all matches sit under one node",
+   "It handles typos for free"
+  ],
+  "answer": 2,
+  "why": "Walking the prefix lands you at the node that holds every match."
+ },
+ {
+  "q": "What is wrong with suggest_slow for a prefix like \"s\"?",
+  "options": [
+   "It visits every phrase under the prefix, which may be millions, on each keystroke",
+   "It returns the wrong order",
+   "It cannot handle spaces",
+   "It only finds exact matches"
+  ],
+  "answer": 0,
+  "why": "The work grows with the number of matches, not the prefix length."
+ },
+ {
+  "q": "With a top-k list stored at every node, what does a lookup cost?",
+  "options": [
+   "O(number of phrases)",
+   "O(k log k)",
+   "O(number of nodes)",
+   "O(length of the prefix)"
+  ],
+  "answer": 3,
+  "why": "Walk the prefix and return the list already kept there."
+ },
+ {
+  "q": "When a phrase gets more searches, which top lists can change?",
+  "options": [
+   "Every list in the trie",
+   "Only the lists on that phrase's own path from the root",
+   "Only the root's list",
+   "Only the list at the phrase's last node"
+  ],
+  "answer": 1,
+  "why": "Its count only went up and nothing else changed, so only it can enter or move."
+ },
+ {
+  "q": "Why does the shortcut break if counts can go down?",
+  "options": [
+   "Sorting stops working",
+   "A phrase may fall out of a list, and the next best one could be anywhere below",
+   "The trie loses nodes",
+   "Ties become impossible"
+  ],
+  "answer": 1,
+  "why": "Then each list on the path has to be rebuilt from its children's lists."
+ },
+ {
+  "q": "Why does normalize keep one trailing space?",
+  "options": [
+   "To save memory",
+   "Browsers require it",
+   "It makes ties alphabetical",
+   "Because \"system \" is a different prefix from \"system\" and should not match \"systematic\""
+  ],
+  "answer": 3,
+  "why": "The space says the word is finished."
+ },
+ {
+  "q": "Why do real systems avoid suggesting phrases searched only a few times?",
+  "options": [
+   "Rare queries are often personal and should not be shown to others",
+   "They are too slow to store",
+   "They break the trie",
+   "They cannot be sorted"
+  ],
+  "answer": 0,
+  "why": "A minimum count is a simple privacy filter."
+ },
+ {
+  "q": "What does debouncing do in the page?",
+  "options": [
+   "Cancels old requests",
+   "Caches answers",
+   "Waits until typing pauses before sending a request",
+   "Sorts suggestions"
+  ],
+  "answer": 2,
+  "why": "Thirteen key presses become one request."
+ },
+ {
+  "q": "Why abort the previous request with an AbortController?",
+  "options": [
+   "To save the server's memory",
+   "To stop typing",
+   "Browsers allow only one request at a time",
+   "So an older answer that arrives late cannot overwrite the newer one"
+  ],
+  "answer": 3,
+  "why": "Requests can come back out of order."
+ },
+ {
+  "q": "Why does the server hold a lock around the trie?",
+  "options": [
+   "Tries cannot be read twice",
+   "ThreadingHTTPServer handles requests at once, and one could read a list while another sorts it",
+   "Locks make lookups faster",
+   "JSON needs it"
+  ],
+  "answer": 1,
+  "why": "Shared data changed by several threads needs protection."
+ }
+]

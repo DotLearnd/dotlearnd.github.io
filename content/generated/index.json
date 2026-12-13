@@ -597,6 +597,265 @@
    ],
    "viz": [],
    "quiz": 5
+  },
+  {
+   "slug": "dp-on-sequences",
+   "file": "p19-dp-on-sequences.md",
+   "group": "patterns",
+   "order": 19,
+   "title": "DP on sequences: take or skip, decode, break",
+   "summary": "Three one-dimensional DP patterns that cover most array and string questions: take-or-skip choices, counting ways to read a string, and checking whether a string splits into dictionary words.",
+   "level": "intermediate",
+   "minutes": 16,
+   "problems": [
+    "house-robber-ii",
+    "decode-ways",
+    "word-break",
+    "min-cost-climbing-stairs",
+    "n-th-tribonacci-number",
+    "perfect-squares",
+    "combination-sum-iv",
+    "solving-questions-with-brainpower",
+    "longest-string-chain"
+   ],
+   "viz": [],
+   "quiz": 10
+  },
+  {
+   "slug": "dp-on-grids",
+   "file": "p20-dp-on-grids.md",
+   "group": "patterns",
+   "order": 20,
+   "title": "DP on grids: paths, falling sums and squares",
+   "summary": "Grid DP fills a table cell by cell from neighbours you have already solved. Learn the three common shapes, paths with obstacles, falling paths and largest squares, and how to shrink the table to one row.",
+   "level": "intermediate",
+   "minutes": 15,
+   "problems": [
+    "unique-paths-ii",
+    "minimum-path-sum",
+    "triangle",
+    "minimum-falling-path-sum",
+    "maximal-square",
+    "count-square-submatrices-with-all-ones",
+    "dungeon-game",
+    "cherry-pickup-ii",
+    "out-of-boundary-paths"
+   ],
+   "viz": [],
+   "quiz": 10
+  },
+  {
+   "slug": "knapsack-patterns",
+   "file": "p21-knapsack-patterns.md",
+   "group": "patterns",
+   "order": 21,
+   "title": "Knapsack patterns: 0/1, unbounded and counting",
+   "summary": "Many \"pick some items\" problems are knapsack in disguise. Learn the one-array 0/1 and unbounded loops, why the loop direction matters, and how to turn Target Sum and Partition into subset counting.",
+   "level": "advanced",
+   "minutes": 17,
+   "problems": [
+    "0-1-knapsack",
+    "unbounded-knapsack",
+    "subset-sum-problem",
+    "partition-equal-subset-sum",
+    "coin-change",
+    "coin-change-ii",
+    "target-sum",
+    "ones-and-zeroes",
+    "last-stone-weight-ii",
+    "rod-cutting"
+   ],
+   "viz": [],
+   "quiz": 10
+  },
+  {
+   "slug": "dp-on-strings",
+   "file": "p22-dp-on-strings.md",
+   "group": "patterns",
+   "order": 22,
+   "title": "DP on strings: palindromes, subsequences and matching",
+   "summary": "Two-index string DP beyond LCS: longest palindromic subsequence, counting distinct subsequences, and wildcard matching, with the shared table shape, the base cases that trip people up, and how to rebuild the answer string.",
+   "level": "advanced",
+   "minutes": 18,
+   "problems": [
+    "longest-palindromic-subsequence",
+    "minimum-insertion-steps-to-make-a-string-palindrome",
+    "distinct-subsequences",
+    "wildcard-matching",
+    "regular-expression-matching",
+    "shortest-common-supersequence",
+    "delete-operation-for-two-strings",
+    "minimum-ascii-delete-sum-for-two-strings",
+    "interleaving-string",
+    "longest-common-substring"
+   ],
+   "viz": [],
+   "quiz": 10
+  },
+  {
+   "slug": "dp-state-machines-and-intervals",
+   "file": "p23-dp-state-machines-and-intervals.md",
+   "group": "patterns",
+   "order": 23,
+   "title": "DP with states and intervals: stocks, balloons and cuts",
+   "summary": "Two DP shapes that look unusual at first. State-machine DP tracks what you are holding (the stock problems), and interval DP solves ranges by choosing the last split (burst balloons, matrix chain, cutting a stick).",
+   "level": "advanced",
+   "minutes": 18,
+   "problems": [
+    "best-time-to-buy-and-sell-stock-with-cooldown",
+    "best-time-to-buy-and-sell-stock-with-transaction-fee",
+    "best-time-to-buy-and-sell-stock-iii",
+    "best-time-to-buy-and-sell-stock-iv",
+    "matrix-chain-multiplication",
+    "burst-balloons",
+    "minimum-cost-to-cut-a-stick",
+    "palindrome-partitioning-ii",
+    "stone-game",
+    "predict-the-winner"
+   ],
+   "viz": [],
+   "quiz": 10
+  },
+  {
+   "slug": "intervals",
+   "file": "p24-intervals.md",
+   "group": "patterns",
+   "order": 24,
+   "title": "Intervals: merge, schedule and sweep",
+   "summary": "Interval questions come down to sorting the right way. Sort by start to merge and insert, sort by end to pick the most non-overlapping meetings, and sweep over start and end events to count how many overlap at once.",
+   "level": "intermediate",
+   "minutes": 15,
+   "problems": [
+    "merge-intervals",
+    "insert-interval",
+    "non-overlapping-intervals",
+    "interval-list-intersections",
+    "minimum-number-of-arrows-to-burst-balloons",
+    "minimum-platforms",
+    "n-meetings-in-one-room",
+    "summary-ranges"
+   ],
+   "viz": [],
+   "quiz": 10
+  },
+  {
+   "slug": "matrix-patterns",
+   "file": "p25-matrix-patterns.md",
+   "group": "patterns",
+   "order": 25,
+   "title": "Matrix patterns: spiral, rotate and mark in place",
+   "summary": "Matrix questions test careful indexing more than clever ideas. Learn the boundary method for spiral order, rotating an image with a transpose and a flip, marking rows and columns without extra space, and 2D prefix sums.",
+   "level": "intermediate",
+   "minutes": 15,
+   "problems": [
+    "spiral-matrix",
+    "rotate-image",
+    "set-matrix-zeroes",
+    "game-of-life",
+    "diagonal-traverse",
+    "pascal-s-triangle",
+    "range-sum-query-2d-immutable"
+   ],
+   "viz": [],
+   "quiz": 10
+  },
+  {
+   "slug": "queues-and-deques",
+   "file": "p26-queues-and-deques.md",
+   "group": "patterns",
+   "order": 26,
+   "title": "Queues and deques: windows, rounds and circular buffers",
+   "summary": "A queue serves things in arrival order; a deque lets you add and remove at both ends. Learn the monotonic deque behind Sliding Window Maximum, a fixed-size circular buffer, building a queue from two stacks, and simulating rounds with queues.",
+   "level": "intermediate",
+   "minutes": 15,
+   "problems": [
+    "sliding-window-maximum",
+    "design-circular-queue-queue-using-an-array",
+    "implement-queue-using-stacks",
+    "number-of-recent-calls",
+    "dota2-senate",
+    "implement-stack-using-queues"
+   ],
+   "viz": [],
+   "quiz": 10
+  },
+  {
+   "slug": "number-theory",
+   "file": "p27-number-theory.md",
+   "group": "patterns",
+   "order": 27,
+   "title": "Number theory for interviews: gcd, primes, fast power and mod",
+   "summary": "The maths that shows up in coding rounds is small and repeatable. Learn Euclid's gcd, the sieve of Eratosthenes, fast exponentiation by squaring, working modulo 1e9+7, and counting factors such as trailing zeroes.",
+   "level": "intermediate",
+   "minutes": 15,
+   "problems": [
+    "find-greatest-common-divisor-of-array",
+    "count-primes-sieve-of-eratosthenes",
+    "pow-x-n",
+    "factorial-trailing-zeroes",
+    "ugly-number",
+    "print-all-divisors-of-a-number",
+    "power-of-two"
+   ],
+   "viz": [],
+   "quiz": 10
+  },
+  {
+   "slug": "segment-and-fenwick-trees",
+   "file": "p28-segment-and-fenwick-trees.md",
+   "group": "patterns",
+   "order": 28,
+   "title": "Segment trees and Fenwick trees: fast range queries with updates",
+   "summary": "Prefix sums answer range sums in O(1) but break the moment a value changes. Learn the Fenwick (binary indexed) tree and the segment tree, which both handle updates and range queries in O(log n), and use a Fenwick tree to count inversions.",
+   "level": "advanced",
+   "minutes": 16,
+   "problems": [
+    "range-sum-query-immutable",
+    "count-inversions-in-an-array",
+    "reverse-pairs"
+   ],
+   "viz": [],
+   "quiz": 10
+  },
+  {
+   "slug": "advanced-graphs",
+   "file": "p29-advanced-graphs.md",
+   "group": "patterns",
+   "order": 29,
+   "title": "Advanced graphs: spanning trees, bridges and strongly connected parts",
+   "summary": "Beyond BFS, DFS and shortest paths, three graph ideas come up in harder rounds. Learn Kruskal's minimum spanning tree with union-find, Tarjan's low-link method for bridges, and Kosaraju's two-pass method for strongly connected components.",
+   "level": "advanced",
+   "minutes": 17,
+   "problems": [
+    "minimum-spanning-tree-prim-or-kruskal",
+    "min-cost-to-connect-all-points-mst",
+    "critical-connections-in-a-network-bridges",
+    "kosaraju-s-algorithm-strongly-connected-components",
+    "is-graph-bipartite",
+    "disjoint-set-union-union-find"
+   ],
+   "viz": [],
+   "quiz": 10
+  },
+  {
+   "slug": "design-data-structures",
+   "file": "p30-design-data-structures.md",
+   "group": "patterns",
+   "order": 30,
+   "title": "Design a data structure: LRU cache, random sets and versioned stores",
+   "summary": "\"Design a class that supports these operations in O(1)\" is a common interview format. Learn how to combine a hash map with a linked list, an array or a sorted list, using LRU Cache, Insert Delete GetRandom and Time-Based Key-Value Store.",
+   "level": "advanced",
+   "minutes": 16,
+   "problems": [
+    "lru-cache",
+    "insert-delete-getrandom-o-1",
+    "time-based-key-value-store",
+    "snapshot-array",
+    "design-browser-history",
+    "lfu-cache"
+   ],
+   "viz": [],
+   "quiz": 10
   }
  ]
 }

@@ -3506,6 +3506,158 @@
     "lesson": "ai-product-strategy"
    }
   ],
+  "projects": [
+   {
+    "title": "HTTP redirections on MDN",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Redirections",
+    "note": "what 301, 302 and the others mean to browsers",
+    "lesson": "build-a-url-shortener"
+   },
+   {
+    "title": "Python http.server",
+    "url": "https://docs.python.org/3/library/http.server.html",
+    "note": "the standard-library server used in checkpoint 3",
+    "lesson": "build-a-url-shortener"
+   },
+   {
+    "title": "Node.js http module",
+    "url": "https://nodejs.org/api/http.html",
+    "note": "the same server in JavaScript",
+    "lesson": "build-a-url-shortener"
+   },
+   {
+    "title": "Python sqlite3",
+    "url": "https://docs.python.org/3/library/sqlite3.html",
+    "note": "storing links for checkpoint 4",
+    "lesson": "build-a-url-shortener"
+   },
+   {
+    "title": "Token bucket on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Token_bucket",
+    "note": "the algorithm and where it comes from in networking",
+    "lesson": "build-a-rate-limiter"
+   },
+   {
+    "title": "429 Too Many Requests on MDN",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+    "note": "the status code and an example response",
+    "lesson": "build-a-rate-limiter"
+   },
+   {
+    "title": "Retry-After on MDN",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Retry-After",
+    "note": "the header that tells clients how long to wait",
+    "lesson": "build-a-rate-limiter"
+   },
+   {
+    "title": "Redis INCR",
+    "url": "https://redis.io/docs/latest/commands/incr/",
+    "note": "the command behind shared fixed-window counters, with a rate limiter example",
+    "lesson": "build-a-rate-limiter"
+   },
+   {
+    "title": "Redis persistence",
+    "url": "https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/",
+    "note": "how snapshots and the append-only file work, and the fsync choices",
+    "lesson": "build-a-key-value-store"
+   },
+   {
+    "title": "Redis EXPIRE",
+    "url": "https://redis.io/docs/latest/commands/expire/",
+    "note": "how Redis expires keys, lazily and actively",
+    "lesson": "build-a-key-value-store"
+   },
+   {
+    "title": "Python os.fsync",
+    "url": "https://docs.python.org/3/library/os.html#os.fsync",
+    "note": "forcing a file onto the disk",
+    "lesson": "build-a-key-value-store"
+   },
+   {
+    "title": "Python socketserver",
+    "url": "https://docs.python.org/3/library/socketserver.html",
+    "note": "the TCP server used in checkpoint 5",
+    "lesson": "build-a-key-value-store"
+   },
+   {
+    "title": "WebSockets API on MDN",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API",
+    "note": "the browser side of two-way connections",
+    "lesson": "build-a-chat-app"
+   },
+   {
+    "title": "Using server-sent events on MDN",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events",
+    "note": "the simpler one-way alternative",
+    "lesson": "build-a-chat-app"
+   },
+   {
+    "title": "Python threading.Condition",
+    "url": "https://docs.python.org/3/library/threading.html#condition-objects",
+    "note": "the wait and notify used by the long-polling server",
+    "lesson": "build-a-chat-app"
+   },
+   {
+    "title": "Cross-site scripting on OWASP",
+    "url": "https://owasp.org/www-community/attacks/xss/",
+    "note": "what XSS is and how to prevent it",
+    "lesson": "build-a-chat-app"
+   },
+   {
+    "title": "Exponential backoff and jitter on the AWS Architecture Blog",
+    "url": "https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/",
+    "note": "why full jitter spreads retries best",
+    "lesson": "build-a-job-queue"
+   },
+   {
+    "title": "Amazon SQS visibility timeout",
+    "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html",
+    "note": "the lease idea in a real queue service",
+    "lesson": "build-a-job-queue"
+   },
+   {
+    "title": "Amazon SQS dead-letter queues",
+    "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html",
+    "note": "how a managed queue handles poison messages",
+    "lesson": "build-a-job-queue"
+   },
+   {
+    "title": "SQLite RETURNING clause",
+    "url": "https://www.sqlite.org/lang_returning.html",
+    "note": "getting the claimed row back from the same statement",
+    "lesson": "build-a-job-queue"
+   },
+   {
+    "title": "PostgreSQL SELECT locking clauses",
+    "url": "https://www.postgresql.org/docs/current/sql-select.html#SQL-FOR-UPDATE-SHARE",
+    "note": "FOR UPDATE and SKIP LOCKED",
+    "lesson": "build-a-job-queue"
+   },
+   {
+    "title": "Python heapq",
+    "url": "https://docs.python.org/3/library/heapq.html",
+    "note": "the min-heap used for run times",
+    "lesson": "build-a-job-queue"
+   },
+   {
+    "title": "Trie on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Trie",
+    "note": "the data structure and its variants, such as compressed tries",
+    "lesson": "build-search-autocomplete"
+   },
+   {
+    "title": "AbortController on MDN",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/AbortController",
+    "note": "cancelling a fetch that is no longer needed",
+    "lesson": "build-search-autocomplete"
+   },
+   {
+    "title": "setTimeout on MDN",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/setTimeout",
+    "note": "the timer used to debounce typing",
+    "lesson": "build-search-autocomplete"
+   }
+  ],
   "security": [
    {
     "title": "OWASP Developer Guide",

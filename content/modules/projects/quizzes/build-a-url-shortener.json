@@ -1,0 +1,112 @@
+[
+ {
+  "q": "What is encode(62) in base62 with the alphabet 0-9, a-z, A-Z?",
+  "options": [
+   "Z",
+   "62",
+   "10",
+   "00"
+  ],
+  "answer": 2,
+  "why": "62 is one sixty-two and zero ones, just like 10 in base 10."
+ },
+ {
+  "q": "Why does the starter pass now into shorten and resolve instead of reading the clock inside?",
+  "options": [
+   "It makes expiry testable without waiting",
+   "Clocks are slow",
+   "It is required by HTTP",
+   "To save memory"
+  ],
+  "answer": 0,
+  "why": "Checks can pretend it is second 60 instantly."
+ },
+ {
+  "q": "Why use a counter rather than a hash of the URL for codes?",
+  "options": [
+   "Hashes are too short",
+   "Counters are secret",
+   "Hashes cannot be base62 encoded",
+   "Counters never collide, so there are no retries"
+  ],
+  "answer": 3,
+  "why": "The trade-off is that counter codes are predictable."
+ },
+ {
+  "q": "Which status should a redirect use if you want to keep counting clicks?",
+  "options": [
+   "301 Moved Permanently",
+   "302 Found",
+   "200 OK",
+   "404 Not Found"
+  ],
+  "answer": 1,
+  "why": "Browsers cache 301s and stop asking your server."
+ },
+ {
+  "q": "Why keep a second map from URL to code?",
+  "options": [
+   "To sort links",
+   "To return the existing code for a repeated URL in O(1)",
+   "To store clicks",
+   "To validate aliases"
+  ],
+  "answer": 1,
+  "why": "Without it you would scan every link."
+ },
+ {
+  "q": "Why should a temporary link not reuse an existing permanent code for the same URL?",
+  "options": [
+   "It would be slower",
+   "Codes must be unique per user",
+   "SQLite forbids it",
+   "They have different lifetimes"
+  ],
+  "answer": 3,
+  "why": "Expiring one would break the other."
+ },
+ {
+  "q": "Why not hand out an expired code again straight away?",
+  "options": [
+   "Old copies in emails would send people to the wrong page",
+   "It wastes space",
+   "Base62 cannot repeat",
+   "It breaks the counter"
+  ],
+  "answer": 0,
+  "why": "A grace period protects people with old links."
+ },
+ {
+  "q": "How do you count clicks safely when two requests arrive at once?",
+  "options": [
+   "Read the count, add one in code, write it back",
+   "Use a global variable",
+   "UPDATE links SET clicks = clicks + 1 in the database",
+   "Count only every other click"
+  ],
+  "answer": 2,
+  "why": "The database does the increment atomically."
+ },
+ {
+  "q": "Why keep the shortener logic in a separate file from the HTTP server?",
+  "options": [
+   "Python requires it",
+   "It makes the server faster",
+   "HTTP cannot import classes",
+   "You can test the logic without starting a server"
+  ],
+  "answer": 3,
+  "why": "Separating logic from transport keeps tests simple."
+ },
+ {
+  "q": "What is a simple way to make codes hard to guess without collisions?",
+  "options": [
+   "Add a random letter",
+   "Multiply the counter by a number coprime to 62^6, modulo 62^6, before encoding",
+   "Use the current time",
+   "Reverse the code"
+  ],
+  "answer": 1,
+  "why": "Multiplying by a number coprime to 62^6 is a one-to-one shuffle."
+ }
+]
