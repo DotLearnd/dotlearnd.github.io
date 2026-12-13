@@ -1,0 +1,112 @@
+[
+ {
+  "q": "What should be the first thing a log method does?",
+  "options": [
+   "Build the message string",
+   "Take a global lock",
+   "Compare the call's level with the logger's level and return early if disabled",
+   "Write to disk"
+  ],
+  "answer": 2,
+  "why": "An early integer check keeps disabled DEBUG calls nearly free."
+ },
+ {
+  "q": "Why prefer log.debug(\"cart %s\", cart) over log.debug(\"cart \" + cart)?",
+  "options": [
+   "The string is only built if DEBUG is enabled",
+   "It looks nicer",
+   "It is required by Java",
+   "It logs faster to disk"
+  ],
+  "answer": 0,
+  "why": "Concatenation runs before the call even when the message is dropped."
+ },
+ {
+  "q": "Which pattern lets you swap plain text output for JSON without touching handlers?",
+  "options": [
+   "Singleton",
+   "Adapter",
+   "Memento",
+   "Strategy: a Formatter"
+  ],
+  "answer": 3,
+  "why": "The formatter is a pluggable strategy each handler holds."
+ },
+ {
+  "q": "How do you add a Slack output for errors?",
+  "options": [
+   "Edit Logger.log",
+   "Write a new Handler with level ERROR and attach it",
+   "Add a new log level",
+   "Change every call site"
+  ],
+  "answer": 1,
+  "why": "Handlers are independent outputs, so a new one is one new class."
+ },
+ {
+  "q": "A record logged on app.payments also reaches the root logger's file handler. Why?",
+  "options": [
+   "It is a bug",
+   "Records travel up the logger tree to parent handlers",
+   "The root copies every file",
+   "Handlers poll each other"
+  ],
+  "answer": 1,
+  "why": "The named tree is a chain of responsibility that lets one root handler catch everything."
+ },
+ {
+  "q": "Why does each handler hold a lock only while writing one line?",
+  "options": [
+   "Locks are expensive to create",
+   "To sort lines by time",
+   "It makes no difference",
+   "So lines from different threads never interleave, and slow formatting does not block others"
+  ],
+  "answer": 3,
+  "why": "Format outside the lock, write inside it."
+ },
+ {
+  "q": "The disk is slow and requests are waiting on logging. What is the usual fix?",
+  "options": [
+   "Async handlers: a bounded queue drained by a background thread",
+   "Log less in production only",
+   "Turn off logging",
+   "Use a bigger disk"
+  ],
+  "answer": 0,
+  "why": "Callers only enqueue, and one writer thread batches the slow I/O."
+ },
+ {
+  "q": "The async queue is full. Which is a reasonable policy?",
+  "options": [
+   "Crash the app",
+   "Silently lose ERROR logs",
+   "Block the caller, or drop low-level records and count the drops",
+   "Grow the queue without limit"
+  ],
+  "answer": 2,
+  "why": "You trade app speed against losing logs; unbounded queues run out of memory."
+ },
+ {
+  "q": "What should happen on shutdown with async logging?",
+  "options": [
+   "Nothing",
+   "Delete the queue",
+   "Restart the logger",
+   "Flush: drain the queue and close files"
+  ],
+  "answer": 3,
+  "why": "Otherwise the last records, often the most important, are lost."
+ },
+ {
+  "q": "How do you find every log line for one request across services?",
+  "options": [
+   "Search by time only",
+   "Add a request id to every structured log line, set from a per-request context",
+   "Log the whole request body",
+   "Use one log file for all services"
+  ],
+  "answer": 1,
+  "why": "A shared request id lets you join lines across threads and services."
+ }
+]

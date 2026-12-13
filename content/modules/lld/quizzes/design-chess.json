@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Where should a bishop's 'moves diagonally and cannot jump' rule live?",
+  "options": [
+   "In a switch inside Game.move",
+   "In the Board constructor",
+   "In Bishop.canMove",
+   "In the Player class"
+  ],
+  "answer": 2,
+  "why": "Each piece owns its movement shape, so the game can call canMove without knowing the piece type."
+ },
+ {
+  "q": "Where should 'a move may not leave your own king in check' be enforced?",
+  "options": [
+   "In the game layer, after trying the move on the board",
+   "In King.canMove",
+   "In the UI",
+   "In each piece's constructor"
+  ],
+  "answer": 0,
+  "why": "It depends on every enemy piece, so the game tries the move and checks whether the king is attacked."
+ },
+ {
+  "q": "A bishop is pinned to its king by an enemy rook. What rejects moving it off the line?",
+  "options": [
+   "A special pin rule",
+   "Bishop.canMove",
+   "Nothing; the move is legal",
+   "The same try-the-move-then-test-king-safety check"
+  ],
+  "answer": 3,
+  "why": "After the tentative move, the rook attacks the king, so the move is undone and rejected."
+ },
+ {
+  "q": "How do you test whether a square is attacked by black?",
+  "options": [
+   "Check only the black queen",
+   "Ask whether any black piece's canMove reaches that square",
+   "Look at the move history",
+   "Check adjacent squares only"
+  ],
+  "answer": 1,
+  "why": "Every attacker's own movement rule already describes which squares it threatens."
+ },
+ {
+  "q": "White is not in check but has no legal move. What is the result?",
+  "options": [
+   "Checkmate, white loses",
+   "Stalemate, a draw",
+   "White skips a turn",
+   "Black loses"
+  ],
+  "answer": 1,
+  "why": "No legal move without being in check is stalemate."
+ },
+ {
+  "q": "Which extra state does castling need on pieces?",
+  "options": [
+   "A score",
+   "A timer",
+   "A list of captured pieces",
+   "A hasMoved flag"
+  ],
+  "answer": 3,
+  "why": "Castling is illegal once the king or that rook has moved."
+ },
+ {
+  "q": "Which pattern makes undo straightforward?",
+  "options": [
+   "Command: each Move can apply and reverse itself",
+   "Singleton",
+   "Factory",
+   "Adapter"
+  ],
+  "answer": 0,
+  "why": "A move object that stores everything it changed can undo exactly what it did."
+ },
+ {
+  "q": "What does en passant need that ordinary captures do not?",
+  "options": [
+   "The clock",
+   "The player's rating",
+   "The last move made",
+   "A second board"
+  ],
+  "answer": 2,
+  "why": "It is only allowed right after the enemy pawn's two-square move, which the history tells you."
+ },
+ {
+  "q": "In an online game, who should validate moves?",
+  "options": [
+   "Each client",
+   "Spectators",
+   "Nobody",
+   "The server, which holds the authoritative game"
+  ],
+  "answer": 3,
+  "why": "Clients can be modified, so the server must run the rules and own the state."
+ },
+ {
+  "q": "Why is the knight's rule simply |dr| × |dc| == 2?",
+  "options": [
+   "Knights move one square",
+   "The only ways to get 2 are (1,2) and (2,1), the L-shape",
+   "It checks the path",
+   "It handles captures"
+  ],
+  "answer": 1,
+  "why": "An L-shaped jump changes one coordinate by 1 and the other by 2, and knights do not need a clear path."
+ }
+]

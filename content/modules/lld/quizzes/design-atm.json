@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which pattern fits an ATM where the same button behaves differently at each step?",
+  "options": [
+   "Observer",
+   "Builder",
+   "State",
+   "Proxy"
+  ],
+  "answer": 2,
+  "why": "Each session step is a state class that answers every action in its own way."
+ },
+ {
+  "q": "A customer presses Withdraw before inserting a card. Who handles that?",
+  "options": [
+   "IdleState.withdraw, which says to insert a card",
+   "An if-check at the top of every Atm method",
+   "The bank",
+   "The cash dispenser"
+  ],
+  "answer": 0,
+  "why": "The current state answers the action, so no scattered checks are needed."
+ },
+ {
+  "q": "Where should account balances live?",
+  "options": [
+   "In the ATM's memory",
+   "On the card chip",
+   "In the cash dispenser",
+   "At the bank; the ATM asks it to debit"
+  ],
+  "answer": 3,
+  "why": "Balances must be the same across every ATM and channel, so the bank owns them."
+ },
+ {
+  "q": "What is the right order inside withdraw?",
+  "options": [
+   "Dispense, then debit",
+   "Plan notes, then debit, then dispense",
+   "Debit, then check notes",
+   "Debit and dispense at the same time"
+  ],
+  "answer": 1,
+  "why": "Checking the drawer first avoids charging for an amount the ATM cannot pay."
+ },
+ {
+  "q": "The drawer has one 500 and three 200s. A customer asks for 600. What does pure greedy do?",
+  "options": [
+   "Gives three 200s",
+   "Takes the 500, cannot make 100, and refuses",
+   "Gives 500 and an IOU",
+   "Crashes"
+  ],
+  "answer": 1,
+  "why": "Greedy commits to the 500 first; a small fallback search would find three 200s."
+ },
+ {
+  "q": "The bank debits the account but the dispenser jams. What should happen?",
+  "options": [
+   "Nothing; the customer can call the bank",
+   "Dispense double next time",
+   "Delete the transaction log",
+   "Send a reversal for that transaction id, retrying from the journal until confirmed"
+  ],
+  "answer": 3,
+  "why": "The journal plus an idempotent reversal makes sure the customer is not charged for cash they never got."
+ },
+ {
+  "q": "Why does every bank call carry the transaction id?",
+  "options": [
+   "So retried debits or reversals are applied at most once",
+   "For receipts only",
+   "To speed up the network",
+   "It is not needed"
+  ],
+  "answer": 0,
+  "why": "Idempotent requests make retries safe."
+ },
+ {
+  "q": "The network drops during the debit call. Should the ATM dispense?",
+  "options": [
+   "Yes, assume success",
+   "Yes, but only half",
+   "No; mark it uncertain and check with the bank, reversing if needed",
+   "Dispense and charge twice later"
+  ],
+  "answer": 2,
+  "why": "The ATM cannot know if the debit happened, so it must not give cash until it finds out."
+ },
+ {
+  "q": "What happens on the third wrong PIN in this design?",
+  "options": [
+   "The ATM shuts down",
+   "The PIN is reset",
+   "The customer gets three more tries",
+   "The card is kept and the session goes back to Idle"
+  ],
+  "answer": 3,
+  "why": "Keeping the card stops someone guessing PINs on a stolen card."
+ },
+ {
+  "q": "Why put hardware behind interfaces like CardReader and BankService?",
+  "options": [
+   "It is required by law",
+   "So tests can use fakes and simulate jams and network failures",
+   "To make the code longer",
+   "Hardware has no drivers"
+  ],
+  "answer": 1,
+  "why": "The logic can then be tested without a real machine."
+ }
+]

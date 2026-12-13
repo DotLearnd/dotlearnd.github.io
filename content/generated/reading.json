@@ -2392,6 +2392,72 @@
     "lesson": "concurrency-and-thread-safety-in-lld"
    },
    {
+    "title": "Wikipedia: Snakes and ladders",
+    "url": "https://en.wikipedia.org/wiki/Snakes_and_ladders",
+    "note": "",
+    "lesson": "design-snakes-and-ladders"
+   },
+   {
+    "title": "Refactoring.Guru: Chain of Responsibility",
+    "url": "https://refactoring.guru/design-patterns/chain-of-responsibility",
+    "note": "",
+    "lesson": "design-snakes-and-ladders"
+   },
+   {
+    "title": "Martin Fowler: Inversion of Control Containers and the Dependency Injection pattern",
+    "url": "https://martinfowler.com/articles/injection.html",
+    "note": "",
+    "lesson": "design-snakes-and-ladders"
+   },
+   {
+    "title": "Refactoring.Guru: Strategy pattern",
+    "url": "https://refactoring.guru/design-patterns/strategy",
+    "note": "",
+    "lesson": "design-library-management"
+   },
+   {
+    "title": "Refactoring.Guru: Observer pattern",
+    "url": "https://refactoring.guru/design-patterns/observer",
+    "note": "",
+    "lesson": "design-library-management"
+   },
+   {
+    "title": "Wikipedia: Optimistic concurrency control",
+    "url": "https://en.wikipedia.org/wiki/Optimistic_concurrency_control",
+    "note": "",
+    "lesson": "design-library-management"
+   },
+   {
+    "title": "Python docs: Logging HOWTO",
+    "url": "https://docs.python.org/3/howto/logging.html",
+    "note": "",
+    "lesson": "design-logger"
+   },
+   {
+    "title": "Apache Log4j 2: Architecture",
+    "url": "https://logging.apache.org/log4j/2.x/manual/architecture.html",
+    "note": "",
+    "lesson": "design-logger"
+   },
+   {
+    "title": "Refactoring.Guru: State pattern",
+    "url": "https://refactoring.guru/design-patterns/state",
+    "note": "",
+    "lesson": "design-atm"
+   },
+   {
+    "title": "Wikipedia: Change-making problem",
+    "url": "https://en.wikipedia.org/wiki/Change-making_problem",
+    "note": "",
+    "lesson": "design-atm"
+   },
+   {
+    "title": "Stripe docs: Idempotent requests",
+    "url": "https://docs.stripe.com/api/idempotent_requests",
+    "note": "",
+    "lesson": "design-atm"
+   },
+   {
     "title": "Python docs: threading.Lock",
     "url": "https://docs.python.org/3/library/threading.html#lock-objects",
     "note": "",
@@ -2404,10 +2470,10 @@
     "lesson": "design-parking-lot"
    },
    {
-    "title": "Refactoring.Guru: Strategy pattern",
-    "url": "https://refactoring.guru/design-patterns/strategy",
+    "title": "Wikipedia: State pattern",
+    "url": "https://en.wikipedia.org/wiki/State_pattern",
     "note": "",
-    "lesson": "design-parking-lot"
+    "lesson": "design-vending-machine"
    },
    {
     "title": "Wikipedia: Elevator algorithm (SCAN)",
@@ -2420,30 +2486,6 @@
     "url": "https://en.wikipedia.org/wiki/LOOK_algorithm",
     "note": "",
     "lesson": "design-elevator-system"
-   },
-   {
-    "title": "Refactoring.Guru: State pattern",
-    "url": "https://refactoring.guru/design-patterns/state",
-    "note": "",
-    "lesson": "design-elevator-system"
-   },
-   {
-    "title": "Python docs: Floating-point arithmetic issues and limitations",
-    "url": "https://docs.python.org/3/tutorial/floatingpoint.html",
-    "note": "",
-    "lesson": "design-splitwise"
-   },
-   {
-    "title": "Java docs: BigDecimal",
-    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/math/BigDecimal.html",
-    "note": "",
-    "lesson": "design-splitwise"
-   },
-   {
-    "title": "Python docs: heapq",
-    "url": "https://docs.python.org/3/library/heapq.html",
-    "note": "",
-    "lesson": "design-splitwise"
    },
    {
     "title": "LeetCode: LRU Cache problem",
@@ -2470,6 +2512,24 @@
     "lesson": "design-lru-cache-and-rate-limiter"
    },
    {
+    "title": "Python docs: Floating-point arithmetic issues and limitations",
+    "url": "https://docs.python.org/3/tutorial/floatingpoint.html",
+    "note": "",
+    "lesson": "design-splitwise"
+   },
+   {
+    "title": "Java docs: BigDecimal",
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/math/BigDecimal.html",
+    "note": "",
+    "lesson": "design-splitwise"
+   },
+   {
+    "title": "Python docs: heapq",
+    "url": "https://docs.python.org/3/library/heapq.html",
+    "note": "",
+    "lesson": "design-splitwise"
+   },
+   {
     "title": "PostgreSQL docs: Explicit locking (row-level locks, FOR UPDATE)",
     "url": "https://www.postgresql.org/docs/current/explicit-locking.html",
     "note": "",
@@ -2488,16 +2548,52 @@
     "lesson": "design-bookmyshow"
    },
    {
-    "title": "Wikipedia: State pattern",
-    "url": "https://en.wikipedia.org/wiki/State_pattern",
+    "title": "FIDE Laws of Chess",
+    "url": "https://handbook.fide.com/chapter/E012023",
     "note": "",
-    "lesson": "design-vending-machine"
+    "lesson": "design-chess"
    },
    {
-    "title": "Wikipedia: Change-making problem",
-    "url": "https://en.wikipedia.org/wiki/Change-making_problem",
+    "title": "Refactoring.Guru: Command pattern",
+    "url": "https://refactoring.guru/design-patterns/command",
     "note": "",
-    "lesson": "design-vending-machine"
+    "lesson": "design-chess"
+   },
+   {
+    "title": "Chess Programming Wiki: Move generation",
+    "url": "https://www.chessprogramming.org/Move_Generation",
+    "note": "",
+    "lesson": "design-chess"
+   },
+   {
+    "title": "Wikipedia: Interval (mathematics), half-open intervals",
+    "url": "https://en.wikipedia.org/wiki/Interval_(mathematics",
+    "note": ")",
+    "lesson": "design-hotel-booking"
+   },
+   {
+    "title": "PostgreSQL docs: Exclusion constraints",
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html#DDL-CONSTRAINTS-EXCLUSION",
+    "note": "",
+    "lesson": "design-hotel-booking"
+   },
+   {
+    "title": "Uber Engineering: H3, a hexagonal hierarchical geospatial indexing system",
+    "url": "https://www.uber.com/blog/h3/",
+    "note": "",
+    "lesson": "design-cab-booking"
+   },
+   {
+    "title": "Wikipedia: Compare-and-swap",
+    "url": "https://en.wikipedia.org/wiki/Compare-and-swap",
+    "note": "",
+    "lesson": "design-cab-booking"
+   },
+   {
+    "title": "Martin Fowler: Domain events",
+    "url": "https://martinfowler.com/eaaDev/DomainEvent.html",
+    "note": "",
+    "lesson": "design-food-delivery"
    }
   ],
   "ml": [

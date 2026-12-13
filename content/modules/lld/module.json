@@ -10,15 +10,35 @@
       ]
     },
     {
+      "title": "Warm-up designs",
+      "blurb": "Smaller designs that are often a first LLD round: clean classes, one main pattern each, and code you can finish in the time.",
+      "articles": [
+        "design-snakes-and-ladders",
+        "design-library-management",
+        "design-logger",
+        "design-atm"
+      ]
+    },
+    {
       "title": "Classic designs",
       "blurb": "The designs interviewers ask most, each worked from requirements to entities, classes, code and extension questions.",
       "articles": [
         "design-parking-lot",
+        "design-vending-machine",
         "design-elevator-system",
-        "design-splitwise",
         "design-lru-cache-and-rate-limiter",
-        "design-bookmyshow",
-        "design-vending-machine"
+        "design-splitwise",
+        "design-bookmyshow"
+      ]
+    },
+    {
+      "title": "Real-world apps",
+      "blurb": "Designs modelled on apps you use every day, where several actors share one object and concurrency matters.",
+      "articles": [
+        "design-chess",
+        "design-hotel-booking",
+        "design-cab-booking",
+        "design-food-delivery"
       ]
     }
   ]

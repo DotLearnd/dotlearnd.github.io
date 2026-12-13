@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Two riders request at the same moment and the same driver is nearest to both. What prevents a double assignment?",
+  "options": [
+   "Asking the driver",
+   "Sorting drivers twice",
+   "An atomic compare-and-set from AVAILABLE to ON_TRIP",
+   "Nothing is needed"
+  ],
+  "answer": 2,
+  "why": "Only one request can win the status change; the other tries the next driver."
+ },
+ {
+  "q": "Which pattern makes 'nearest driver' versus 'best rated driver' a swappable choice?",
+  "options": [
+   "Strategy",
+   "Singleton",
+   "Facade",
+   "Prototype"
+  ],
+  "answer": 0,
+  "why": "Each ranking rule is its own MatchingStrategy class."
+ },
+ {
+  "q": "The driver app sends 'end trip' for a trip that was cancelled. What should happen?",
+  "options": [
+   "The trip is completed",
+   "The fare is doubled",
+   "The rider is charged anyway",
+   "The transition check rejects it"
+  ],
+  "answer": 3,
+  "why": "Every change goes through one method that checks the allowed-transitions table."
+ },
+ {
+  "q": "A driver declines an offer. What next?",
+  "options": [
+   "Cancel the trip",
+   "Release the driver to AVAILABLE and offer the next candidate",
+   "Assign anyway",
+   "Block the driver"
+  ],
+  "answer": 1,
+  "why": "Declines and timeouts move on down the ranked list."
+ },
+ {
+  "q": "Base 40, 12 per km, 1 per minute. A 5 km, 20 minute Mini trip without surge costs what?",
+  "options": [
+   "100",
+   "120",
+   "110",
+   "130"
+  ],
+  "answer": 1,
+  "why": "40 + 60 + 20 = 120."
+ },
+ {
+  "q": "Where should the surge multiplier be fixed for a trip?",
+  "options": [
+   "At the end of the trip",
+   "Chosen by the driver",
+   "Never stored",
+   "Stamped on the trip when it is requested"
+  ],
+  "answer": 3,
+  "why": "The rider should pay the multiplier they were shown."
+ },
+ {
+  "q": "How do real systems find nearby drivers quickly?",
+  "options": [
+   "Index drivers by location cells such as geohash or H3 and search nearby cells",
+   "Scan every driver",
+   "Ask riders",
+   "Use alphabetical order"
+  ],
+  "answer": 0,
+  "why": "Only drivers in neighbouring cells are checked."
+ },
+ {
+  "q": "Why should trip events like TripCompleted be published instead of calling services directly?",
+  "options": [
+   "Events are faster",
+   "It is required by mobile apps",
+   "Notifications, receipts and analytics can subscribe without the trip code knowing them",
+   "To avoid storing trips"
+  ],
+  "answer": 2,
+  "why": "The Observer pattern keeps the trip logic independent."
+ },
+ {
+  "q": "A Sedan driver is closest but the rider asked for a Mini. Who gets the offer?",
+  "options": [
+   "The Sedan driver",
+   "Both",
+   "Nobody",
+   "The nearest available Mini driver"
+  ],
+  "answer": 3,
+  "why": "Candidates are filtered by vehicle type before ranking."
+ },
+ {
+  "q": "A card payment fails after a completed trip. What is a sensible state?",
+  "options": [
+   "Delete the trip",
+   "Keep it completed but unpaid, and ask the rider to settle before the next ride",
+   "Mark the driver as unpaid forever",
+   "Start the trip again"
+  ],
+  "answer": 1,
+  "why": "The ride happened, so payment is a separate step that can be retried."
+ }
+]

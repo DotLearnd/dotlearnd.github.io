@@ -1590,6 +1590,48 @@
      ]
     },
     {
+     "title": "Warm-up designs",
+     "blurb": "Smaller designs that are often a first LLD round: clean classes, one main pattern each, and code you can finish in the time.",
+     "articles": [
+      {
+       "slug": "design-snakes-and-ladders",
+       "title": "Design snakes and ladders",
+       "summary": "Design a snakes and ladders game with a board of jumps, a pluggable dice, a turn queue and clear win rules, then extend it to several dice, custom boards and an online version.",
+       "level": "beginner",
+       "minutes": 12,
+       "quiz": 10,
+       "diagrams": 1
+      },
+      {
+       "slug": "design-library-management",
+       "title": "Design a library management system",
+       "summary": "Design a library system that separates a book title from its physical copies, handles borrowing, returns, holds queues and late fines, and stays correct when two members reach for the last copy at once.",
+       "level": "beginner",
+       "minutes": 14,
+       "quiz": 10,
+       "diagrams": 1
+      },
+      {
+       "slug": "design-logger",
+       "title": "Design a logging framework",
+       "summary": "Design a logging library with log levels, pluggable formatters and outputs, a chain of handlers, a thread-safe shared logger and an asynchronous queue so that logging never slows the application down.",
+       "level": "intermediate",
+       "minutes": 14,
+       "quiz": 10,
+       "diagrams": 1
+      },
+      {
+       "slug": "design-atm",
+       "title": "Design an ATM",
+       "summary": "Design an ATM with the State pattern for card, PIN and transaction steps, a cash dispenser that picks notes greedily, and a bank interface that keeps withdrawals safe when the network or the cash drawer fails.",
+       "level": "intermediate",
+       "minutes": 15,
+       "quiz": 10,
+       "diagrams": 1
+      }
+     ]
+    },
+    {
      "title": "Classic designs",
      "blurb": "The designs interviewers ask most, each worked from requirements to entities, classes, code and extension questions.",
      "articles": [
@@ -1603,6 +1645,15 @@
        "diagrams": 1
       },
       {
+       "slug": "design-vending-machine",
+       "title": "Design a vending machine (state pattern)",
+       "summary": "Design a vending machine whose behaviour changes with its state, using the State pattern for idle, collecting money and out-of-service modes, with change-making, refunds and the extension questions interviewers ask.",
+       "level": "intermediate",
+       "minutes": 15,
+       "quiz": 7,
+       "diagrams": 1
+      },
+      {
        "slug": "design-elevator-system",
        "title": "Design an elevator system",
        "summary": "Model a multi-elevator building with hall and car calls, a dispatcher that assigns calls through a strategy, the LOOK scheduling algorithm, elevator states, and the extension questions interviewers ask.",
@@ -1610,15 +1661,6 @@
        "minutes": 16,
        "quiz": 7,
        "diagrams": 1
-      },
-      {
-       "slug": "design-splitwise",
-       "title": "Design Splitwise (expense sharing)",
-       "summary": "Design an expense-sharing app with equal, exact and percentage splits, a balance ledger kept in integer paise, and a debt-simplification algorithm, with the extension questions interviewers ask.",
-       "level": "intermediate",
-       "minutes": 16,
-       "quiz": 7,
-       "diagrams": 2
       },
       {
        "slug": "design-lru-cache-and-rate-limiter",
@@ -1630,6 +1672,15 @@
        "diagrams": 2
       },
       {
+       "slug": "design-splitwise",
+       "title": "Design Splitwise (expense sharing)",
+       "summary": "Design an expense-sharing app with equal, exact and percentage splits, a balance ledger kept in integer paise, and a debt-simplification algorithm, with the extension questions interviewers ask.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 7,
+       "diagrams": 2
+      },
+      {
        "slug": "design-bookmyshow",
        "title": "Design BookMyShow (movie ticket booking)",
        "summary": "Design a movie ticket booking system with theatres, shows and seats, and solve the real problem in this question: holding seats for a few minutes and making sure two people can never book the same seat.",
@@ -1637,14 +1688,47 @@
        "minutes": 18,
        "quiz": 7,
        "diagrams": 1
+      }
+     ]
+    },
+    {
+     "title": "Real-world apps",
+     "blurb": "Designs modelled on apps you use every day, where several actors share one object and concurrency matters.",
+     "articles": [
+      {
+       "slug": "design-chess",
+       "title": "Design a chess game",
+       "summary": "Design a two-player chess game with polymorphic pieces, a board, turn handling and move validation that rejects moves leaving your king in check, then extend it with checkmate, special moves, undo and timers.",
+       "level": "intermediate",
+       "minutes": 16,
+       "quiz": 10,
+       "diagrams": 1
       },
       {
-       "slug": "design-vending-machine",
-       "title": "Design a vending machine (state pattern)",
-       "summary": "Design a vending machine whose behaviour changes with its state, using the State pattern for idle, collecting money and out-of-service modes, with change-making, refunds and the extension questions interviewers ask.",
+       "slug": "design-hotel-booking",
+       "title": "Design a hotel booking system",
+       "summary": "Design a hotel reservation system around date ranges: search free rooms by type, book without double booking, price stays with pluggable rules, and handle holds, cancellations and check-in.",
        "level": "intermediate",
        "minutes": 15,
-       "quiz": 7,
+       "quiz": 10,
+       "diagrams": 1
+      },
+      {
+       "slug": "design-cab-booking",
+       "title": "Design a cab booking app",
+       "summary": "Design the classes behind a ride app: riders, drivers and trips, a trip state machine, a pluggable driver-matching strategy, fare calculation with surge, and safe assignment when two riders want the same driver.",
+       "level": "intermediate",
+       "minutes": 15,
+       "quiz": 10,
+       "diagrams": 1
+      },
+      {
+       "slug": "design-food-delivery",
+       "title": "Design a food delivery app",
+       "summary": "Design the classes behind a food delivery app: restaurants, menus and carts, an order state machine shared by customer, restaurant and rider, rider assignment, and price breakdowns with fees, taxes and coupons.",
+       "level": "intermediate",
+       "minutes": 15,
+       "quiz": 10,
        "diagrams": 1
       }
      ]

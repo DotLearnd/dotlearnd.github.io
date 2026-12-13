@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Why can snakes and ladders share one map?",
+  "options": [
+   "Ladders are rarer",
+   "Maps are faster than lists",
+   "Both send a player from one square to another",
+   "Snakes do not need storing"
+  ],
+  "answer": 2,
+  "why": "A single start-to-end lookup handles both; only the direction differs."
+ },
+ {
+  "q": "How do you test a game whose dice are random?",
+  "options": [
+   "Inject a Dice interface and use a fixed sequence in tests",
+   "Run it many times and hope",
+   "Seed the clock",
+   "Test only the board"
+  ],
+  "answer": 0,
+  "why": "Dependency injection lets tests replay an exact game."
+ },
+ {
+  "q": "Which structure fits taking turns?",
+  "options": [
+   "A stack",
+   "A set",
+   "A heap by score",
+   "A queue: take from the front, add to the back"
+  ],
+  "answer": 3,
+  "why": "Players rotate in order, and a queue makes extra turns and removals simple."
+ },
+ {
+  "q": "A player on 28 of a 30-square board rolls a 5. Under the usual rule, where do they end?",
+  "options": [
+   "30",
+   "28, they stay put",
+   "3, wrapping around",
+   "27, bouncing back"
+  ],
+  "answer": 1,
+  "why": "An overshoot means no move under the exact-finish rule."
+ },
+ {
+  "q": "How do you give an extra turn on a six?",
+  "options": [
+   "Roll twice every turn",
+   "Put the player back at the front of the queue instead of the back",
+   "Add 6 to their square again",
+   "Skip the next player"
+  ],
+  "answer": 1,
+  "why": "The queue position decides who plays next."
+ },
+ {
+  "q": "Which board is invalid?",
+  "options": [
+   "A ladder from 4 to 25",
+   "A snake from 40 to 3",
+   "A board with no snakes",
+   "A snake starting on the last square"
+  ],
+  "answer": 3,
+  "why": "Nobody could ever win if the last square sends them down."
+ },
+ {
+  "q": "Why reject a jump that ends where another jump starts?",
+  "options": [
+   "It makes chained or looping jumps that are confusing or infinite",
+   "It looks untidy",
+   "Maps cannot store it",
+   "It is allowed in all versions"
+  ],
+  "answer": 0,
+  "why": "Validation at setup avoids loops like 10 to 20 and 20 to 10."
+ },
+ {
+  "q": "How do you add many house rules without bloating the turn method?",
+  "options": [
+   "Add if-statements for each",
+   "Copy the Game class per rule",
+   "Make each rule an object with hooks the turn calls in order",
+   "Use global flags"
+  ],
+  "answer": 2,
+  "why": "A small chain of rule objects means a new rule is a new class."
+ },
+ {
+  "q": "In an online version, who should roll the dice?",
+  "options": [
+   "Each client",
+   "The first player",
+   "A random client",
+   "The server"
+  ],
+  "answer": 3,
+  "why": "Clients could fake rolls, so the server owns the game and rolls."
+ },
+ {
+  "q": "How would you support two dice?",
+  "options": [
+   "Rewrite the Game",
+   "A MultiDice that implements Dice and returns the total",
+   "Double the board size",
+   "Roll the same die twice in the game loop"
+  ],
+  "answer": 1,
+  "why": "The game only needs a total from roll(), so the change stays inside the dice."
+ }
+]

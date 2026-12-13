@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Stays are [checkIn, checkOut). When do stays a and b on the same room clash?",
+  "options": [
+   "a.checkIn == b.checkIn",
+   "a.checkOut <= b.checkIn",
+   "a.checkIn < b.checkOut and b.checkIn < a.checkOut",
+   "Only if both start on a weekend"
+  ],
+  "answer": 2,
+  "why": "Each must start before the other ends."
+ },
+ {
+  "q": "Guest A checks out on the 12th and guest B checks in on the 12th. Do they clash?",
+  "options": [
+   "No, because the check-out day is not a night stayed",
+   "Yes",
+   "Only for suites",
+   "Only if A is late"
+  ],
+  "answer": 0,
+  "why": "Half-open ranges leave the check-out day free."
+ },
+ {
+  "q": "What does a guest usually book online?",
+  "options": [
+   "A specific room number",
+   "A floor",
+   "A bed",
+   "A room type for a date range, with the room assigned at check-in"
+  ],
+  "answer": 3,
+  "why": "It lets the hotel move guests between identical rooms."
+ },
+ {
+  "q": "Why create a held booking before payment?",
+  "options": [
+   "To charge a fee",
+   "So nobody else can take the room while the guest pays; it expires if they do not",
+   "To send marketing emails",
+   "It is required by banks"
+  ],
+  "answer": 1,
+  "why": "Without a hold, two guests can pay for the same last room."
+ },
+ {
+  "q": "Which table design makes double booking impossible in the database?",
+  "options": [
+   "One row per booking with no constraint",
+   "One row per room per night with a unique key on (room, night)",
+   "A JSON column of dates",
+   "A cache of free rooms"
+  ],
+  "answer": 1,
+  "why": "Any second insert for the same room and night fails the unique check."
+ },
+ {
+  "q": "Weekday rate 4000, weekend nights 25% more. What do Friday, Saturday and Sunday nights cost?",
+  "options": [
+   "12000",
+   "13000",
+   "15000",
+   "14000"
+  ],
+  "answer": 3,
+  "why": "4000 + 5000 + 5000."
+ },
+ {
+  "q": "Why save the final price on the booking?",
+  "options": [
+   "So later rate changes never alter what the guest was charged",
+   "To save CPU",
+   "Prices never change",
+   "For search ranking"
+  ],
+  "answer": 0,
+  "why": "A booking is a contract at the price shown."
+ },
+ {
+  "q": "How do you add a festival surcharge?",
+  "options": [
+   "Edit the booking method",
+   "Change every room's base rate by hand",
+   "Add a new pricing rule to the list the service applies",
+   "Create a new room type"
+  ],
+  "answer": 2,
+  "why": "Rules are pluggable strategies, so booking code does not change."
+ },
+ {
+  "q": "A guarded inventory update books a 3-night stay but changes only 2 rows. What does that mean?",
+  "options": [
+   "Success",
+   "The database is slow",
+   "Two guests share the room",
+   "One night had no free room, so the booking must roll back"
+  ],
+  "answer": 3,
+  "why": "Every night must be reserved, or none."
+ },
+ {
+  "q": "Where does the cancellation policy belong?",
+  "options": [
+   "On the hotel only",
+   "With the rate, copied onto the booking at sale",
+   "In the UI",
+   "Nowhere"
+  ],
+  "answer": 1,
+  "why": "Different rates have different refund rules, and the guest's rule is fixed when they book."
+ }
+]

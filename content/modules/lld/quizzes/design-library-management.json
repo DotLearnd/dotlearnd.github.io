@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Why model BookCopy separately from Book?",
+  "options": [
+   "It saves memory",
+   "Books cannot have authors otherwise",
+   "Each physical copy has its own barcode, status and history",
+   "Search needs it"
+  ],
+  "answer": 2,
+  "why": "A quantity field cannot tell you which copy a member has or which one was lost."
+ },
+ {
+  "q": "Holds should queue per what?",
+  "options": [
+   "Per title (Book), since any copy will do",
+   "Per copy",
+   "Per librarian",
+   "Per shelf"
+  ],
+  "answer": 0,
+  "why": "A member waiting for Clean Code does not care which copy they get."
+ },
+ {
+  "q": "A copy is returned and two members are waiting. What happens?",
+  "options": [
+   "It goes back on the shelf",
+   "Both are notified and the fastest wins",
+   "The newest hold gets it",
+   "It goes to the hold shelf for the first member in the queue"
+  ],
+  "answer": 3,
+  "why": "Holds are first come, first served."
+ },
+ {
+  "q": "Which pattern lets students and staff have different loan limits without if-statements everywhere?",
+  "options": [
+   "Singleton",
+   "Strategy: a LendingPolicy per membership type",
+   "Decorator",
+   "Iterator"
+  ],
+  "answer": 1,
+  "why": "The service asks the member's policy, so each type's rules live in one object."
+ },
+ {
+  "q": "Which SQL makes 'borrow the last copy' safe across several servers?",
+  "options": [
+   "SELECT then UPDATE in two calls",
+   "UPDATE … SET status='on_loan' WHERE barcode=? AND status='available'",
+   "DELETE the copy",
+   "A full table lock for every read"
+  ],
+  "answer": 1,
+  "why": "Only one request can change the row from available, so the database picks one winner."
+ },
+ {
+  "q": "A book due on the 15th is returned on the 18th with a fine of 10 per day. What is the fine?",
+  "options": [
+   "10",
+   "20",
+   "40",
+   "30"
+  ],
+  "answer": 3,
+  "why": "Three days late times 10."
+ },
+ {
+  "q": "How should the lending code send 'your hold is ready' emails?",
+  "options": [
+   "Publish an event that a notification service subscribes to",
+   "Call the email server directly inside borrow",
+   "Make the librarian email by hand",
+   "Store it and never send"
+  ],
+  "answer": 0,
+  "why": "The Observer pattern keeps lending logic independent of how members are notified."
+ },
+ {
+  "q": "What happens to a hold-shelf copy the member never collects?",
+  "options": [
+   "It stays forever",
+   "It is marked lost",
+   "A scheduled job expires it and passes it to the next in the queue or makes it available",
+   "It is deleted"
+  ],
+  "answer": 2,
+  "why": "Hold shelf entries need an expiry so copies are not stuck."
+ },
+ {
+  "q": "How would you add e-books?",
+  "options": [
+   "Give them a fake barcode",
+   "Store them as DVDs",
+   "They cannot be added",
+   "Generalise to Item; e-book availability becomes a licence count"
+  ],
+  "answer": 3,
+  "why": "There is no physical copy, so availability is based on how many licences are in use."
+ },
+ {
+  "q": "Where should search logic live?",
+  "options": [
+   "Spread across Book and Member",
+   "In a Catalogue with indexes, called by the Library",
+   "In the UI only",
+   "In the Loan class"
+  ],
+  "answer": 1,
+  "why": "One class owns search, so moving to a search engine later changes nothing else."
+ }
+]

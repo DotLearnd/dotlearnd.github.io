@@ -1,0 +1,112 @@
+[
+ {
+  "q": "A customer adds a pizza while the cart has dosas from another restaurant. What should happen?",
+  "options": [
+   "Add it and split the order silently",
+   "Replace the dosas without asking",
+   "Refuse, or ask them to start a new cart",
+   "Charge double delivery"
+  ],
+  "answer": 2,
+  "why": "One order is cooked by one kitchen and picked up from one place."
+ },
+ {
+  "q": "Why copy item prices into the order when it is placed?",
+  "options": [
+   "So later menu price changes never alter past orders or refunds",
+   "To save a database join",
+   "Prices never change",
+   "Restaurants require it"
+  ],
+  "answer": 0,
+  "why": "The order is a record of what was sold, at the price paid."
+ },
+ {
+  "q": "What does each allowed transition record besides from and to states?",
+  "options": [
+   "The time zone",
+   "The rider's rating",
+   "The coupon",
+   "Which actor may perform it"
+  ],
+  "answer": 3,
+  "why": "A customer cannot mark food ready and a rider cannot accept for the restaurant."
+ },
+ {
+  "q": "The restaurant tries to move an order from PLACED straight to READY. What happens?",
+  "options": [
+   "It works",
+   "It is refused because the transition is not allowed",
+   "The order is cancelled",
+   "The rider is assigned"
+  ],
+  "answer": 1,
+  "why": "Only listed transitions are valid, so steps cannot be skipped."
+ },
+ {
+  "q": "Items total 320, a coupon gives 50 off at 300 or more, and tax is 5% after discount. What is the tax?",
+  "options": [
+   "16",
+   "13",
+   "15",
+   "10"
+  ],
+  "answer": 1,
+  "why": "5% of 270 is 13.5, rounded down to 13."
+ },
+ {
+  "q": "When is a good time to assign a rider?",
+  "options": [
+   "Right when the customer opens the app",
+   "After the food is delivered",
+   "Only when the customer calls",
+   "So that their trip to the restaurant matches the remaining cooking time"
+  ],
+  "answer": 3,
+  "why": "Assigning too early wastes rider time; too late leaves food waiting."
+ },
+ {
+  "q": "How do you add a small-order fee under 150?",
+  "options": [
+   "Add one more pricing rule to the list",
+   "Edit every order by hand",
+   "Change the menu prices",
+   "Create a new restaurant type"
+  ],
+  "answer": 0,
+  "why": "Pricing is a sequence of small rules, so new fees are new rules."
+ },
+ {
+  "q": "An order stays PLACED because the restaurant never responds. What should the system do?",
+  "options": [
+   "Wait forever",
+   "Deliver it anyway",
+   "A scheduled job cancels it after a limit and refunds the customer",
+   "Assign another restaurant silently"
+  ],
+  "answer": 2,
+  "why": "Customers should not wait on a kitchen that is not answering."
+ },
+ {
+  "q": "Which pattern drives push notifications like 'rider has arrived'?",
+  "options": [
+   "Builder",
+   "Flyweight",
+   "Bridge",
+   "Observer: services subscribe to order events"
+  ],
+  "answer": 3,
+  "why": "The order code publishes events and does not call notification code directly."
+ },
+ {
+  "q": "When is batching two orders onto one rider acceptable?",
+  "options": [
+   "Always",
+   "When both customers can still get their food within the delivery-time promise",
+   "Never",
+   "Only at night"
+  ],
+  "answer": 1,
+  "why": "Batching saves rider trips but must not make either order too late."
+ }
+]
