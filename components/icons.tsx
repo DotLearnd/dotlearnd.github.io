@@ -48,9 +48,9 @@ export function Logo({ size = 30 }: { size?: number }) {
   // LearnD's mark: steps going up, one at a time, ending in a dot.
   return (
     <svg width={size} height={size} viewBox="0 0 40 40" aria-hidden="true" className="logo">
-      <rect width="40" height="40" rx="11" fill="#4fb8a6" />
-      <path d="M10 29h6v-6h6v-6h6v-6" fill="none" stroke="#061210" strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" />
-      <circle cx="28" cy="11" r="3" fill="#061210" />
+      <rect width="40" height="40" rx="10" fill="#0f766e" />
+      <path d="M10 29h6v-6h6v-6h6v-6" fill="none" stroke="#ffffff" strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx="28" cy="11" r="3" fill="#ffffff" />
     </svg>
   );
 }

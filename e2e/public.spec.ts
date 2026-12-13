@@ -2,21 +2,22 @@
 // and a check that no page throws or fails to hydrate.
 import { test, expect, go, at, seed, onboardedState, readState } from './helpers';
 
-const NAV: { label: string; path: string; h1: RegExp }[] = [
-  { label: 'Paths', path: '/paths/', h1: /^Paths$/ },
-  { label: 'Courses', path: '/learn/', h1: /^Courses$/ },
-  { label: 'DSA', path: '/learn/dsa/', h1: /Data structures and algorithms/ },
-  { label: 'Practice', path: '/practice/', h1: /^Practice$/ },
-  { label: 'Python', path: '/code/', h1: /^Python$/ },
-  { label: 'Videos', path: '/resources/', h1: /^Free resources$/ },
-  { label: 'Companies', path: '/companies/', h1: /Company guides/ },
-  { label: 'Mock', path: '/mock/', h1: /Mock interview/ },
-  { label: 'Resume', path: '/resume/', h1: /Resume builder/ },
-  { label: 'Planner', path: '/planner/', h1: /^Planner$/ },
-  { label: 'Progress', path: '/progress/', h1: /^Progress$/ },
-  { label: 'Ranks', path: '/leaderboard/', h1: /^Leaderboard$/ },
-  { label: 'Settings', path: '/settings/', h1: /^Settings$/ },
-  { label: 'Home', path: '/', h1: /Prepare for your interview/ },
+// The side menu has five sections; each section's pages show under it once it is open.
+const NAV: { section: string; label: string; path: string; h1: RegExp }[] = [
+  { section: 'Learn', label: 'Courses', path: '/learn/', h1: /^Courses$/ },
+  { section: 'Learn', label: 'Paths', path: '/paths/', h1: /^Paths$/ },
+  { section: 'Learn', label: 'DSA path', path: '/learn/dsa/', h1: /Data structures and algorithms/ },
+  { section: 'Learn', label: 'Videos', path: '/resources/', h1: /^Free resources$/ },
+  { section: 'Practice', label: 'Problems', path: '/practice/', h1: /^Practice$/ },
+  { section: 'Practice', label: 'Python', path: '/code/', h1: /^Python$/ },
+  { section: 'Practice', label: 'Mock interview', path: '/mock/', h1: /Mock interview/ },
+  { section: 'Companies', label: 'Company guides', path: '/companies/', h1: /Company guides/ },
+  { section: 'Companies', label: 'Resume', path: '/resume/', h1: /Resume builder/ },
+  { section: 'Today', label: 'Planner', path: '/planner/', h1: /^Planner$/ },
+  { section: 'Me', label: 'Progress', path: '/progress/', h1: /^Progress$/ },
+  { section: 'Me', label: 'Leaderboard', path: '/leaderboard/', h1: /^Leaderboard$/ },
+  { section: 'Me', label: 'Settings', path: '/settings/', h1: /^Settings$/ },
+  { section: 'Today', label: 'Home', path: '/', h1: /Prepare for your interview/ },
 ];
 
 test.describe('Landing and navigation', () => {
@@ -45,13 +46,14 @@ test.describe('Landing and navigation', () => {
   });
 
   for (const n of NAV) {
-    test(`PUB-03 rail link "${n.label}" opens ${n.path}`, async ({ page }) => {
-      await go(page, n.path === '/' ? '/learn/' : '/');
+    test(`PUB-03 menu "${n.section}" then "${n.label}" opens ${n.path}`, async ({ page }) => {
+      await go(page, n.section === 'Learn' ? '/practice/' : '/learn/');
       const nav = page.getByRole('complementary', { name: 'Main' }).getByRole('navigation');
+      await nav.getByRole('link', { name: n.section, exact: true }).click();
       await nav.getByRole('link', { name: n.label, exact: true }).click();
-      await expect(page, `Sidebar "${n.label}" went to the wrong address`).toHaveURL(at(n.path));
+      await expect(page, `Menu "${n.label}" went to the wrong address`).toHaveURL(at(n.path));
       await expect(page.getByRole('heading', { level: 1, name: n.h1 }).first(), `${n.path} has no matching page heading`).toBeVisible();
-      await expect(nav.getByRole('link', { name: n.label, exact: true }), 'The current page is not highlighted in the rail').toHaveAttribute('aria-current', 'page');
+      await expect(nav.getByRole('link', { name: n.label, exact: true }), 'The current page is not highlighted in the menu').toHaveAttribute('aria-current', 'page');
     });
   }
 
@@ -74,15 +76,15 @@ test.describe('Landing and navigation', () => {
     await expect(page).toHaveURL(at('/'));
   });
 
-  test('PUB-05 theme toggle switches to light and stays after reload', async ({ page }) => {
+  test('PUB-05 theme starts light, switches to dark and stays after reload', async ({ page }) => {
     await go(page, '/');
-    await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
-    await page.getByRole('button', { name: 'Switch to light mode' }).click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
-    await page.reload();
-    await expect(page.locator('html'), 'Light theme was not kept after a reload').toHaveAttribute('data-theme', 'light');
     await page.getByRole('button', { name: 'Switch to dark mode' }).click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+    await page.reload();
+    await expect(page.locator('html'), 'Dark theme was not kept after a reload').toHaveAttribute('data-theme', 'dark');
+    await page.getByRole('button', { name: 'Switch to light mode' }).click();
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
   });
 
   test('PUB-06 sign-in link in the top bar for visitors', async ({ page }) => {

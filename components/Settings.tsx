@@ -113,7 +113,7 @@ function SettingsInner() {
 
       <section className="card section">
         <h3>Look</h3>
-        <div className="seg">{(['dark', 'light'] as const).map(t => <button key={t} aria-pressed={theme === t} onClick={() => setTheme(t)}>{t === 'dark' ? 'Dark' : 'Light'}</button>)}</div>
+        <div className="seg">{(['light', 'dark'] as const).map(t => <button key={t} aria-pressed={theme === t} onClick={() => setTheme(t)}>{t === 'dark' ? 'Dark' : 'Light'}</button>)}</div>
       </section>
 
       <section className="card section">

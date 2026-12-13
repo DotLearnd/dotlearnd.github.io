@@ -283,11 +283,11 @@ test.describe('Settings (this browser)', () => {
   test('SET-04 theme choice in Settings persists after reload', async ({ page }) => {
     await go(page, '/settings/');
     const look = page.locator('section', { has: page.getByRole('heading', { name: 'Look', exact: true }) });
-    await look.getByRole('button', { name: 'Light' }).click();
-    await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
+    await look.getByRole('button', { name: 'Dark' }).click();
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
     await page.reload();
-    await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
-    await expect(look.getByRole('button', { name: 'Light' })).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+    await expect(look.getByRole('button', { name: 'Dark' })).toHaveAttribute('aria-pressed', 'true');
   });
 
   test('SET-05 reminders section explains that an account is needed', async ({ page }) => {

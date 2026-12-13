@@ -1,0 +1,157 @@
+/* Option A, light and calm. Loaded last, so these rules win over terminal.css.
+   It turns off the template marks (grid background, monospace headings, corner brackets,
+   "##" before headings, offset shadows, glows) and draws the labelled side menu. */
+:root {
+  --heading: 'Space Grotesk Variable', 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --r: 12px;
+  --side-w: 232px;
+}
+
+/* ---------- type ---------- */
+body { background-image: none; font-family: var(--sans); }
+h1, h2, h3, h4, .big-number { font-family: var(--heading); letter-spacing: -0.015em; font-weight: 650; }
+h1 { font-weight: 700; }
+.btn, .badge, .kpi .label, .stat-pill, .step-num, .seg button, .chip-select button, .code-tabs .tabbar button,
+.viz-head .tag, .group-title, .table th, .lb-rank, .toast, .link-chip, .option .key, .cell, .tick, .module-card .count,
+.start-here .label, .roadmap-step .n, .search-link, .search-box input[type='search'], .link-btn, .crumbs, .tabs button,
+.lb-me .label, .lb-me-stats b, .mock-who, .mock-timer, .rb-block > summary, .quiz-edit legend, .option-key,
+.tile-label, .mini-number, .ring-text, .diagram-label, .pq-kind, .path-pill, .top-search kbd, .pz-streak b, .pz-badge,
+.pz-num, .pz-stepper output, .pz-result-big, .dq-answer {
+  font-family: var(--sans);
+  letter-spacing: 0;
+}
+.big-number, .lb-me-stats b, .mini-number, .pz-streak b, .dq-answer, .ring-text { font-variant-numeric: tabular-nums; }
+.kpi .label, .tile-label, .lb-me .label, .mock-who, .start-here .label, .pq-kind, .search-group h2 {
+  text-transform: none; letter-spacing: 0; font-size: 0.82rem; font-weight: 600;
+}
+.diagram-svg { font-family: var(--sans); }
+
+/* no decorative prefixes before headings and labels */
+.prose h2::before, .prose h3::before, .mod-section-head h2::before, .search-group h2::before,
+.viz-head .tag::before, .mock-msg.them .mock-who::before { content: none; }
+.prose h2 { margin-top: 2em; }
+
+/* ---------- surfaces ---------- */
+.card { background: var(--surface); border-radius: 14px; border-color: var(--border); }
+.card::before, .card::after { content: none; display: none; }
+.card.hover { transition: border-color 0.15s, box-shadow 0.15s; }
+.card.hover:hover { transform: none; border-color: var(--border-2); box-shadow: var(--shadow); }
+.feature:hover, .company-card:hover, .badge-card:hover { transform: none; }
+.feature .ic { font-family: var(--sans); }
+.article-card:hover, .option:hover:not(:disabled), .search-hit:hover, .search-hit.sel { transform: none; }
+
+/* ---------- buttons ---------- */
+.btn { border-radius: 10px; font-size: 0.93rem; font-weight: 600; }
+.btn.primary { box-shadow: none; overflow: visible; }
+.btn.primary::after { content: none; }
+.btn.primary:hover { transform: none; box-shadow: none; background: var(--gold-ink); border-color: var(--gold-ink); }
+.btn.primary:active { transform: translateY(1px); box-shadow: none; }
+[data-theme='light'] .btn.primary { box-shadow: none; }
+.btn:not(.primary):not(.ghost):hover { color: var(--text); border-color: var(--border-2); background: var(--surface-2); }
+.btn.lg { padding: 13px 22px; font-size: 1rem; border-radius: 12px; }
+
+/* ---------- quieter motion: no glows or pulsing ---------- */
+.step.current { box-shadow: 0 0 0 1.5px var(--gold); }
+.step.current .step-num { animation: none; }
+.roadmap-step.next .n { box-shadow: none; }
+.s-active { box-shadow: none; }
+.graph-svg .n-active circle { filter: none; }
+.dg-msg.cur path, .dg-node.to rect, .dg-dot { filter: none; }
+.dg-edge-cur path.glow { display: none; }
+.wizard-steps span.on { box-shadow: none; }
+.badge-card.earned .medal { box-shadow: none; }
+.badge-card.earned .medal::after { content: none; }
+.flame-live { animation: none; }
+.toast { border-left: 0; border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow); }
+.term { box-shadow: var(--shadow); }
+
+/* ---------- frame ---------- */
+.app { display: grid; grid-template-columns: var(--side-w) minmax(0, 1fr); min-height: 100vh; }
+.side {
+  position: sticky; top: 0; height: 100vh; overflow-y: auto; scrollbar-width: thin;
+  display: flex; flex-direction: column; gap: 4px; padding: 22px 14px 16px;
+  background: var(--bg-2); border-right: 1px solid var(--border); z-index: 30;
+}
+.side .brand { display: flex; align-items: center; gap: 10px; padding: 0 10px 22px; color: var(--text); }
+.side .brand:hover { text-decoration: none; }
+.brand-name { font-family: var(--heading); font-weight: 700; font-size: 1.25rem; letter-spacing: -0.02em; }
+.side .nav { display: flex; flex-direction: column; gap: 2px; }
+.nav-top {
+  display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 10px;
+  color: var(--muted); font-weight: 500; font-size: 0.95rem;
+}
+.nav-top svg { width: 20px; height: 20px; flex: none; }
+.nav-top:hover { background: var(--surface-2); color: var(--text); text-decoration: none; }
+.nav-top.on { background: var(--gold-soft); color: var(--gold-ink); font-weight: 600; }
+.nav-pages { display: flex; flex-direction: column; gap: 1px; margin: 4px 0 8px; padding-left: 22px; }
+.nav-pages a {
+  display: block; padding: 7px 12px; border-radius: 8px; border-left: 2px solid var(--border);
+  border-top-left-radius: 0; border-bottom-left-radius: 0;
+  color: var(--muted); font-size: 0.9rem;
+}
+.nav-pages a:hover { color: var(--text); background: var(--surface-2); text-decoration: none; }
+.nav-pages a.on { color: var(--gold-ink); border-left-color: var(--gold); font-weight: 600; background: transparent; }
+.side-week {
+  margin-top: auto; display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; border-radius: 12px;
+  background: var(--bg); color: var(--text);
+}
+.side-week b { font-family: var(--heading); font-size: 1.3rem; font-weight: 650; }
+.side-week:hover { text-decoration: none; background: var(--surface-2); }
+
+.topbar { height: 64px; padding: 0 32px; gap: 12px; background: color-mix(in srgb, var(--bg-2) 92%, transparent); }
+.topbar .brand { display: none; }
+.top-search { margin: 0; flex: 0 1 420px; height: 40px; padding: 0 14px; border-color: var(--border-2); background: var(--surface); }
+.top-search kbd { border-radius: 5px; }
+.stat-pill { background: var(--surface); }
+.icon-btn { border-radius: 10px; }
+.avatar { background: var(--gold); color: var(--on-gold); }
+
+/* the open section's pages, as a row of links; only on phones (the side menu shows them on wider screens) */
+.subnav { display: none; }
+.bottom-tabs { display: none; }
+
+.page { padding-top: 32px; }
+
+@media (max-width: 1100px) {
+  :root { --side-w: 208px; }
+  .topbar { padding: 0 22px; }
+}
+
+@media (max-width: 820px) {
+  html { scroll-padding-top: 110px; scroll-padding-bottom: calc(80px + env(safe-area-inset-bottom)); }
+  .app { grid-template-columns: minmax(0, 1fr); }
+  .side { display: none; }
+  .topbar { height: 56px; padding: 0 14px; gap: 10px; }
+  .topbar .brand { display: inline-grid; padding: 0; }
+  .top-search { flex: 1 1 auto; padding: 0 12px; }
+  .top-search kbd { display: none; }
+  .topbar .btn.sm { padding: 6px 10px; }
+  .subnav {
+    display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 10px 14px;
+    background: var(--bg-2); border-bottom: 1px solid var(--border);
+  }
+  .subnav::-webkit-scrollbar { display: none; }
+  .subnav a {
+    flex: none; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border-2);
+    color: var(--muted); font-size: 0.88rem; font-weight: 500; white-space: nowrap;
+  }
+  .subnav a:hover { text-decoration: none; color: var(--text); }
+  .subnav a.on { background: var(--gold-soft); border-color: var(--gold-line); color: var(--gold-ink); font-weight: 600; }
+  .bottom-tabs {
+    display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; justify-content: space-around;
+    padding: 6px 4px calc(8px + env(safe-area-inset-bottom)); background: color-mix(in srgb, var(--bg-2) 96%, transparent);
+    backdrop-filter: blur(10px); border-top: 1px solid var(--border);
+  }
+  .bottom-tabs a {
+    display: grid; justify-items: center; gap: 3px; min-width: 60px; padding: 5px 4px; border-radius: 10px;
+    color: var(--faint); font-size: 0.72rem; font-weight: 500; line-height: 1.1;
+  }
+  .bottom-tabs a.on { color: var(--gold-ink); font-weight: 600; }
+  .bottom-tabs svg { width: 22px; height: 22px; }
+  .bottom-tabs a:hover { text-decoration: none; }
+  .page { padding-top: 20px; padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+}
+
+@media (max-width: 420px) {
+  .topbar .stat-pill[title='Points'] { display: none; }
+}

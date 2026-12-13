@@ -2,32 +2,27 @@
 import { test, expect, go, at, seed, onboardedState } from './helpers';
 
 test.describe('Phone', () => {
-  test('MOB-01 bottom tabs work and More opens and closes the full menu @mobile', async ({ page }) => {
+  test('MOB-01 bottom tabs open the five sections and the page row switches pages @mobile', async ({ page }) => {
     await go(page, '/');
     const tabs = page.getByRole('navigation', { name: 'Quick links' });
     await expect(tabs, 'No bottom tabs on a phone-sized screen').toBeVisible();
-    await tabs.getByRole('link', { name: 'Courses', exact: true }).click();
+    await expect(page.getByRole('complementary', { name: 'Main' }), 'The side menu should be hidden on a phone').toBeHidden();
+    await tabs.getByRole('link', { name: 'Learn', exact: true }).click();
     await expect(page).toHaveURL(at('/learn/'));
     await expect(page.getByRole('heading', { level: 1, name: 'Courses' })).toBeVisible();
-    await expect(tabs.getByRole('link', { name: 'Courses', exact: true })).toHaveAttribute('aria-current', 'page');
-    await tabs.getByRole('link', { name: 'Paths', exact: true }).click();
+    await expect(tabs.getByRole('link', { name: 'Learn', exact: true })).toHaveAttribute('aria-current', 'page');
+    // The open section's pages sit in a row under the top bar.
+    const row = page.getByRole('navigation', { name: 'Learn pages' });
+    await row.getByRole('link', { name: 'Paths', exact: true }).click();
     await expect(page).toHaveURL(at('/paths/'));
     await expect(page.getByRole('heading', { level: 1, name: 'Paths' })).toBeVisible();
-    // The sheet is hidden (and out of the accessibility tree) until More opens it.
-    const sheet = page.locator('aside.rail');
-    const more = tabs.getByRole('button', { name: 'More' });
-    await expect(sheet).not.toHaveClass(/\bopen\b/);
-    await more.click();
-    await expect(sheet, 'More did not open the menu').toHaveClass(/\bopen\b/);
-    await expect(sheet.getByRole('link', { name: 'Companies', exact: true })).toBeInViewport();
-    await sheet.getByRole('link', { name: 'Companies', exact: true }).click();
+    await expect(row.getByRole('link', { name: 'Paths', exact: true })).toHaveAttribute('aria-current', 'page');
+    await tabs.getByRole('link', { name: 'Companies', exact: true }).click();
     await expect(page).toHaveURL(at('/companies/'));
-    await expect(sheet, 'Menu stayed open after navigating').not.toHaveClass(/\bopen\b/);
-    // Tapping outside closes it too.
-    await more.click();
-    await expect(sheet).toHaveClass(/\bopen\b/);
-    await page.locator('.scrim').click({ position: { x: 200, y: 60 } });
-    await expect(sheet).not.toHaveClass(/\bopen\b/);
+    await page.getByRole('navigation', { name: 'Companies pages' }).getByRole('link', { name: 'Resume', exact: true }).click();
+    await expect(page).toHaveURL(at('/resume/'));
+    await tabs.getByRole('link', { name: 'Me', exact: true }).click();
+    await expect(page).toHaveURL(at('/progress/'));
   });
 
   test('MOB-02 an article is readable: no sideways scrolling, code and quiz fit @mobile', async ({ page }) => {

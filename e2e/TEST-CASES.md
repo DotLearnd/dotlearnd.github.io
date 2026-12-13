@@ -22,7 +22,7 @@ Tests that are expected to fail today because of a known bug are marked **(bug)*
 |---|---|---|---|---|
 | PUB-01 | Landing page | Open `/` as a new visitor | Pitch heading, "Get started" and second call to action, no console errors. Also on a phone. | yes (public) |
 | PUB-02 | Landing visualizer | On `/`, press Next / Previous on the demo | Step counter moves forward and back | yes (public) |
-| PUB-03 | Rail links | Click each icon rail link (Home, Paths, Courses, DSA, Practice, Python, Videos, Companies, Mock, Resume, Planner, Progress, Ranks, Settings) | Each opens its page with a heading, the link is marked current | yes (public, 14 tests) |
+| PUB-03 | Side menu | Open each of the five sections (Today, Learn, Practice, Companies, Me), then click each page under it (Home, Planner, Courses, Paths, DSA path, Videos, Problems, Python, Mock interview, Company guides, Resume, Progress, Leaderboard, Settings) | Each opens its page with a heading, the page link is marked current | yes (public, 14 tests) |
 | PUB-03b | Top bar search | Click the top bar search, then press Ctrl K on another page | Both open `/search/` | yes (public) |
 | PUB-04 | 404 | Open `/no-such-page-e2e/` | HTTP 404, "Page not found" and "Go home" link that works | yes (public) |
 | PUB-05 | Theme | Press the theme button, reload | Light theme applied and kept after reload | yes (public) |
@@ -196,7 +196,7 @@ These load Pyodide (about 10 MB) from cdn.jsdelivr.net on the first run, so they
 
 | ID | Flow | Steps | Expected | Auto |
 |---|---|---|---|---|
-| MOB-01 | Bottom tabs and More | Pixel 7: tap the Courses tab, then the Paths tab, then More and a link, then More and outside | Tabs navigate and mark the current one; More opens the full menu, which closes after a tap or a tap outside | yes (mobile) |
+| MOB-01 | Bottom tabs and page row | Pixel 7: tap the Learn tab, then Paths in the page row, then the Companies tab and Resume, then the Me tab | The side menu is hidden; tabs open the five sections and mark the current one; the row under the top bar switches pages in the section | yes (mobile) |
 | MOB-02 | Article | Open a DSA article | No sideways scroll; code and quiz fit | yes (mobile) |
 | MOB-03 | Diagram | Module article with a diagram | Fits the screen | yes (mobile) |
 | MOB-04 | Dashboard / planner | Open both | Usable, no overflow | yes (mobile) |
