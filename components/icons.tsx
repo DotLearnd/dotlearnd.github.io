@@ -55,3 +55,4 @@ export function Logo({ size = 30 }: { size?: number }) {
   );
 }
 export const ISign = (p: SVGProps<SVGSVGElement>) => <svg {...base(p)}><path d="M12 3v18" /><path d="M5 6h11l3 2.5L16 11H5z" /><path d="M19 14H8l-3 2.5L8 19h11z" /></svg>;
+export const IPuzzle = (p: SVGProps<SVGSVGElement>) => <svg {...base(p)}><path d="M10 3.5a2 2 0 0 1 4 0V5h4a1 1 0 0 1 1 1v4h-1.5a2 2 0 0 0 0 4H19v4a1 1 0 0 1-1 1h-4v-1.5a2 2 0 0 0-4 0V19H6a1 1 0 0 1-1-1v-4h1.5a2 2 0 0 0 0-4H5V6a1 1 0 0 1 1-1h4z" /></svg>;

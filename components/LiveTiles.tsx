@@ -155,6 +155,7 @@ export function DailyQuestion() {
               <button key={o} type="button" className={`dq-opt ${q.mono ? 'mono' : ''}`} onClick={() => choose(i)} tabIndex={flipped ? -1 : 0}>{o}</button>
             ))}
           </div>
+          <Link href="/daily/" className="dq-more" tabIndex={flipped ? -1 : 0}>Today&apos;s 3 puzzles →</Link>
         </section>
         <section className="flip-face back" aria-hidden={!flipped} aria-live="polite">
           <div className="tile-label">{flipped ? (right ? 'You got it' : 'Not this time') : 'Answer'}</div>
@@ -162,6 +163,7 @@ export function DailyQuestion() {
           <p className="small" style={{ margin: 0 }}>{q.why}</p>
           <p className="tiny" style={{ marginTop: 'auto', marginBottom: 0, opacity: 0.8 }}>A new question comes tomorrow.</p>
           <button type="button" className="dq-again" onClick={() => setPicked(null)} tabIndex={flipped ? 0 : -1}>See the question again</button>
+          <Link href="/daily/" className="dq-more" tabIndex={flipped ? 0 : -1}>Try today&apos;s 3 puzzles →</Link>
         </section>
       </div>
     </div>

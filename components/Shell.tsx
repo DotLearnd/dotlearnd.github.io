@@ -5,7 +5,7 @@ import { useEffect, useState, type ReactNode } from 'react';
 import { useStore } from './Store';
 import { Reveal } from './Motion';
 import { GlobalTilt } from './LiveTiles';
-import { IHome, IBook, IPath, ICode, ICalendar, IChart, ITrophy, ISettings, ISun, IMoon, IMore, IFlame, IStar, ISearch, IBuilding, IMic, IFile, IShield, ITerminal, IVideo, ISign, Logo } from './icons';
+import { IHome, IBook, IPath, ICode, ICalendar, IChart, ITrophy, ISettings, ISun, IMoon, IMore, IFlame, IStar, ISearch, IBuilding, IMic, IFile, IShield, ITerminal, IVideo, ISign, Logo, IPuzzle } from './icons';
 import { useMe } from './useMe';
 
 type NavItem = { href: string; label: string; title?: string; icon: typeof IHome };
@@ -17,6 +17,7 @@ const NAV_STUDY: NavItem[] = [
   { href: '/learn/', label: 'Courses', icon: IBook },
   { href: '/learn/dsa/', label: 'DSA', title: 'DSA path', icon: IPath },
   { href: '/practice/', label: 'Practice', icon: ICode },
+  { href: '/daily/', label: 'Daily', title: 'Daily puzzles', icon: IPuzzle },
   { href: '/code/', label: 'Python', icon: ITerminal },
   { href: '/resources/', label: 'Videos', title: 'Free resources', icon: IVideo },
   { href: '/companies/', label: 'Companies', icon: IBuilding },

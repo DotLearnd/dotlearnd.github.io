@@ -1,0 +1,91 @@
+/* Daily puzzles */
+.puzzles-page { max-width: 880px; }
+.pz-head { display: flex; justify-content: space-between; gap: 20px; align-items: flex-end; flex-wrap: wrap; margin-bottom: 18px; }
+.pz-meta { display: flex; gap: 8px 18px; align-items: center; flex-wrap: wrap; }
+.pz-streak { display: flex; align-items: center; gap: 6px; color: var(--gold-ink); }
+.pz-streak b { font: 700 1.3rem var(--mono); color: var(--text); }
+.pz-dots { display: flex; gap: 6px; }
+.pz-dot { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 8px; font-size: 1.05rem; background: var(--surface-2); border: 1px solid var(--border); }
+.pz-dot.open { color: var(--faint); }
+.pz-list { display: grid; gap: 16px; }
+.pz-card { padding: 20px 22px; border-left: 3px solid var(--border-2); transition: border-color 0.3s, box-shadow 0.3s; animation: rise 0.4s ease both; }
+.pz-list .pz-card:nth-child(2) { animation-delay: 0.06s; }
+.pz-list .pz-card:nth-child(3) { animation-delay: 0.12s; }
+.pz-card.pz-first { border-left-color: var(--gold); box-shadow: 0 0 0 1px var(--gold-line) inset; }
+.pz-card.pz-solved { border-left-color: #e0b84a; }
+.pz-card.pz-missed { border-left-color: var(--faint); }
+.pz-card-head { display: flex; align-items: center; gap: 12px; }
+.pz-num { flex: none; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; font: 700 1rem var(--mono); background: var(--gold-soft); color: var(--gold-ink); border: 1px solid var(--gold-line); }
+.pz-title { margin: 0; font-size: 1.08rem; }
+.pz-badge { margin-left: auto; font: 600 0.72rem var(--mono); padding: 4px 9px; border-radius: 999px; background: var(--surface-2); color: var(--muted); white-space: nowrap; }
+.pz-badge.first { background: var(--gold-soft); color: var(--gold-ink); }
+.pz-badge.solved { background: rgba(224, 184, 74, 0.14); color: #c89a1e; }
+.pz-prompt { margin: 12px 0 14px; }
+.pz-explain { margin: 14px 0 0; padding: 12px 14px; border-radius: 10px; background: var(--surface-2); font-size: 0.92rem; animation: rise 0.35s ease both; }
+.pz-note { margin: 10px 0 0; color: #c89a1e; font-size: 0.9rem; font-weight: 600; }
+.pz-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+.pz-code { margin: 0 0 12px; padding: 14px 16px; border-radius: 10px; background: var(--code-bg); border: 1px solid var(--border); font: 0.92rem/1.55 var(--mono); overflow-x: auto; }
+.pz-options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.pz-opt { text-align: left; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--border-2); background: var(--surface); color: var(--text); font: 600 0.95rem var(--mono); cursor: pointer; transition: transform 0.12s, border-color 0.2s, background 0.2s; }
+.pz-opt:hover:not(:disabled) { border-color: var(--gold-line); transform: translateY(-1px); }
+.pz-opt.right, .pz-line.right, .pz-chip.right { border-color: var(--gold); background: var(--gold-soft); color: var(--text); }
+.pz-opt.wrong, .pz-line.wrong, .pz-chip.wrong { border-color: var(--red); background: var(--red-soft); animation: pz-shake 0.35s; }
+.pz-opt:disabled { cursor: default; }
+@keyframes pz-shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+.pz-lines { display: grid; border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: var(--code-bg); }
+.pz-line { display: flex; gap: 12px; align-items: baseline; text-align: left; padding: 3px 12px; border: 0; border-left: 3px solid transparent; background: transparent; color: var(--text); font: 0.9rem/1.6 var(--mono); cursor: pointer; white-space: pre; }
+.pz-line:hover:not(:disabled) { background: var(--surface-2); border-left-color: var(--gold-line); }
+.pz-line:disabled { cursor: default; }
+.pz-line.right { border-left-color: var(--gold); }
+.pz-line.wrong { border-left-color: var(--red); }
+.pz-ln { color: var(--faint); min-width: 1.6em; text-align: right; user-select: none; }
+.pz-grid { display: grid; gap: 4px; max-width: 340px; }
+.pz-cell { aspect-ratio: 1; border-radius: 6px; background: color-mix(in srgb, var(--blue) 14%, var(--surface-2)); display: grid; place-items: center; font: 700 0.8rem var(--mono); color: #061210; transition: background 0.35s; }
+.pz-cell.land { background: var(--gold); }
+.pz-stepper { display: inline-flex; align-items: center; gap: 8px; }
+.pz-stepper output { min-width: 2.2em; text-align: center; font: 700 1.5rem var(--mono); }
+.pz-seq, .pz-pool { display: flex; flex-wrap: wrap; gap: 8px; min-height: 44px; align-items: center; }
+.pz-seq { padding: 8px; border-radius: 10px; border: 1px dashed var(--border-2); margin-bottom: 10px; }
+.pz-chip { padding: 8px 14px; border-radius: 10px; border: 1px solid var(--border-2); background: var(--surface-2); color: var(--text); font: 600 0.95rem var(--mono); cursor: pointer; transition: transform 0.12s; }
+.pz-chip:hover:not(:disabled) { transform: translateY(-1px); border-color: var(--gold-line); }
+.pz-chip.on { background: var(--surface); }
+.pz-chip .tiny { color: var(--faint); margin-right: 4px; }
+.pz-graph { width: 100%; max-width: 300px; display: block; margin: 0 auto 10px; }
+.pz-graph line { stroke: var(--border-2); stroke-width: 2; }
+.pz-graph circle { fill: var(--surface-2); stroke: var(--border-2); stroke-width: 2; transition: fill 0.25s; }
+.pz-graph text { fill: var(--text); font: 700 14px var(--mono); text-anchor: middle; }
+.pz-graph g.visited circle { fill: var(--gold); stroke: var(--gold); }
+.pz-graph g.visited text { fill: var(--on-gold); }
+.pz-graph text.ord { fill: var(--gold-ink); font-size: 11px; }
+.pz-bits { display: grid; gap: 6px; overflow-x: auto; }
+.pz-bitrow { display: grid; grid-template-columns: 74px repeat(8, minmax(30px, 42px)); gap: 6px; align-items: center; }
+.pz-bitrow .lbl { font: 600 0.9rem var(--mono); color: var(--muted); text-align: right; padding-right: 6px; white-space: nowrap; }
+.bit { height: 38px; display: grid; place-items: center; border-radius: 8px; font: 700 1rem var(--mono); background: var(--surface-2); color: var(--faint); border: 1px solid var(--border); }
+.bit.one { color: var(--text); }
+.bit.sw { cursor: pointer; height: 46px; border-color: var(--border-2); transition: transform 0.1s, background 0.2s; }
+.bit.sw:hover:not(:disabled) { border-color: var(--gold-line); }
+.bit.sw:active { transform: scale(0.94); }
+.bit.sw.one { background: var(--gold); color: var(--on-gold); border-color: var(--gold); }
+.bit.place { height: auto; background: none; border: 0; font-size: 0.7rem; }
+.pz-bitrow.ans .lbl { color: var(--gold-ink); }
+.pz-range { position: relative; height: 16px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); overflow: hidden; }
+.pz-range-live { position: absolute; top: 0; bottom: 0; background: var(--gold-soft); border-left: 2px solid var(--gold); border-right: 2px solid var(--gold); transition: left 0.4s ease, width 0.4s ease; }
+.pz-tick { position: absolute; top: 2px; bottom: 2px; width: 2px; background: var(--muted); }
+.pz-range-lbl { display: flex; justify-content: space-between; margin-top: 4px; }
+.pz-row .pz-input { width: 160px; flex: none; }
+.pz-guesses { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.pz-guess { padding: 4px 10px; border-radius: 8px; font: 600 0.85rem var(--mono); background: var(--surface-2); animation: rise 0.25s ease both; }
+.pz-guess.found { background: var(--gold); color: var(--on-gold); }
+.pz-result { display: flex; justify-content: space-between; gap: 16px; align-items: center; flex-wrap: wrap; margin-bottom: 18px; padding: 20px 22px; background: linear-gradient(150deg, color-mix(in srgb, var(--gold) 12%, var(--surface)), var(--surface) 70%); }
+.pz-result-big { font: 700 1.5rem var(--mono); margin: 2px 0 4px; }
+.pz-result-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.pz-practice { margin-top: 34px; padding-top: 22px; border-top: 1px solid var(--border); }
+.pz-practice-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+.linklike { border: 0; background: none; padding: 0; color: var(--gold-ink); font: inherit; cursor: pointer; text-decoration: underline; }
+.dq-more { display: inline-block; margin-top: 10px; font-size: 0.82rem; font-weight: 600; }
+@media (max-width: 600px) {
+  .pz-options { grid-template-columns: 1fr; }
+  .pz-bitrow { grid-template-columns: 58px repeat(8, 1fr); gap: 4px; }
+  .pz-card { padding: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .pz-card, .pz-explain, .pz-guess { animation: none; } .pz-opt.wrong, .pz-line.wrong, .pz-chip.wrong { animation: none; } }
