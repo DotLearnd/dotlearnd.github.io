@@ -9,6 +9,7 @@ import { ARTICLES, STEPS } from '@/lib/dsa';
 import { moduleArticles, moduleContent, moduleNeighbours, moduleProgress, parseModuleKey } from '@/lib/modules';
 import { addDays, dayKey, stepProgress, type State } from '@/lib/progress';
 import { moduleInfo } from '@/lib/catalog';
+import { SubjectMark } from './SubjectMark';
 
 /** Articles, and done/total (DSA counts path items, other modules count articles read). */
 export function stats(state: State, m: Module) {
@@ -93,20 +94,26 @@ export function CourseCard({ m, mine }: { m: Module; mine?: boolean }) {
   const isLive = m.status === 'live';
   const st = isLive ? stats(state, m) : null;
   const vids = videosFor(m.id).length;
+  const started = ready && st ? st.done > 0 : false;
   const body = (
     <>
-      <div className="row between"><strong>{m.name}</strong>{isLive ? null : <span className="badge">Coming soon</span>}</div>
-      <p className="small muted" style={{ margin: '8px 0 0' }}>{m.blurb}</p>
+      <div className="cc-top">
+        <SubjectMark id={m.id} size={36} />
+        {!isLive ? <span className="badge">Coming soon</span> : mine ? <span className="cc-mine">In your plan</span> : null}
+      </div>
+      <span className="cc-name">{m.name}</span>
+      <p className="small muted cc-blurb">{m.blurb}</p>
       {st && (
-        <>
-          <div className="row between" style={{ marginTop: 10 }}>
-            <span className="count">{m.id === 'dsa' ? `${st.articles} lessons` : `${moduleContentSafe(m.id)} modules · ${st.articles} lessons`}{vids ? ` · ${vids} video${vids === 1 ? '' : 's'}` : ''}</span>
-            {ready && <span className="count">{st.done}/{st.total} {st.unit}</span>}
-          </div>
-          <div className="bar thin" style={{ marginTop: 6 }}><span style={{ width: `${ready && st.total ? (st.done / st.total) * 100 : 0}%` }} /></div>
-        </>
+        <div className="cc-foot">
+          <span className="cc-meta">{m.id === 'dsa' ? `${st.articles} lessons · ${st.total} path items` : `${moduleContentSafe(m.id)} modules · ${st.articles} lessons`}{vids ? ` · ${vids} video${vids === 1 ? '' : 's'}` : ''}</span>
+          {started && st && (
+            <span className="cc-progress">
+              <span className="bar thin"><span style={{ width: `${(st.done / st.total) * 100}%` }} /></span>
+              <span className="tnum">{st.done} of {st.total} {st.unit}</span>
+            </span>
+          )}
+        </div>
       )}
-      {mine && <p className="tiny gold" style={{ margin: '8px 0 0' }}>In your plan</p>}
     </>
   );
   return isLive

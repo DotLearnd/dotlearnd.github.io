@@ -23,9 +23,9 @@ function progressOf(state: State, m: Module) {
   return { done: p.read, total: p.total, unit: 'articles' };
 }
 import { Heatmap } from './ProgressBits';
-import { Logo, IStar, ICheck } from './icons';
+import { IStar, ICheck } from './icons';
 import { Visualizer } from './Visualizer';
-import { TerminalHero } from './TerminalHero';
+import { CourseCard } from './LearnHome';
 import { CountUp } from './Motion';
 import { TiltGrid, Ring, StreakFlame, WeekBars, TopicStrip, DailyQuestion } from './LiveTiles';
 
@@ -35,41 +35,57 @@ export function Home() {
   return state.profile.onboarded ? <Dashboard /> : <Landing />;
 }
 
+const LESSON_COUNT = TOTAL_ARTICLES;
+const STARTS: { id: string; why: string }[] = [
+  { id: 'dsa', why: 'Asked in almost every coding round' },
+  { id: 'hld', why: 'For mid-level and senior interviews' },
+  { id: 'projects', why: 'Learn by building six small apps' },
+];
+
 function Landing() {
   return (
     <div className="page">
-      <section className="hero">
-        <div className="hero-text">
-          <div className="row" style={{ marginBottom: 18 }}><Logo size={44} /><span className="badge gold">Free. No ads. No paywall.</span></div>
-          <h1>Prepare for your interview, <em>one clear step</em> at a time.<span className="caret big" aria-hidden="true" /></h1>
-          <p className="lead">LearnD builds a plan around your role, your target companies and your interview date. Learn each pattern with step-by-step visuals, practise on LeetCode, and watch your streak grow.</p>
-          <div className="row wrap" style={{ marginTop: 22 }}>
+      <section className="welcome">
+        <div className="welcome-text">
+          <h1>Prepare for your interview, one clear step at a time.</h1>
+          <p className="lead">Free courses, {PROBLEMS.length} practice problems and a daily plan built around your role, your target companies and your interview date.</p>
+          <div className="row wrap" style={{ marginTop: 20, gap: 10 }}>
             <Link href="/start/" className="btn primary lg">Get started, it takes 3 minutes</Link>
-            <Link href="/learn/" className="btn lg">Browse {LIVE_SUBJECTS.length > 1 ? `${LIVE_SUBJECTS.length} subjects` : 'the DSA path'}</Link>
+            <Link href="/learn/" className="btn lg">Browse {LIVE_SUBJECTS.length} courses</Link>
           </div>
+          <p className="small muted" style={{ marginTop: 14 }}>Free, with no ads. Your progress is saved on this device, and you can sign in to keep it in sync.</p>
         </div>
-        <TerminalHero />
+        <dl className="welcome-facts">
+          <div><dt>Courses</dt><dd>{LIVE_SUBJECTS.length}</dd></div>
+          <div><dt>Lessons</dt><dd>{LESSON_COUNT}</dd></div>
+          <div><dt>Problems</dt><dd>{PROBLEMS.length}</dd></div>
+          <div><dt>Role paths</dt><dd>{ROLES.length}</dd></div>
+        </dl>
       </section>
-      <section className="section grid three">
-        {[
-          ['▶', 'See it move', `${new Set(ARTICLES.flatMap(a => a.viz)).size} visualizers walk through pointers, trees, graphs and DP tables one step at a time.${allModuleArticles.some(a => a.diagrams > 0) ? ' Theory articles add animated protocol and architecture diagrams.' : ''}`],
-          ['{ }', 'Four languages', 'Every code example in Python, C++, Java and JavaScript. Pick yours once and it sticks.'],
-          ['◎', 'Starts where you are', 'A short placement quiz sets your level, so you skip what you already know.'],
-          ['▦', 'A plan that adapts', 'Give your interview date and daily hours. Miss a day and the plan spreads the work again.'],
-          ['🔥', 'Stay motivated', 'Streaks, points, badges, an activity heatmap and one global leaderboard.'],
-          ['⇩', 'Works offline', 'Install it on your phone or laptop and read articles without internet.'],
-        ].map(([ic, t, d]) => (
-          <div key={t} className="card tile feature"><span className="ic">{ic}</span><div><h3>{t}</h3><p className="muted small" style={{ margin: 0 }}>{d}</p></div></div>
-        ))}
+
+      <section className="section">
+        <div className="section-head"><h2>Good places to start</h2><Link className="small" href="/learn/">All courses</Link></div>
+        <div className="grid three">
+          {STARTS.map(s => {
+            const m = MODULES.find(x => x.id === s.id);
+            return m ? <div key={s.id} className="start-pick"><span className="small muted">{s.why}</span><CourseCard m={m} /></div> : null;
+          })}
+        </div>
       </section>
+
+      <section className="section how-list">
+        <h2>How LearnD works</h2>
+        <ol>
+          <li><strong>Tell us your role and interview date.</strong> <span className="muted">A short quiz sets your level, so you skip what you already know.</span></li>
+          <li><strong>Follow a plan for each day.</strong> <span className="muted">Miss a day and the plan spreads the work again.</span></li>
+          <li><strong>Read, then practise.</strong> <span className="muted">Every lesson has a quiz, diagrams you can step through, and code in Python, C++, Java and JavaScript.</span></li>
+          <li><strong>See your progress.</strong> <span className="muted">Streaks, points, badges and a leaderboard. It also works offline once installed.</span></li>
+        </ol>
+      </section>
+
       <section className="section">
         <div className="section-head"><h2>Try a visualizer</h2><span className="small muted">Press Next, or type your own numbers</span></div>
         <Visualizer id="two-pointers" />
-      </section>
-      <section className="section card" style={{ textAlign: 'center' }}>
-        <h2><CountUp value={LIVE_SUBJECTS.length} /> subject{LIVE_SUBJECTS.length === 1 ? '' : 's'}, <CountUp value={TOTAL_ARTICLES} /> articles, <CountUp value={PROBLEMS.length} ms={1400} /> problems</h2>
-        <p className="muted">{landingLine()}</p>
-        <Link href="/start/" className="btn primary">Start my plan</Link>
       </section>
     </div>
   );
@@ -233,15 +249,6 @@ function Dashboard() {
   );
 }
 
-function landingLine() {
-  const live = LIVE_SUBJECTS.filter(m => m.id !== 'dsa');
-  const soon = MODULES.filter(m => m.status !== 'live');
-  if (!live.length) return `DSA is live now. Databases, OS, networks, system design and ${ROLES.length} role paths are on the way.`;
-  const names = live.slice(0, 5).map(m => m.short).join(', ') + (live.length > 5 ? ` and ${live.length - 5} more` : '');
-  return soon.length
-    ? `DSA plus ${names}, across ${ROLES.length} role paths. More subjects are being written.`
-    : `DSA plus ${names}: every subject for all ${ROLES.length} role paths.`;
-}
 
 function greeting() {
   const h = new Date().getHours();

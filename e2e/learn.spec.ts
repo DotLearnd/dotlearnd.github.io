@@ -78,12 +78,13 @@ test.describe('Learn roadmap and modules', () => {
     await expect(page.locator('.video-card')).toHaveCount(3);
   });
 
-  test('LRN-02 module overview shows progress, sections and a "Start reading" link', async ({ page }) => {
+  test('LRN-02 module overview shows progress, sections and a "Start lesson 1" button', async ({ page }) => {
     await go(page, '/learn/dbms/');
     await expect(page.getByRole('heading', { level: 1, name: 'Databases and SQL' })).toBeVisible();
-    await expect(page.locator('.kpi', { hasText: 'Articles read' })).toContainText('0');
+    await expect(page.locator('.course-progress')).toContainText(/0 of \d+ lessons done/);
     await expect(page.locator('.mod-section').first(), 'Module has no sections').toBeVisible();
-    await page.getByRole('link', { name: /Start reading/ }).click();
+    await expect(page.locator('.lesson-row.is-next'), 'The first lesson is not marked up next').toHaveCount(1);
+    await page.locator('.course-progress').getByRole('link', { name: 'Start lesson 1' }).click();
     await expect(page).toHaveURL(/\/learn\/dbms\/[a-z0-9-]+\/$/);
     await expect(page.getByRole('navigation', { name: 'Breadcrumb' }).getByRole('link', { name: 'Databases and SQL' })).toBeVisible();
   });
@@ -127,7 +128,8 @@ test.describe('Learn roadmap and modules', () => {
     await expect(page.getByRole('button', { name: 'Mark as unread' })).toBeVisible();
     expect((await readState(page)).done['a:dbms/sql-basics'], 'Read mark not saved').toBeTruthy();
     await go(page, '/learn/dbms/');
-    await expect(page.locator('.kpi', { hasText: 'Articles read' })).toContainText('1');
+    await expect(page.locator('.course-progress')).toContainText(/1 of \d+ lessons done/);
+    await expect(page.locator('.lesson-row.is-done'), 'The read lesson is not marked done').toHaveCount(1);
     await expect(page.locator('.stat-pill[title="Points"]')).toContainText('10');
     // Unmark again
     await go(page, '/learn/dbms/sql-basics/');
