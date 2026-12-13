@@ -118,7 +118,7 @@ function SettingsInner() {
 
       <section className="card section">
         <h3>Your data</h3>
-        <p className="small muted">Download a copy of your progress, bring one back, or start over.</p>
+        <p className="small muted">Download a copy of your progress, bring one back, or start over. <Link href="/privacy/">What LearnD keeps about you</Link></p>
         <div className="row wrap">
           <button className="btn" onClick={exportData}>Download my progress</button>
           <button className="btn" onClick={() => file.current?.click()}>Import a file</button>

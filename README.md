@@ -158,3 +158,7 @@ public/sw.js         offline support and push notifications
 - AI calls go straight from the learner's browser to their provider (Anthropic, Google Gemini, NVIDIA NIM, OpenCode Zen, OpenRouter, Groq, OpenAI, or any OpenAI-compatible URL; see `lib/ai-providers.ts`). Each provider must allow calls from web pages (CORS); `node scripts/probe-cors.mjs` checks them. NVIDIA's API is believed to refuse them, so the panel warns that it will not work yet.
 - Reminders go out at minute 0 of each hour (UTC). In half-hour time zones such as India (UTC+5:30) they arrive 30 minutes into the chosen hour.
 - The reminders function, push and email were written carefully but could not be run in the build environment; test them once with step 12.
+
+## Licence and privacy
+
+LearnD is open source under the [MIT licence](LICENSE). The [privacy page](https://dotlearnd.github.io/privacy/) (`app/privacy/page.tsx`) says in plain words what the site keeps; update it whenever what is stored changes.

@@ -53,7 +53,7 @@ function Landing() {
             <Link href="/start/" className="btn primary lg">Get started, it takes 3 minutes</Link>
             <Link href="/learn/" className="btn lg">Browse {LIVE_SUBJECTS.length} courses</Link>
           </div>
-          <p className="small muted" style={{ marginTop: 14 }}>Free, with no ads. Your progress is saved on this device, and you can sign in to keep it in sync.</p>
+          <p className="small muted" style={{ marginTop: 14 }}>Free, with no ads, and open source. Your progress is saved on this device, and you can sign in to keep it in sync. <Link href="/privacy/">Privacy</Link></p>
         </div>
         <dl className="welcome-facts">
           <div><dt>Courses</dt><dd>{LIVE_SUBJECTS.length}</dd></div>
