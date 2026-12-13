@@ -1,0 +1,112 @@
+[
+ {
+  "q": "In longest palindromic subsequence, what happens when s[i] == s[j]?",
+  "options": [
+   "dp[i][j] = 1",
+   "dp[i][j] = max(dp[i+1][j], dp[i][j-1])",
+   "dp[i][j] = dp[i+1][j-1] + 2",
+   "dp[i][j] = 0"
+  ],
+  "answer": 2,
+  "why": "Both ends can wrap the best palindrome inside them."
+ },
+ {
+  "q": "What is the longest palindromic subsequence of \"bbbab\"?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "2"
+  ],
+  "answer": 0,
+  "why": "\"bbbb\" has length 4."
+ },
+ {
+  "q": "Minimum insertions to make s a palindrome equals what?",
+  "options": [
+   "LCS(s, s)",
+   "The number of distinct characters",
+   "n / 2",
+   "n - LPS(s)"
+  ],
+  "answer": 3,
+  "why": "Every character outside the longest palindromic subsequence needs a partner."
+ },
+ {
+  "q": "In Distinct Subsequences, why is dp[i][0] = 1?",
+  "options": [
+   "Every string is non-empty",
+   "The empty t appears exactly once in any prefix of s, by choosing nothing",
+   "It avoids overflow",
+   "It is a convention with no meaning"
+  ],
+  "answer": 1,
+  "why": "Counting DPs need the empty case to count as one way."
+ },
+ {
+  "q": "Why does the one-row Distinct Subsequences loop run j backwards?",
+  "options": [
+   "To sort t",
+   "So ways[j-1] still holds the previous row's value",
+   "For speed only",
+   "It must run forwards"
+  ],
+  "answer": 1,
+  "why": "It is the same reason 0/1 knapsack loops capacity downwards."
+ },
+ {
+  "q": "In Wildcard Matching, what two choices does '*' have?",
+  "options": [
+   "Match exactly one character",
+   "Match only letters",
+   "Repeat the previous character",
+   "Match nothing, or eat one more character and stay available"
+  ],
+  "answer": 3,
+  "why": "dp[i][j] = dp[i][j-1] or dp[i-1][j]."
+ },
+ {
+  "q": "When does an empty s match pattern p[0..j)?",
+  "options": [
+   "Only if every character so far is '*'",
+   "Never",
+   "If p has a '?'",
+   "Always"
+  ],
+  "answer": 0,
+  "why": "'?' and letters need a character; only stars can match nothing."
+ },
+ {
+  "q": "In Regular Expression Matching, what does 'x*' mean?",
+  "options": [
+   "Any sequence",
+   "Exactly one x",
+   "Zero or more copies of x",
+   "x followed by anything"
+  ],
+  "answer": 2,
+  "why": "The star applies to the previous character, unlike wildcard matching."
+ },
+ {
+  "q": "How do you rebuild the shortest common supersequence?",
+  "options": [
+   "Sort both strings",
+   "Concatenate the strings",
+   "Use a stack of all prefixes",
+   "Walk back through the LCS table, outputting characters, then reverse"
+  ],
+  "answer": 3,
+  "why": "Matches are output once; other steps output the character you move past."
+ },
+ {
+  "q": "Longest common substring differs from LCS how?",
+  "options": [
+   "It allows gaps",
+   "On a mismatch dp resets to 0, and the answer is the largest cell",
+   "It uses three strings",
+   "It needs no table"
+  ],
+  "answer": 1,
+  "why": "A substring must be contiguous, so a mismatch breaks the run."
+ }
+]

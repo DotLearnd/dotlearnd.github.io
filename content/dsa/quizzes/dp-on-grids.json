@@ -1,0 +1,112 @@
+[
+ {
+  "q": "In Unique Paths II, what is dp for a blocked cell?",
+  "options": [
+   "1",
+   "The value above",
+   "0",
+   "Infinity"
+  ],
+  "answer": 2,
+  "why": "No path can pass through a wall."
+ },
+ {
+  "q": "In the one-row version of Unique Paths, what does row[c] hold just before you update it?",
+  "options": [
+   "The value from the row above",
+   "The value to the left",
+   "The final answer",
+   "Zero"
+  ],
+  "answer": 0,
+  "why": "It still holds the previous row's value, and row[c-1] already holds the new left value."
+ },
+ {
+  "q": "Why does Minimum Falling Path Sum keep two rows instead of one?",
+  "options": [
+   "It is faster",
+   "It handles negative numbers",
+   "To store the path",
+   "It needs the old value of c-1 after it would have been overwritten"
+  ],
+  "answer": 3,
+  "why": "Diagonal neighbours need the previous row intact."
+ },
+ {
+  "q": "In Maximal Square, what does dp[r][c] mean?",
+  "options": [
+   "The area of the largest square anywhere",
+   "The side of the largest all-ones square with bottom-right corner at (r, c)",
+   "The number of ones in the row",
+   "The distance to the nearest zero"
+  ],
+  "answer": 1,
+  "why": "Anchoring the square at a corner makes the recurrence possible."
+ },
+ {
+  "q": "Its neighbours have dp values 2, 3 and 2 and the cell is 1. What is dp here?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "answer": 1,
+  "why": "1 + min(2, 3, 2) = 3."
+ },
+ {
+  "q": "How do you get Count Square Submatrices with All Ones from the Maximal Square table?",
+  "options": [
+   "Take the maximum",
+   "Count cells equal to 1",
+   "Multiply the corners",
+   "Sum all dp values"
+  ],
+  "answer": 3,
+  "why": "A cell with value k is the corner of k squares, one of each size."
+ },
+ {
+  "q": "Why add a zero border to a grid DP table?",
+  "options": [
+   "To remove special cases for the first row and column",
+   "To save memory",
+   "To handle negative values",
+   "It is required by the recurrence"
+  ],
+  "answer": 0,
+  "why": "Neighbours outside the grid read as 0 automatically."
+ },
+ {
+  "q": "Why must Dungeon Game be filled from the bottom-right?",
+  "options": [
+   "The grid is upside down",
+   "It is faster",
+   "The health needed at a cell depends on what comes after it",
+   "Forwards gives the same answer"
+  ],
+  "answer": 2,
+  "why": "need[r][c] is built from the requirement of the next rooms."
+ },
+ {
+  "q": "Triangle is easiest solved how?",
+  "options": [
+   "Top-down greedy",
+   "With BFS",
+   "By sorting each row",
+   "Bottom-up, letting each cell take the smaller of its two children"
+  ],
+  "answer": 3,
+  "why": "The top cell then holds the answer with no special cases."
+ },
+ {
+  "q": "What is the time cost of a typical grid DP with O(1) work per cell?",
+  "options": [
+   "O(rows + cols)",
+   "O(rows × cols)",
+   "O(2^(rows+cols))",
+   "O(log n)"
+  ],
+  "answer": 1,
+  "why": "Each cell is filled once."
+ }
+]

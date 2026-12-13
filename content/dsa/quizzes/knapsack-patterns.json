@@ -1,0 +1,112 @@
+[
+ {
+  "q": "In the one-array 0/1 knapsack, why loop capacity from high to low?",
+  "options": [
+   "It is faster",
+   "To handle negative weights",
+   "So best[w - weight] still holds the value before this item, and the item is used at most once",
+   "It does not matter"
+  ],
+  "answer": 2,
+  "why": "Low to high would let an item be added again in the same pass."
+ },
+ {
+  "q": "Which loop direction gives the unbounded knapsack, where items can repeat?",
+  "options": [
+   "Low to high",
+   "High to low",
+   "Random order",
+   "Both at once"
+  ],
+  "answer": 0,
+  "why": "best[w - weight] may already include this item, which allows reuse."
+ },
+ {
+  "q": "In Coin Change II, why are coins the outer loop?",
+  "options": [
+   "It is faster",
+   "To find the fewest coins",
+   "It handles amount 0",
+   "So each combination is counted once rather than every ordering"
+  ],
+  "answer": 3,
+  "why": "Amounts outside would count 1+2 and 2+1 separately."
+ },
+ {
+  "q": "How many ways can coins [1, 2, 5] make 5?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "why": "5, 2+2+1, 2+1+1+1 and 1+1+1+1+1."
+ },
+ {
+  "q": "Target Sum with total 5 and target 3 becomes counting subsets that sum to what?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "8"
+  ],
+  "answer": 1,
+  "why": "P = (total + target) / 2 = 4."
+ },
+ {
+  "q": "When is the Target Sum answer immediately 0?",
+  "options": [
+   "When target is 0",
+   "When nums has duplicates",
+   "Never",
+   "When total + target is odd, or |target| > total"
+  ],
+  "answer": 3,
+  "why": "Then no subset sum P can exist."
+ },
+ {
+  "q": "Why is knapsack DP called pseudo-polynomial?",
+  "options": [
+   "Its cost grows with the numeric size of the capacity, not just the number of items",
+   "It is not correct",
+   "It uses recursion",
+   "It only works for small n"
+  ],
+  "answer": 0,
+  "why": "A capacity of a billion makes the table too large."
+ },
+ {
+  "q": "Partition Equal Subset Sum reduces to which question?",
+  "options": [
+   "What is the largest element?",
+   "Can the array be sorted?",
+   "Is there a subset summing to total / 2?",
+   "How many pairs sum to total?"
+  ],
+  "answer": 2,
+  "why": "Two equal halves each sum to half the total."
+ },
+ {
+  "q": "Ones and Zeroes limits both zeros and ones. What does the table look like?",
+  "options": [
+   "One dimension",
+   "A graph",
+   "A heap",
+   "Two capacity dimensions, both looped high to low"
+  ],
+  "answer": 3,
+  "why": "Each string has two weights and can be used once."
+ },
+ {
+  "q": "What should ways[0] be in a counting knapsack?",
+  "options": [
+   "0",
+   "1",
+   "Infinity",
+   "The number of items"
+  ],
+  "answer": 1,
+  "why": "Choosing nothing is one way to make a sum of 0."
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Why can a divisor loop stop at the square root of n?",
+  "options": [
+   "Larger numbers have no divisors",
+   "It is an approximation",
+   "Divisors come in pairs, and one of each pair is at most √n",
+   "Only primes matter"
+  ],
+  "answer": 2,
+  "why": "If d divides n, so does n / d."
+ },
+ {
+  "q": "What is gcd(a, b) equal to by Euclid's rule?",
+  "options": [
+   "gcd(b, a % b)",
+   "gcd(a - 1, b)",
+   "a × b",
+   "gcd(a / b, b)"
+  ],
+  "answer": 0,
+  "why": "Replacing the larger number by the remainder keeps the gcd."
+ },
+ {
+  "q": "What is the safest way to write lcm(a, b)?",
+  "options": [
+   "a × b / gcd(a, b)",
+   "gcd(a, b) / a",
+   "a + b",
+   "a / gcd(a, b) × b"
+  ],
+  "answer": 3,
+  "why": "Dividing first keeps the intermediate value small."
+ },
+ {
+  "q": "Why does the sieve start crossing out at p × p?",
+  "options": [
+   "p × p is always prime",
+   "Smaller multiples were already crossed out by smaller primes",
+   "It is required for correctness only for p = 2",
+   "To skip even numbers"
+  ],
+  "answer": 1,
+  "why": "Each p × k with k < p has a smaller prime factor."
+ },
+ {
+  "q": "What is the running time of the sieve of Eratosthenes?",
+  "options": [
+   "O(n²)",
+   "O(n log log n)",
+   "O(√n)",
+   "O(n!)"
+  ],
+  "answer": 1,
+  "why": "It is almost linear."
+ },
+ {
+  "q": "How many multiplications does exponentiation by squaring need?",
+  "options": [
+   "O(n)",
+   "O(√n)",
+   "O(1)",
+   "O(log n)"
+  ],
+  "answer": 3,
+  "why": "Each step halves the exponent."
+ },
+ {
+  "q": "Why move n into a 64-bit variable in Pow(x, n) for C++ or Java?",
+  "options": [
+   "Negating the smallest 32-bit integer overflows",
+   "Doubles need it",
+   "It is faster",
+   "To allow fractions"
+  ],
+  "answer": 0,
+  "why": "-(-2^31) does not fit in 32 bits."
+ },
+ {
+  "q": "How do you subtract safely modulo M?",
+  "options": [
+   "(a - b) % M",
+   "(b - a) % M",
+   "(a - b + M) % M",
+   "a % M - b"
+  ],
+  "answer": 2,
+  "why": "% of a negative number is negative in many languages."
+ },
+ {
+  "q": "How do you divide by b modulo the prime 1e9+7?",
+  "options": [
+   "Integer division",
+   "It cannot be done",
+   "Subtract b repeatedly",
+   "Multiply by b^(M-2) mod M"
+  ],
+  "answer": 3,
+  "why": "Fermat's little theorem gives the modular inverse."
+ },
+ {
+  "q": "How many trailing zeroes does 100! have?",
+  "options": [
+   "20",
+   "24",
+   "25",
+   "10"
+  ],
+  "answer": 1,
+  "why": "100/5 + 100/25 = 20 + 4 = 24."
+ }
+]

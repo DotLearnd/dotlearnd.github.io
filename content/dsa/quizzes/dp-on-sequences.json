@@ -1,0 +1,112 @@
+[
+ {
+  "q": "In House Robber II the houses form a circle. What is the standard trick?",
+  "options": [
+   "Rob every other house",
+   "Sort the houses first",
+   "Solve houses 0..n-2 and 1..n-1 as straight lines and take the better",
+   "Use a 2D table of all pairs"
+  ],
+  "answer": 2,
+  "why": "The first and last house cannot both be robbed, so one of them is always left out."
+ },
+ {
+  "q": "In a counting DP such as Decode Ways, what is ways(0)?",
+  "options": [
+   "1, one way to read nothing",
+   "0",
+   "Undefined",
+   "The length of the string"
+  ],
+  "answer": 0,
+  "why": "The empty prefix counts as one way so that later counts add up correctly."
+ },
+ {
+  "q": "How many ways can \"226\" be decoded?",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "3"
+  ],
+  "answer": 3,
+  "why": "2-2-6, 22-6 and 2-26."
+ },
+ {
+  "q": "How many ways can \"06\" be decoded?",
+  "options": [
+   "1",
+   "0",
+   "2",
+   "6"
+  ],
+  "answer": 1,
+  "why": "No letter starts with 0 and \"06\" is not between 10 and 26."
+ },
+ {
+  "q": "Word Break asks yes or no. How do choices combine?",
+  "options": [
+   "With max",
+   "With or",
+   "With +",
+   "With min"
+  ],
+  "answer": 1,
+  "why": "ok(i) is true if any valid last word leads back to a true ok(j)."
+ },
+ {
+  "q": "Why limit the inner loop of Word Break to the longest dictionary word?",
+  "options": [
+   "It is required for correctness",
+   "It handles empty strings",
+   "It sorts the words",
+   "Longer substrings can never be words, so this saves a lot of work"
+  ],
+  "answer": 3,
+  "why": "It cuts the substring checks from all j to at most L of them."
+ },
+ {
+  "q": "House Robber only looks two steps back. What does that allow?",
+  "options": [
+   "Using two variables instead of a full table",
+   "Skipping the base case",
+   "Sorting the input",
+   "Using recursion only"
+  ],
+  "answer": 0,
+  "why": "Space drops from O(n) to O(1)."
+ },
+ {
+  "q": "Perfect Squares asks for the fewest squares summing to n. How do choices combine?",
+  "options": [
+   "With +",
+   "With or",
+   "With min, and least(0) = 0",
+   "With max"
+  ],
+  "answer": 2,
+  "why": "It is the minimum version of the counting recurrence over squares."
+ },
+ {
+  "q": "In Solving Questions With Brainpower, why loop from the back?",
+  "options": [
+   "It is faster",
+   "The input is reversed",
+   "Loops must always go backwards",
+   "Taking question i jumps forward, so best(i) depends on later indices"
+  ],
+  "answer": 3,
+  "why": "best(i) = max(best(i+1), points[i] + best(i + brainpower[i] + 1))."
+ },
+ {
+  "q": "What is the best value for 'nothing' in a max DP over amounts robbed?",
+  "options": [
+   "Infinity",
+   "0",
+   "1",
+   "-1"
+  ],
+  "answer": 1,
+  "why": "Robbing nothing earns nothing; min DPs use infinity for impossible states instead."
+ }
+]

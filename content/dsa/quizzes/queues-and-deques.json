@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Why is list.pop(0) a poor queue in Python?",
+  "options": [
+   "It raises an error",
+   "It removes the last item",
+   "It shifts every element, so it is O(n)",
+   "It is not thread safe"
+  ],
+  "answer": 2,
+  "why": "collections.deque pops from the left in O(1)."
+ },
+ {
+  "q": "In Sliding Window Maximum, what order do values in the deque keep from front to back?",
+  "options": [
+   "Decreasing",
+   "Increasing",
+   "Sorted by index only",
+   "Random"
+  ],
+  "answer": 0,
+  "why": "The front is the largest, so it is the window maximum."
+ },
+ {
+  "q": "Why pop smaller values from the back when a bigger value arrives?",
+  "options": [
+   "To save memory only",
+   "They are duplicates",
+   "The deque must stay short",
+   "They can never be a window maximum again"
+  ],
+  "answer": 3,
+  "why": "The new value is larger and stays in the window longer."
+ },
+ {
+  "q": "What is the total time of the monotonic deque solution?",
+  "options": [
+   "O(n k)",
+   "O(n)",
+   "O(n log n)",
+   "O(k)"
+  ],
+  "answer": 1,
+  "why": "Each index is pushed and popped at most once."
+ },
+ {
+  "q": "In a circular queue with head and count, where does the next element go?",
+  "options": [
+   "head - 1",
+   "(head + count) % k",
+   "count",
+   "(head - count) % k"
+  ],
+  "answer": 1,
+  "why": "The back is computed from the front and the size."
+ },
+ {
+  "q": "Why track count instead of only head and tail?",
+  "options": [
+   "It is faster",
+   "Tail cannot be computed",
+   "It uses less memory",
+   "head == tail would mean either empty or full"
+  ],
+  "answer": 3,
+  "why": "Count removes that ambiguity."
+ },
+ {
+  "q": "In a queue built from two stacks, when are elements moved to the out stack?",
+  "options": [
+   "Only when out is empty and a pop or peek is needed",
+   "On every push",
+   "Never",
+   "After every pop"
+  ],
+  "answer": 0,
+  "why": "Refilling only when empty keeps the order right."
+ },
+ {
+  "q": "What is the amortised cost per operation of the two-stack queue?",
+  "options": [
+   "O(n)",
+   "O(log n)",
+   "O(1)",
+   "O(n squared)"
+  ],
+  "answer": 2,
+  "why": "Each element moves between stacks only once."
+ },
+ {
+  "q": "In Dota2 Senate, why does a senator rejoin with index i + n?",
+  "options": [
+   "To mark it banned",
+   "To sort the queue",
+   "It is required by the input",
+   "So it acts again in the next round, after everyone still in this round"
+  ],
+  "answer": 3,
+  "why": "Adding n places it after all current-round indices."
+ },
+ {
+  "q": "Which structure answers the best value in a sliding window in O(n) overall?",
+  "options": [
+   "Stack",
+   "Monotonic deque",
+   "Plain queue",
+   "Hash map"
+  ],
+  "answer": 1,
+  "why": "A heap also works but costs O(n log n)."
+ }
+]

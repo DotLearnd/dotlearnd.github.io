@@ -1,0 +1,112 @@
+[
+ {
+  "q": "In stock-with-cooldown DP, what does each state's number mean?",
+  "options": [
+   "The current price",
+   "The number of trades",
+   "The best profit if today ends in that state",
+   "The day index"
+  ],
+  "answer": 2,
+  "why": "One best value per state is carried from day to day."
+ },
+ {
+  "q": "Why compute hold, cool and free together from yesterday's values?",
+  "options": [
+   "Using a freshly updated value would allow buying and selling on the same day",
+   "It is faster",
+   "To save memory",
+   "The order does not matter"
+  ],
+  "answer": 0,
+  "why": "All transitions must start from yesterday's states."
+ },
+ {
+  "q": "What is the best profit for prices [1, 2, 3, 0, 2] with a one-day cooldown?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "3"
+  ],
+  "answer": 3,
+  "why": "Buy at 1, sell at 2, cool down, buy at 0, sell at 2."
+ },
+ {
+  "q": "Stock IV with k transactions: what if k is at least n/2?",
+  "options": [
+   "The problem is impossible",
+   "The limit never binds, so add every price rise",
+   "Use only one transaction",
+   "Return 0"
+  ],
+  "answer": 1,
+  "why": "You can never make more than n/2 trades anyway."
+ },
+ {
+  "q": "Interval DP tables are filled in which order?",
+  "options": [
+   "Left to right only",
+   "By range length, short ranges first",
+   "Randomly",
+   "By value"
+  ],
+  "answer": 1,
+  "why": "Each range depends on smaller ranges inside it."
+ },
+ {
+  "q": "In Burst Balloons, why choose the balloon burst last in the range?",
+  "options": [
+   "It is always the largest",
+   "It avoids padding",
+   "It makes the table smaller",
+   "Its neighbours are then exactly the range ends, so both sides become independent"
+  ],
+  "answer": 3,
+  "why": "Choosing the first burst changes neighbours and couples the two sides."
+ },
+ {
+  "q": "What is the usual time cost of interval DP with a split point?",
+  "options": [
+   "O(n³)",
+   "O(n)",
+   "O(n log n)",
+   "O(2^n)"
+  ],
+  "answer": 0,
+  "why": "O(n²) ranges times O(n) split points."
+ },
+ {
+  "q": "Cutting a stick between cut points i and j costs what for the first cut?",
+  "options": [
+   "The cut position",
+   "Always 1",
+   "The length of that piece, cuts[j] - cuts[i]",
+   "The number of cuts left"
+  ],
+  "answer": 2,
+  "why": "Each cut costs the current length of the piece being cut."
+ },
+ {
+  "q": "In Predict the Winner, what does dp[i][j] store?",
+  "options": [
+   "The first player's total",
+   "The number of moves",
+   "The largest element",
+   "The best score difference for the player to move on nums[i..j]"
+  ],
+  "answer": 3,
+  "why": "A difference handles turn-taking: taking nums[i] gives nums[i] - dp[i+1][j]."
+ },
+ {
+  "q": "With a transaction fee, where is the fee charged in the two-state DP?",
+  "options": [
+   "Every day",
+   "When you sell",
+   "Never",
+   "Only on the first buy"
+  ],
+  "answer": 1,
+  "why": "Subtracting it once per completed trade is enough."
+ }
+]

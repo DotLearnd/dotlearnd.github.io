@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Why are plain prefix sums a poor fit when values change often?",
+  "options": [
+   "They cannot handle negatives",
+   "Queries become O(n²)",
+   "One update forces O(n) prefixes to change",
+   "They use too much memory"
+  ],
+  "answer": 2,
+  "why": "Every prefix after the changed index is wrong."
+ },
+ {
+  "q": "What does i & -i give in a Fenwick tree?",
+  "options": [
+   "The value of the lowest set bit of i",
+   "The highest bit of i",
+   "i squared",
+   "The parity of i"
+  ],
+  "answer": 0,
+  "why": "It is the length of the block tree[i] covers."
+ },
+ {
+  "q": "How does a Fenwick prefix query move from index i?",
+  "options": [
+   "i += i & -i",
+   "i = i / 2",
+   "i = 2 × i",
+   "i -= i & -i"
+  ],
+  "answer": 3,
+  "why": "Dropping the lowest set bit jumps to the previous block."
+ },
+ {
+  "q": "What range does tree[12] cover in a Fenwick tree?",
+  "options": [
+   "Positions 1 to 12",
+   "Positions 9 to 12",
+   "Positions 12 to 16",
+   "Only position 12"
+  ],
+  "answer": 1,
+  "why": "12 is 1100, so its block length is 4."
+ },
+ {
+  "q": "How do you set a value instead of adding to it with a Fenwick tree?",
+  "options": [
+   "Rebuild the tree",
+   "Add the difference between the new and old values",
+   "Call prefix twice",
+   "It is not possible"
+  ],
+  "answer": 1,
+  "why": "Keep a copy of the array to know the old value."
+ },
+ {
+  "q": "In the iterative segment tree, where are the leaves stored?",
+  "options": [
+   "At indices 0 to n-1",
+   "At the root",
+   "At odd indices only",
+   "At indices n to 2n-1"
+  ],
+  "answer": 3,
+  "why": "Node p has children 2p and 2p+1."
+ },
+ {
+  "q": "What change turns a sum segment tree into a minimum one?",
+  "options": [
+   "Replace + with min and start from infinity",
+   "Sort the array first",
+   "Use a heap",
+   "Nothing changes"
+  ],
+  "answer": 0,
+  "why": "Any associative operation works."
+ },
+ {
+  "q": "Which technique adds a value to a whole range of a segment tree in O(log n)?",
+  "options": [
+   "Path compression",
+   "Memoisation",
+   "Lazy propagation",
+   "Two pointers"
+  ],
+  "answer": 2,
+  "why": "Pending updates are pushed down only when needed."
+ },
+ {
+  "q": "Why compress values before counting inversions with a Fenwick tree?",
+  "options": [
+   "To sort them",
+   "To remove duplicates",
+   "For readability only",
+   "The tree is indexed by value, so values must be small ranks"
+  ],
+  "answer": 3,
+  "why": "Ranks 1..m keep the tree small."
+ },
+ {
+  "q": "When walking left to right, how many earlier values are bigger than the current one with rank r?",
+  "options": [
+   "prefix(r)",
+   "seen so far minus prefix(r)",
+   "prefix(r - 1)",
+   "r"
+  ],
+  "answer": 1,
+  "why": "prefix(r) counts earlier values that are not bigger."
+ }
+]

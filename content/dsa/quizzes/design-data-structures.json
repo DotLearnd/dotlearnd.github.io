@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which two structures make LRU Cache O(1) for get and put?",
+  "options": [
+   "Heap and array",
+   "Two stacks",
+   "Hash map and doubly linked list",
+   "Sorted array and binary search"
+  ],
+  "answer": 2,
+  "why": "The map finds nodes; the list keeps recency order."
+ },
+ {
+  "q": "What does the LRU map store for each key?",
+  "options": [
+   "A pointer to its list node",
+   "The key's frequency",
+   "Its insertion time",
+   "Nothing, it is a set"
+  ],
+  "answer": 0,
+  "why": "Then a node can be unlinked in O(1)."
+ },
+ {
+  "q": "Why use sentinel head and tail nodes in a linked list?",
+  "options": [
+   "They store the capacity",
+   "They make the list sorted",
+   "They are required by hash maps",
+   "They remove the special cases for empty and single-node lists"
+  ],
+  "answer": 3,
+  "why": "Every real node always has a prev and a next."
+ },
+ {
+  "q": "In LRU Cache, does get count as a use?",
+  "options": [
+   "No, only put does",
+   "Yes, it moves the key to most recent",
+   "Only when the cache is full",
+   "Only for new keys"
+  ],
+  "answer": 1,
+  "why": "Forgetting this is a common bug."
+ },
+ {
+  "q": "In Insert Delete GetRandom, how is a value removed from the array in O(1)?",
+  "options": [
+   "Shift all later elements left",
+   "Swap it with the last element, update the index map, pop the end",
+   "Mark it deleted",
+   "Rebuild the array"
+  ],
+  "answer": 1,
+  "why": "Popping the end is O(1)."
+ },
+ {
+  "q": "Why does getRandom need an array rather than only a hash set?",
+  "options": [
+   "Sets cannot store integers",
+   "Arrays are smaller",
+   "Sets are always sorted",
+   "Arrays give O(1) access by random position"
+  ],
+  "answer": 3,
+  "why": "Picking a uniform random index needs random access."
+ },
+ {
+  "q": "When removing the last element itself, which update order is safe?",
+  "options": [
+   "Set index[last] = i, then delete val",
+   "Delete val, then set index[last] = i",
+   "Either order",
+   "Neither, it is a special case that fails"
+  ],
+  "answer": 0,
+  "why": "Deleting second removes the key you just re-added."
+ },
+ {
+  "q": "How does Time-Based Key-Value Store answer get(key, t)?",
+  "options": [
+   "Scan every key",
+   "Use a heap",
+   "Binary search the key's sorted timestamps for the last one at or before t",
+   "Return the newest value"
+  ],
+  "answer": 2,
+  "why": "Timestamps arrive in increasing order, so lists stay sorted."
+ },
+ {
+  "q": "Which real-world idea does Snapshot Array resemble?",
+  "options": [
+   "Load balancing",
+   "Sharding",
+   "Rate limiting",
+   "Multi-version storage, reading a value as of a point in time"
+  ],
+  "answer": 3,
+  "why": "Each index keeps its history of changes."
+ },
+ {
+  "q": "What extra structure does LFU Cache need beyond LRU?",
+  "options": [
+   "A second hash function",
+   "Lists grouped by frequency and a minimum-frequency pointer",
+   "A trie",
+   "A segment tree"
+  ],
+  "answer": 1,
+  "why": "Evict from the lowest frequency, least recent first."
+ }
+]

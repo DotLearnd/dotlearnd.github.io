@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How many edges does a spanning tree of a connected graph with n nodes have?",
+  "options": [
+   "n",
+   "n + 1",
+   "n - 1",
+   "2n"
+  ],
+  "answer": 2,
+  "why": "A tree on n nodes always has n - 1 edges."
+ },
+ {
+  "q": "In Kruskal's algorithm, when is an edge skipped?",
+  "options": [
+   "When its ends are already in the same component",
+   "When it is the heaviest so far",
+   "When it touches a leaf",
+   "Never"
+  ],
+  "answer": 0,
+  "why": "Taking it would form a cycle."
+ },
+ {
+  "q": "What dominates the running time of Kruskal's algorithm?",
+  "options": [
+   "Union-find calls",
+   "Reading the input",
+   "Building the tree",
+   "Sorting the edges"
+  ],
+  "answer": 3,
+  "why": "O(E log E) for the sort; union-find is nearly O(1) per call."
+ },
+ {
+  "q": "Which property shows that Kruskal's greedy choice is safe?",
+  "options": [
+   "The triangle inequality",
+   "The cut property",
+   "Optimal substructure of paths",
+   "The pigeonhole principle"
+  ],
+  "answer": 1,
+  "why": "The cheapest edge across any cut is in some MST."
+ },
+ {
+  "q": "On a dense graph of all point pairs, which MST method avoids building every edge?",
+  "options": [
+   "Kruskal",
+   "Array-based Prim in O(n²)",
+   "Bellman-Ford",
+   "Floyd-Warshall"
+  ],
+  "answer": 1,
+  "why": "Prim can track the cheapest distance to the tree for each node."
+ },
+ {
+  "q": "A tree edge u to v is a bridge when which holds?",
+  "options": [
+   "low[v] <= tin[u]",
+   "tin[v] < tin[u]",
+   "low[u] > low[v]",
+   "low[v] > tin[u]"
+  ],
+  "answer": 3,
+  "why": "v's subtree cannot reach u or above without the edge."
+ },
+ {
+  "q": "When DFS meets an already-visited neighbour that is not the parent, what happens?",
+  "options": [
+   "low[u] = min(low[u], tin[neighbour])",
+   "The edge is a bridge",
+   "DFS restarts",
+   "Nothing"
+  ],
+  "answer": 0,
+  "why": "It is a back edge, so u's subtree can reach that earlier node."
+ },
+ {
+  "q": "What is the first pass of Kosaraju's algorithm?",
+  "options": [
+   "BFS from node 0",
+   "Sort nodes by degree",
+   "DFS that records nodes in order of finishing",
+   "Reverse the edges"
+  ],
+  "answer": 2,
+  "why": "Finish order tells the second pass where to start."
+ },
+ {
+  "q": "What does the second pass of Kosaraju's algorithm run on?",
+  "options": [
+   "The original graph again",
+   "An undirected copy",
+   "The MST",
+   "The reversed graph, in reverse finish order"
+  ],
+  "answer": 3,
+  "why": "Each DFS there collects exactly one SCC."
+ },
+ {
+  "q": "A graph is bipartite exactly when it has no cycle of which kind?",
+  "options": [
+   "Even length",
+   "Odd length",
+   "Length 2",
+   "Any length"
+  ],
+  "answer": 1,
+  "why": "An odd cycle forces two neighbours to share a colour."
+ }
+]

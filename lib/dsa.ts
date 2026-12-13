@@ -42,25 +42,25 @@ export const ARTICLES: ArticleMeta[] = index.articles as ArticleMeta[];
 
 /** Which articles teach each step, in reading order. */
 export const STEP_ARTICLES: Record<string, string[]> = {
-  'basics-complexity-maths-and-recursion': ['how-to-think-like-a-programmer', 'time-and-space-complexity', 'language-toolkit-for-dsa', 'maths-for-dsa', 'recursion'],
+  'basics-complexity-maths-and-recursion': ['how-to-think-like-a-programmer', 'time-and-space-complexity', 'language-toolkit-for-dsa', 'maths-for-dsa', 'number-theory', 'recursion'],
   'sorting-and-hashing': ['sorting', 'hashing-and-counting'],
   'arrays-easy': ['two-pointers'],
-  'arrays-medium-and-hard': ['array-classics', 'prefix-sums'],
+  'arrays-medium-and-hard': ['array-classics', 'prefix-sums', 'matrix-patterns', 'intervals', 'segment-and-fenwick-trees'],
   'binary-search': ['binary-search'],
   strings: ['string-matching'],
   'linked-list': ['linked-lists'],
   'recursion-and-backtracking': ['backtracking'],
   'bit-manipulation': ['bit-manipulation'],
-  'stack-and-queue': ['stacks-and-monotonic-stack'],
+  'stack-and-queue': ['stacks-and-monotonic-stack', 'queues-and-deques'],
   'sliding-window-and-two-pointers': ['sliding-window'],
   'heaps-and-priority-queues': ['heaps-and-top-k'],
   greedy: ['greedy'],
   'binary-trees': ['binary-tree-traversals'],
   'binary-search-trees': ['binary-search-trees'],
-  graphs: ['graphs-bfs-dfs-topological-sort', 'union-find-and-shortest-paths'],
-  'dynamic-programming': ['dynamic-programming'],
+  graphs: ['graphs-bfs-dfs-topological-sort', 'union-find-and-shortest-paths', 'advanced-graphs'],
+  'dynamic-programming': ['dynamic-programming', 'dp-on-sequences', 'dp-on-grids', 'knapsack-patterns', 'dp-on-strings', 'dp-state-machines-and-intervals'],
   tries: ['tries'],
-  'design-style-data-structures': [],
+  'design-style-data-structures': ['design-data-structures'],
 };
 
 /** The step each placement level starts at; earlier steps stay available as review. */

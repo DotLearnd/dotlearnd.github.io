@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Cells on the same anti-diagonal of a matrix share which value?",
+  "options": [
+   "r - c",
+   "r × c",
+   "r + c",
+   "max(r, c)"
+  ],
+  "answer": 2,
+  "why": "Moving down-left keeps r + c the same; r - c is shared along the main diagonal direction."
+ },
+ {
+  "q": "In spiral order, why check top <= bottom before walking the bottom row?",
+  "options": [
+   "With one row left, the bottom row would otherwise be read twice",
+   "To save time",
+   "To skip the corners",
+   "It is never needed"
+  ],
+  "answer": 0,
+  "why": "After the top row moves down, the boundaries may have crossed."
+ },
+ {
+  "q": "Which two steps rotate a square matrix 90 degrees clockwise in place?",
+  "options": [
+   "Reverse each row, then sort",
+   "Reverse each column, then transpose twice",
+   "Swap the corners only",
+   "Transpose, then reverse each row"
+  ],
+  "answer": 3,
+  "why": "A transpose plus a horizontal flip is a clockwise rotation."
+ },
+ {
+  "q": "Why does the transpose loop start c at r + 1?",
+  "options": [
+   "It skips the last column",
+   "Starting at 0 would swap each pair twice and undo the transpose",
+   "It is faster but the same",
+   "The diagonal must move"
+  ],
+  "answer": 1,
+  "why": "Only cells above the diagonal should be swapped."
+ },
+ {
+  "q": "In Set Matrix Zeroes with O(1) space, what serves as the marker arrays?",
+  "options": [
+   "A hash set",
+   "The first row and first column",
+   "The last row",
+   "A second matrix"
+  ],
+  "answer": 1,
+  "why": "They mark which rows and columns to clear."
+ },
+ {
+  "q": "Why remember separately whether the first row and column contain a zero?",
+  "options": [
+   "For speed",
+   "They are never cleared",
+   "It is optional",
+   "They are overwritten by markers, so their own zeros would be lost"
+  ],
+  "answer": 3,
+  "why": "Markers and real data share those cells."
+ },
+ {
+  "q": "How does Game of Life update in place?",
+  "options": [
+   "Store the next state in an extra bit of each cell, then shift",
+   "Overwrite cells left to right",
+   "Use recursion",
+   "Sort the cells"
+  ],
+  "answer": 0,
+  "why": "Neighbours must be read in their current state."
+ },
+ {
+  "q": "In a 2D prefix sum, why subtract P[r][c] when building P[r+1][c+1]?",
+  "options": [
+   "To handle negatives",
+   "It is the cell itself",
+   "The top-left block was added twice",
+   "To make it faster"
+  ],
+  "answer": 2,
+  "why": "Inclusion and exclusion removes the double count."
+ },
+ {
+  "q": "What is the cost of each rectangle query after building a 2D prefix table?",
+  "options": [
+   "O(m)",
+   "O(m·n)",
+   "O(log n)",
+   "O(1)"
+  ],
+  "answer": 3,
+  "why": "Four table lookups give the answer."
+ },
+ {
+  "q": "Which inputs most often break spiral order code?",
+  "options": [
+   "Large numbers",
+   "A single row or a single column",
+   "Negative numbers",
+   "Square matrices"
+  ],
+  "answer": 1,
+  "why": "Those are where boundaries cross mid-loop."
+ }
+]
