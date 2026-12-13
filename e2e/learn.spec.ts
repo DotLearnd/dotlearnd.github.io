@@ -159,7 +159,7 @@ test.describe('Learn roadmap and modules', () => {
     await expect(page.getByRole('heading', { level: 1, name: 'AI agents and LLM engineering' })).toBeVisible();
     await expect(page.getByText(/^Course · \d+ modules · \d+ lessons · \d+ exercises · final test · about \d+ h$/), 'Course summary line missing').toBeVisible();
     await expect(page.locator('.chapter-no', { hasText: 'Module 1' })).toBeVisible();
-    await expect(page.locator('.lesson-no', { hasText: 'Lesson 1' })).toBeVisible();
+    await expect(page.getByRole('link', { name: /^Lesson 1: / }), 'Lessons are not numbered').toBeVisible();
     const practice = page.locator('#practice');
     await expect(practice.getByRole('link', { name: /Fit a chat into the context budget/ }), 'Course practice exercise missing').toBeVisible();
     await page.locator('#final-test').getByRole('link', { name: /Take the final test/ }).click();
