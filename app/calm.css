@@ -16,11 +16,11 @@ h1 { font-weight: 700; }
 .start-here .label, .roadmap-step .n, .search-link, .search-box input[type='search'], .link-btn, .crumbs, .tabs button,
 .lb-me .label, .lb-me-stats b, .mock-who, .mock-timer, .rb-block > summary, .quiz-edit legend, .option-key,
 .tile-label, .mini-number, .ring-text, .diagram-label, .pq-kind, .path-pill, .top-search kbd, .pz-streak b, .pz-badge,
-.pz-num, .pz-stepper output, .pz-result-big, .dq-answer {
+.pz-num, .pz-stepper output, .pz-result-big, .dq-answer, .tnum, .company-logo, .feature .ic, .article-card .ic {
   font-family: var(--sans);
   letter-spacing: 0;
 }
-.big-number, .lb-me-stats b, .mini-number, .pz-streak b, .dq-answer, .ring-text { font-variant-numeric: tabular-nums; }
+.tnum, .big-number, .lb-me-stats b, .mini-number, .pz-streak b, .dq-answer, .ring-text { font-variant-numeric: tabular-nums; }
 .kpi .label, .tile-label, .lb-me .label, .mock-who, .start-here .label, .pq-kind, .search-group h2 {
   text-transform: none; letter-spacing: 0; font-size: 0.82rem; font-weight: 600;
 }
@@ -168,7 +168,7 @@ h1 { font-weight: 700; }
 }
 
 /* ---------- Subject colours ---------- */
-.subject-mark { display: inline-grid; place-items: center; flex: none; border-radius: 12px; font-family: var(--heading); font-weight: 700; color: var(--tone-ink); background: var(--tone-soft); }
+.subject-mark { display: inline-grid; place-items: center; flex: none; border-radius: 12px; font-family: var(--sans); font-weight: 650; color: var(--tone-ink); background: var(--tone-soft); }
 .tone-core { --tone: #2f55b8; --tone-soft: #e8eefb; --tone-ink: #22408c; }
 .tone-engineering { --tone: #0f766e; --tone-soft: #e2f2ef; --tone-ink: #0f5e57; }
 .tone-build { --tone: #b4570b; --tone-soft: #fdeedd; --tone-ink: #8a4208; }
