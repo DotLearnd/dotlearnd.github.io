@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Why use separate queues for transactional and bulk notifications?",
+  "options": [
+   "Because bulk messages are larger",
+   "To save storage",
+   "So OTPs never wait behind a marketing campaign",
+   "Providers require it"
+  ],
+  "answer": 2,
+  "why": "Separate queues and workers let urgent messages flow even while a campaign drains slowly."
+ },
+ {
+  "q": "A sender service retries a request after a timeout. What prevents a duplicate notification?",
+  "options": [
+   "An idempotency key checked by the notification API",
+   "A longer timeout",
+   "Sending only by email",
+   "A bigger queue"
+  ],
+  "answer": 0,
+  "why": "The API recognises the repeated key and returns the earlier result instead of sending again."
+ },
+ {
+  "q": "A worker sends an SMS, then crashes before acknowledging the job. What happens with a typical queue?",
+  "options": [
+   "The job is lost",
+   "The SMS is cancelled",
+   "The queue stops",
+   "The job may be delivered again to another worker"
+  ],
+  "answer": 3,
+  "why": "Queues are usually at-least-once, so unacknowledged jobs return and may be processed twice."
+ },
+ {
+  "q": "FCM reports that a device token is no longer registered. What should you do?",
+  "options": [
+   "Retry with backoff forever",
+   "Mark the token invalid and stop sending to it",
+   "Switch to SMS for all users",
+   "Ignore the error"
+  ],
+  "answer": 1,
+  "why": "It is a permanent error, so retrying wastes capacity; removing the token keeps sends clean."
+ },
+ {
+  "q": "The main SMS gateway's error rate spikes. What keeps OTPs flowing?",
+  "options": [
+   "Waiting for it to recover",
+   "A circuit breaker that switches to a secondary gateway",
+   "Sending OTPs by email only",
+   "Increasing retries to 20"
+  ],
+  "answer": 1,
+  "why": "A second provider behind a circuit breaker turns a provider outage into a brief blip."
+ },
+ {
+  "q": "Where should 'user opted out of marketing SMS' be checked?",
+  "options": [
+   "In every sending team's code",
+   "At the SMS provider",
+   "Nowhere; users can block numbers",
+   "Centrally in the notification service before enqueuing"
+  ],
+  "answer": 3,
+  "why": "A central check means every sender respects preferences and unsubscribes consistently."
+ },
+ {
+  "q": "A job has failed 8 times with temporary errors. What is a good next step?",
+  "options": [
+   "Move it to a dead letter queue for inspection",
+   "Retry every second forever",
+   "Delete it silently",
+   "Send it on every channel"
+  ],
+  "answer": 0,
+  "why": "A dead letter queue stops endless retries while keeping the job for debugging."
+ },
+ {
+  "q": "How do you send a campaign at 9 am local time for users worldwide?",
+  "options": [
+   "Send everything at 9 am UTC",
+   "Let each phone decide",
+   "Group users by time zone and schedule a fan-out per zone",
+   "Send at midnight"
+  ],
+  "answer": 2,
+  "why": "Per-zone schedules make each group's send fire at their own 9 am."
+ },
+ {
+  "q": "What stops workers from exceeding a push provider's rate limit?",
+  "options": [
+   "Each worker guessing a safe speed",
+   "Larger messages",
+   "More workers",
+   "A shared token bucket per provider"
+  ],
+  "answer": 3,
+  "why": "A shared limiter coordinates all workers so the total stays under the provider's cap."
+ },
+ {
+  "q": "How should the bell icon's unread count be served quickly?",
+  "options": [
+   "COUNT(*) over all notifications on every page load",
+   "A per-user counter cached in Redis",
+   "Asking the push provider",
+   "Recomputing nightly"
+  ],
+  "answer": 1,
+  "why": "A cached counter updated on new and read events avoids counting rows on every request."
+ }
+]

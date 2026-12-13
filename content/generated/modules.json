@@ -1328,8 +1328,17 @@
     },
     {
      "title": "Building blocks",
-     "blurb": "Caches, databases at scale, partitioning and message queues: the parts every design is made of.",
+     "blurb": "Load balancers, caches, databases, queues, storage, search and IDs: the parts every design is made of, and how to keep them running.",
      "articles": [
+      {
+       "slug": "load-balancers-and-gateways",
+       "title": "Load balancers and API gateways",
+       "summary": "How traffic gets spread across many servers, the difference between layer 4 and layer 7 balancing, the common algorithms, health checks, and what an API gateway adds on top.",
+       "level": "intermediate",
+       "minutes": 13,
+       "quiz": 10,
+       "diagrams": 3
+      },
       {
        "slug": "caching",
        "title": "Caching - patterns, eviction, invalidation and stampedes",
@@ -1365,6 +1374,42 @@
        "minutes": 15,
        "quiz": 8,
        "diagrams": 2
+      },
+      {
+       "slug": "cdn-and-blob-storage",
+       "title": "CDNs and blob storage",
+       "summary": "Where large files like images and videos actually live, how object storage works, how a CDN serves them close to users, and how uploads and cache invalidation fit into a design.",
+       "level": "intermediate",
+       "minutes": 12,
+       "quiz": 10,
+       "diagrams": 3
+      },
+      {
+       "slug": "search-systems",
+       "title": "Search systems and inverted indexes",
+       "summary": "How full-text search works under the hood, why databases struggle with it, how an inverted index and relevance ranking work, and how to keep a search cluster in sync with your main database.",
+       "level": "intermediate",
+       "minutes": 13,
+       "quiz": 10,
+       "diagrams": 1
+      },
+      {
+       "slug": "unique-id-generation",
+       "title": "Generating unique IDs at scale",
+       "summary": "Why auto-increment breaks once you shard, and how UUIDs, ticket servers, range allocation and Snowflake-style IDs trade off size, ordering and coordination.",
+       "level": "intermediate",
+       "minutes": 11,
+       "quiz": 10,
+       "diagrams": 1
+      },
+      {
+       "slug": "reliability-and-observability",
+       "title": "Reliability and observability",
+       "summary": "How systems stay up when parts fail - timeouts, retries with backoff, circuit breakers, redundancy and graceful degradation - and how metrics, logs, traces and SLOs tell you when something is wrong.",
+       "level": "intermediate",
+       "minutes": 14,
+       "quiz": 12,
+       "diagrams": 1
       }
      ]
     },
@@ -1382,6 +1427,15 @@
        "diagrams": 3
       },
       {
+       "slug": "design-rate-limiter",
+       "title": "Design a rate limiter",
+       "summary": "A full walkthrough of a distributed rate limiter - requirements, where it sits, the token bucket, sliding window and other algorithms, a Redis-based design with atomic scripts, and the trade-offs interviewers probe.",
+       "level": "intermediate",
+       "minutes": 14,
+       "quiz": 10,
+       "diagrams": 1
+      },
+      {
        "slug": "design-chat-app",
        "title": "Design a chat application like WhatsApp",
        "summary": "A walkthrough of one-to-one and group messaging at scale, covering persistent connections, message routing, delivery receipts, offline delivery, message storage, ordering, presence and media.",
@@ -1397,6 +1451,102 @@
        "level": "advanced",
        "minutes": 15,
        "quiz": 7,
+       "diagrams": 3
+      },
+      {
+       "slug": "design-notification-system",
+       "title": "Design a notification system",
+       "summary": "A walkthrough of a system that sends push, SMS and email notifications at scale - requirements, user preferences, queues per channel, third-party providers, retries without duplicates, rate limits and tracking.",
+       "level": "intermediate",
+       "minutes": 13,
+       "quiz": 10,
+       "diagrams": 2
+      },
+      {
+       "slug": "design-autocomplete",
+       "title": "Design search autocomplete",
+       "summary": "A walkthrough of type-ahead suggestions - the trie with cached top results per prefix, building it offline from query logs, serving under 100 ms, sharding by prefix, and keeping suggestions fresh and safe.",
+       "level": "intermediate",
+       "minutes": 13,
+       "quiz": 10,
+       "diagrams": 2
+      },
+      {
+       "slug": "design-leaderboard",
+       "title": "Design a real-time leaderboard",
+       "summary": "A walkthrough of a game or contest leaderboard - why SQL ranking queries struggle, Redis sorted sets, rank around me, ties, daily and weekly boards, sharding millions of players, and recovering from failure.",
+       "level": "intermediate",
+       "minutes": 12,
+       "quiz": 10,
+       "diagrams": 1
+      }
+     ]
+    },
+    {
+     "title": "Harder design questions",
+     "blurb": "Larger systems where correctness, scale and failure handling all matter: crawlers, video, rides, payments, bookings, file sync and storage.",
+     "articles": [
+      {
+       "slug": "design-web-crawler",
+       "title": "Design a web crawler",
+       "summary": "A walkthrough of a crawler that fetches billions of pages - the URL frontier, politeness per host, DNS and fetching, deduplicating URLs and content with Bloom filters and fingerprints, and avoiding traps.",
+       "level": "advanced",
+       "minutes": 14,
+       "quiz": 10,
+       "diagrams": 1
+      },
+      {
+       "slug": "design-video-streaming",
+       "title": "Design a video streaming service",
+       "summary": "A walkthrough of a YouTube or Netflix style system - the upload and transcoding pipeline, adaptive bitrate streaming with HLS and DASH, CDN delivery, metadata, view counts and cost.",
+       "level": "advanced",
+       "minutes": 15,
+       "quiz": 10,
+       "diagrams": 3
+      },
+      {
+       "slug": "design-ride-hailing",
+       "title": "Design a ride-hailing app",
+       "summary": "A walkthrough of an Uber or Ola style system - streaming driver locations, geospatial indexes with geohash and H3, matching riders to drivers without double booking, trip state, pricing and real-time updates.",
+       "level": "advanced",
+       "minutes": 15,
+       "quiz": 10,
+       "diagrams": 2
+      },
+      {
+       "slug": "design-payment-system",
+       "title": "Design a payment system",
+       "summary": "A walkthrough of how an online checkout takes money safely - payment service providers, idempotency keys, a payment state machine, webhooks, a double-entry ledger, reconciliation and handling the unknown result.",
+       "level": "advanced",
+       "minutes": 15,
+       "quiz": 10,
+       "diagrams": 2
+      },
+      {
+       "slug": "design-ticket-booking",
+       "title": "Design a ticket booking system",
+       "summary": "A walkthrough of a BookMyShow or Ticketmaster style system - seat inventory, temporary holds with expiry, preventing double booking with locks or conditional updates, payment integration, and surviving a flash sale.",
+       "level": "advanced",
+       "minutes": 14,
+       "quiz": 10,
+       "diagrams": 2
+      },
+      {
+       "slug": "design-file-sync",
+       "title": "Design a file sync service like Google Drive",
+       "summary": "A walkthrough of Dropbox or Google Drive style storage - chunking files, content-addressed deduplication, metadata versus block storage, the sync protocol between devices, conflict handling, sharing and notifications.",
+       "level": "advanced",
+       "minutes": 14,
+       "quiz": 10,
+       "diagrams": 2
+      },
+      {
+       "slug": "design-key-value-store",
+       "title": "Design a distributed key-value store",
+       "summary": "A walkthrough of a Dynamo-style store - partitioning with consistent hashing, replication, quorum reads and writes, the CAP trade-off, versioning and conflicts, failure detection, and the LSM-tree storage engine.",
+       "level": "advanced",
+       "minutes": 15,
+       "quiz": 10,
        "diagrams": 3
       }
      ]

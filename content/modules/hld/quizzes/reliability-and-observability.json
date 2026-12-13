@@ -1,0 +1,134 @@
+[
+ {
+  "q": "A 99.9% monthly SLO allows roughly how much downtime in a 30-day month?",
+  "options": [
+   "About 4 minutes",
+   "About 7 hours",
+   "About 43 minutes",
+   "About 26 seconds"
+  ],
+  "answer": 2,
+  "why": "0.1% of 43,200 minutes is about 43 minutes."
+ },
+ {
+  "q": "Three hard dependencies in series are each 99.9% available. Roughly what is the best overall availability?",
+  "options": [
+   "99.7%",
+   "99.9%",
+   "99.99%",
+   "97%"
+  ],
+  "answer": 0,
+  "why": "Availabilities in series multiply: 0.999 cubed is about 0.997."
+ },
+ {
+  "q": "Why add random jitter to retry delays?",
+  "options": [
+   "To make retries faster",
+   "To avoid timeouts",
+   "To make requests idempotent",
+   "To stop clients that failed together from retrying together"
+  ],
+  "answer": 3,
+  "why": "Synchronised retries form a thundering herd; randomness spreads them out."
+ },
+ {
+  "q": "Which write is safe to retry automatically?",
+  "options": [
+   "Charge card with no idempotency key",
+   "Create order with an idempotency key the server remembers",
+   "Increment a counter by 1",
+   "Send an email"
+  ],
+  "answer": 1,
+  "why": "An idempotency key lets the server spot the duplicate and return the first result instead of acting twice."
+ },
+ {
+  "q": "Your app, the service it calls, and that service's DB client each retry 3 times. One request fails at the database. How many database calls can result?",
+  "options": [
+   "3",
+   "27",
+   "9",
+   "1"
+  ],
+  "answer": 1,
+  "why": "Retries multiply across layers: 3 × 3 × 3 = 27, which can flatten a struggling database."
+ },
+ {
+  "q": "What does a circuit breaker do in the open state?",
+  "options": [
+   "Sends every call through with retries",
+   "Sends a few trial calls",
+   "Restarts the dependency",
+   "Fails calls immediately without calling the dependency"
+  ],
+  "answer": 3,
+  "why": "Open means fail fast, sparing threads and giving the dependency time to recover."
+ },
+ {
+  "q": "The recommendation service hangs. What keeps checkout working?",
+  "options": [
+   "A separate small pool for recommendations, a timeout, and hiding the widget if it fails",
+   "A shared thread pool for all calls",
+   "Retrying recommendations 10 times",
+   "Raising checkout's timeout to 60 seconds"
+  ],
+  "answer": 0,
+  "why": "Bulkheads, timeouts and graceful degradation keep a non-critical failure off the critical path."
+ },
+ {
+  "q": "Average latency is 80 ms but users complain about slowness. What should you check?",
+  "options": [
+   "p50 latency",
+   "CPU only",
+   "p99 latency",
+   "Request count"
+  ],
+  "answer": 2,
+  "why": "The average hides the slow tail; p99 shows what the slowest 1% of requests experience."
+ },
+ {
+  "q": "Which signal best shows which hop made one checkout request take 2 seconds?",
+  "options": [
+   "A CPU metric",
+   "A daily log summary",
+   "Uptime percentage",
+   "A distributed trace"
+  ],
+  "answer": 3,
+  "why": "A trace records a span with timing for each service the request passed through."
+ },
+ {
+  "q": "What is an error budget?",
+  "options": [
+   "Money set aside for outages",
+   "The allowed failure between 100% and the SLO",
+   "The number of alerts per week",
+   "The retry limit"
+  ],
+  "answer": 1,
+  "why": "With a 99.9% SLO, 0.1% of requests may fail; spending that budget guides how fast the team ships risky changes."
+ },
+ {
+  "q": "Under heavy overload, what does load shedding do?",
+  "options": [
+   "Rejects low-priority requests early so the rest stay fast",
+   "Accepts every request and lets them all slow down",
+   "Adds more retries",
+   "Turns off logging"
+  ],
+  "answer": 0,
+  "why": "Refusing some work quickly keeps latency acceptable for the requests that matter most."
+ },
+ {
+  "q": "Which is the better alert to page an engineer at night?",
+  "options": [
+   "CPU above 80% on one host",
+   "Disk 50% full",
+   "Error-rate SLO burning fast for checkout",
+   "A deploy started"
+  ],
+  "answer": 2,
+  "why": "Page on symptoms users feel; causes like CPU belong on dashboards unless they need action."
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Two users try to hold seat F12 at the same moment. What guarantees only one succeeds?",
+  "options": [
+   "Reading the seat first, then updating it",
+   "Caching the seat map",
+   "A conditional UPDATE that only changes the seat if it is available",
+   "Sorting users by arrival time in the app"
+  ],
+  "answer": 2,
+  "why": "The database applies concurrent conditional updates one at a time, so only one changes the row from available."
+ },
+ {
+  "q": "Why is 'SELECT status, then UPDATE if available' unsafe without a lock?",
+  "options": [
+   "Two servers can both read 'available' before either writes",
+   "SELECT is slow",
+   "UPDATE needs an index",
+   "It is safe"
+  ],
+  "answer": 0,
+  "why": "Read-then-write leaves a gap in which another request can make the same decision."
+ },
+ {
+  "q": "A user selects two adjacent seats. How do you avoid giving them only one?",
+  "options": [
+   "Hold them one at a time",
+   "Hold the first and hope",
+   "Ask the user to pick one seat",
+   "Hold both in one transaction and roll back if either is taken"
+  ],
+  "answer": 3,
+  "why": "All-or-nothing transactions keep multi-seat selections consistent."
+ },
+ {
+  "q": "What happens to a held seat when the user abandons checkout?",
+  "options": [
+   "It stays held forever",
+   "The hold expires and the seat becomes available again",
+   "It is booked automatically",
+   "It is deleted"
+  ],
+  "answer": 1,
+  "why": "Holds carry an expiry time; queries treat expired holds as available and a job cleans them up."
+ },
+ {
+  "q": "Payment succeeds after the hold expired and someone else took the seat. What should happen?",
+  "options": [
+   "Book the seat for both users",
+   "Refund automatically and inform the user",
+   "Keep the money",
+   "Cancel the other user's booking"
+  ],
+  "answer": 1,
+  "why": "The confirmation's conditional check fails, so the system refunds rather than double booking."
+ },
+ {
+  "q": "What is the purpose of a virtual waiting room in a flash sale?",
+  "options": [
+   "To show ads",
+   "To store seat data",
+   "To replace payments",
+   "To admit users at a rate the booking service can handle"
+  ],
+  "answer": 3,
+  "why": "Controlled admission turns a stampede into steady load and is fairer than random errors."
+ },
+ {
+  "q": "Why can the seat map be served from a cache that may lag by a second?",
+  "options": [
+   "Correctness is enforced at the hold step, so stale views only cause an occasional retry",
+   "Seats rarely change",
+   "Users cannot see seats",
+   "The cache is always exact"
+  ],
+  "answer": 0,
+  "why": "The database check at hold time is the real guard; the map just guides the user."
+ },
+ {
+  "q": "You use Redis locks for seats during a sale. What must still happen?",
+  "options": [
+   "Nothing more",
+   "Delete the database",
+   "Confirm the booking with a conditional update in the database",
+   "Disable payments"
+  ],
+  "answer": 2,
+  "why": "The database stays the source of truth so a Redis failure cannot lead to a double sale."
+ },
+ {
+  "q": "How should seat data be partitioned to handle many shows?",
+  "options": [
+   "By user ID",
+   "By seat letter",
+   "Randomly per seat",
+   "By show ID"
+  ],
+  "answer": 3,
+  "why": "Each show's seats are booked together and independently of other shows."
+ },
+ {
+  "q": "Why make the payment window slightly shorter than the hold?",
+  "options": [
+   "To save money",
+   "So payments rarely complete after the hold has expired",
+   "Payment providers require it",
+   "To speed up the seat map"
+  ],
+  "answer": 1,
+  "why": "A buffer reduces late payments that would need automatic refunds."
+ }
+]

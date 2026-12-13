@@ -1,0 +1,112 @@
+[
+ {
+  "q": "With N = 3 replicas, which setting guarantees a read overlaps the latest successful write?",
+  "options": [
+   "R = 1, W = 1",
+   "R = 1, W = 2",
+   "R = 2, W = 2",
+   "R = 0, W = 3"
+  ],
+  "answer": 2,
+  "why": "R + W = 4 > 3, so the read and write sets always share at least one replica."
+ },
+ {
+  "q": "Why use virtual nodes in consistent hashing?",
+  "options": [
+   "To spread load evenly and let bigger machines take more of the ring",
+   "To encrypt keys",
+   "To avoid replication",
+   "To make hashing faster"
+  ],
+  "answer": 0,
+  "why": "Many positions per physical node smooth out uneven gaps on the ring."
+ },
+ {
+  "q": "During a partition, a shopping-cart store keeps accepting writes on both sides. Which CAP choice is that?",
+  "options": [
+   "CP",
+   "CA",
+   "None",
+   "AP"
+  ],
+  "answer": 3,
+  "why": "It stays available and accepts that replicas may diverge until the partition heals."
+ },
+ {
+  "q": "Two versions of a key have vector clocks {A:2} and {A:1, B:1}. What does that mean?",
+  "options": [
+   "The first is newer",
+   "They are concurrent, so both are kept as siblings",
+   "The second is newer",
+   "They are identical"
+  ],
+  "answer": 1,
+  "why": "Neither clock is greater than or equal to the other in every entry, so the writes happened concurrently."
+ },
+ {
+  "q": "What is the risk of last-write-wins conflict resolution?",
+  "options": [
+   "It is slow",
+   "Clock differences and concurrent writes can silently drop an update",
+   "It needs vector clocks",
+   "It cannot work with replicas"
+  ],
+  "answer": 1,
+  "why": "A write with an earlier timestamp loses even if it carried changes the other did not."
+ },
+ {
+  "q": "Replica C is down when a write arrives. What does a sloppy quorum do?",
+  "options": [
+   "Fails the write",
+   "Waits until C returns",
+   "Deletes the key",
+   "Writes to another healthy node with a hint to hand it to C later"
+  ],
+  "answer": 3,
+  "why": "Hinted handoff keeps writes available during short outages and returns the data when C recovers."
+ },
+ {
+  "q": "Why do replicas compare data with Merkle trees?",
+  "options": [
+   "To find differing key ranges while exchanging very little data",
+   "To compress data",
+   "To elect a leader",
+   "To encrypt traffic"
+  ],
+  "answer": 0,
+  "why": "Matching hashes prove ranges are identical; only differing branches are explored."
+ },
+ {
+  "q": "How do nodes learn about each other's health without a central coordinator?",
+  "options": [
+   "DNS",
+   "A single master node",
+   "A gossip protocol",
+   "Client reports"
+  ],
+  "answer": 2,
+  "why": "Each node periodically shares membership and heartbeats with a few random peers, and news spreads quickly."
+ },
+ {
+  "q": "In an LSM tree, what happens when the memtable fills up?",
+  "options": [
+   "Writes are rejected",
+   "It is deleted",
+   "It becomes a B-tree",
+   "It is flushed to disk as an immutable sorted SSTable"
+  ],
+  "answer": 3,
+  "why": "The sorted memtable is written out sequentially as a new SSTable."
+ },
+ {
+  "q": "What skips SSTables that cannot contain the requested key?",
+  "options": [
+   "Compaction",
+   "A Bloom filter per SSTable",
+   "The commit log",
+   "Vector clocks"
+  ],
+  "answer": 1,
+  "why": "A Bloom filter answers 'definitely not here' cheaply, so most files are never read."
+ }
+]

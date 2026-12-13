@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Why is plain auto-increment a problem after sharding?",
+  "options": [
+   "Integers overflow",
+   "Shards cannot store integers",
+   "Each shard would hand out the same numbers",
+   "It is too slow on one database"
+  ],
+  "answer": 2,
+  "why": "Each shard has its own counter, so without extra rules they collide."
+ },
+ {
+  "q": "Which ID scheme needs no coordination at all and fits time-ordered inserts?",
+  "options": [
+   "UUID v7",
+   "UUID v4",
+   "Ticket server",
+   "Auto-increment"
+  ],
+  "answer": 0,
+  "why": "UUID v7 starts with a timestamp, so it sorts by time, and any server can create one independently."
+ },
+ {
+  "q": "In a standard Snowflake ID, how many IDs can one machine create per millisecond?",
+  "options": [
+   "1,024",
+   "65,536",
+   "Unlimited",
+   "4,096"
+  ],
+  "answer": 3,
+  "why": "The 12-bit sequence field allows 4,096 values per millisecond per machine."
+ },
+ {
+  "q": "Two Snowflake generators were started with the same machine ID. What is the risk?",
+  "options": [
+   "Slower generation",
+   "Duplicate IDs",
+   "IDs become 128 bits",
+   "None"
+  ],
+  "answer": 1,
+  "why": "Same timestamp, same machine bits and same sequence produce the same ID."
+ },
+ {
+  "q": "NTP moves a server's clock back 50 ms. What should a Snowflake generator do?",
+  "options": [
+   "Keep generating as normal",
+   "Refuse or wait until the clock passes the last timestamp used",
+   "Reset the sequence to zero and continue",
+   "Switch to UUID v4 permanently"
+  ],
+  "answer": 1,
+  "why": "Continuing could reuse timestamps and create duplicates; waiting or refusing keeps IDs unique."
+ },
+ {
+  "q": "What is the main benefit of range allocation over a ticket server?",
+  "options": [
+   "IDs become random",
+   "IDs are strictly time ordered",
+   "No storage is needed",
+   "Only one network call per block instead of per ID"
+  ],
+  "answer": 3,
+  "why": "Servers hand out IDs from a block in memory, removing a round trip from every insert."
+ },
+ {
+  "q": "Why do random UUID v4 primary keys slow down heavy inserts?",
+  "options": [
+   "They land all over the B-tree, causing page splits and poor caching",
+   "They are text",
+   "They need a lock per insert",
+   "They cannot be indexed"
+  ],
+  "answer": 0,
+  "why": "Sequential keys append to the end of the index; random keys scatter writes across it."
+ },
+ {
+  "q": "Order URLs look like /orders/10423. What is the main risk?",
+  "options": [
+   "IDs will overflow",
+   "Slow page loads",
+   "People can guess other order IDs and estimate your volume",
+   "Caching breaks"
+  ],
+  "answer": 2,
+  "why": "Sequential public IDs are easy to enumerate and leak business volume; use a random public token."
+ },
+ {
+  "q": "Are Snowflake IDs strictly ordered across all machines?",
+  "options": [
+   "Yes, always",
+   "Never, they are random",
+   "Only if machine IDs are sorted",
+   "Only roughly, because machine clocks differ slightly"
+  ],
+  "answer": 3,
+  "why": "Each machine stamps its own clock, so IDs from different machines interleave within small clock differences."
+ },
+ {
+  "q": "How many bits does a Snowflake ID use for the timestamp, and roughly how long does it last?",
+  "options": [
+   "32 bits, 4 years",
+   "41 bits, about 69 years",
+   "48 bits, 8,900 years",
+   "64 bits, forever"
+  ],
+  "answer": 1,
+  "why": "41 bits of milliseconds cover about 69 years from the chosen epoch."
+ }
+]

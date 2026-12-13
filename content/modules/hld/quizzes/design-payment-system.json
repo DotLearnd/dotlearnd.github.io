@@ -1,0 +1,112 @@
+[
+ {
+  "q": "A customer double-clicks Pay. What stops a double charge?",
+  "options": [
+   "A faster database",
+   "Disabling the button only",
+   "An idempotency key per payment attempt, checked with a unique constraint",
+   "A longer timeout"
+  ],
+  "answer": 2,
+  "why": "The second request carries the same key and gets the stored result instead of a new charge."
+ },
+ {
+  "q": "The call to the payment provider times out. What is the right status?",
+  "options": [
+   "Pending or unknown, then confirm by querying the provider and waiting for the webhook",
+   "Failed, so the customer can retry",
+   "Succeeded",
+   "Deleted"
+  ],
+  "answer": 0,
+  "why": "You do not know the outcome; guessing either way risks double charges or free goods."
+ },
+ {
+  "q": "Why use a payment provider's hosted form or SDK for card details?",
+  "options": [
+   "It looks nicer",
+   "It is faster",
+   "It removes the need for idempotency",
+   "Raw card numbers never reach your servers, reducing PCI compliance scope"
+  ],
+  "answer": 3,
+  "why": "Your systems handle only tokens, which greatly reduces security and compliance burden."
+ },
+ {
+  "q": "Which ledger rule is correct?",
+  "options": [
+   "Update entries when a refund happens",
+   "Entries are append-only; a refund adds reversing entries",
+   "Store only current balances",
+   "Delete old entries yearly"
+  ],
+  "answer": 1,
+  "why": "Append-only, balanced entries keep a full audit trail and let balances be recomputed."
+ },
+ {
+  "q": "How should amounts be stored?",
+  "options": [
+   "As floats in rupees",
+   "As integers in the smallest unit, such as paise",
+   "As strings with currency symbols",
+   "As doubles rounded on display"
+  ],
+  "answer": 1,
+  "why": "Integers avoid floating-point rounding errors that make sums drift."
+ },
+ {
+  "q": "A webhook arrives twice for the same payment. What protects you?",
+  "options": [
+   "Ignoring all webhooks",
+   "Returning 500",
+   "Refunding automatically",
+   "Storing event IDs and applying transitions conditionally"
+  ],
+  "answer": 3,
+  "why": "Duplicate events are recognised and cannot apply the same change twice."
+ },
+ {
+  "q": "Why verify the signature on payment webhooks?",
+  "options": [
+   "So attackers cannot send fake 'payment succeeded' events",
+   "To compress them",
+   "To speed up processing",
+   "Providers do not sign them"
+  ],
+  "answer": 0,
+  "why": "Without verification anyone could call the endpoint and mark unpaid orders as paid."
+ },
+ {
+  "q": "What does daily reconciliation do?",
+  "options": [
+   "Deletes failed payments",
+   "Sends marketing emails",
+   "Compares your records with the provider's settlement report and flags differences",
+   "Recalculates prices"
+  ],
+  "answer": 2,
+  "why": "It catches lost webhooks, reversals and bugs that left records out of sync."
+ },
+ {
+  "q": "Payment succeeded but order confirmation fails. In a saga, what happens?",
+  "options": [
+   "Nothing",
+   "The customer is charged again",
+   "The inventory is deleted",
+   "The compensating action runs, such as a refund"
+  ],
+  "answer": 3,
+  "why": "Each saga step has a compensation that undoes it when a later step fails."
+ },
+ {
+  "q": "Why write the payment row before calling the provider?",
+  "options": [
+   "To save time",
+   "So a crash mid-call leaves a pending record a background job can resolve",
+   "Providers require it",
+   "To avoid idempotency keys"
+  ],
+  "answer": 1,
+  "why": "A stored pending row means no attempt is forgotten; a job can check its real status later."
+ }
+]

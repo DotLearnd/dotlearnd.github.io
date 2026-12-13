@@ -2012,6 +2012,18 @@
     "lesson": "back-of-the-envelope-estimation"
    },
    {
+    "title": "NGINX HTTP load balancing guide",
+    "url": "https://docs.nginx.com/nginx/admin-guide/load-balancer/http-load-balancer/",
+    "note": "",
+    "lesson": "load-balancers-and-gateways"
+   },
+   {
+    "title": "What is Elastic Load Balancing? (AWS docs)",
+    "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html",
+    "note": "",
+    "lesson": "load-balancers-and-gateways"
+   },
+   {
     "title": "Redis documentation",
     "url": "https://redis.io/docs/latest/",
     "note": "",
@@ -2066,6 +2078,60 @@
     "lesson": "messaging-and-async"
    },
    {
+    "title": "Cache-Control header (MDN)",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Cache-Control",
+    "note": "",
+    "lesson": "cdn-and-blob-storage"
+   },
+   {
+    "title": "Sharing objects with presigned URLs (Amazon S3 docs)",
+    "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/ShareObjectPreSignedURL.html",
+    "note": "",
+    "lesson": "cdn-and-blob-storage"
+   },
+   {
+    "title": "Elasticsearch guide (Elastic docs)",
+    "url": "https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html",
+    "note": "",
+    "lesson": "search-systems"
+   },
+   {
+    "title": "PostgreSQL full text search",
+    "url": "https://www.postgresql.org/docs/current/textsearch.html",
+    "note": "",
+    "lesson": "search-systems"
+   },
+   {
+    "title": "Introduction to Information Retrieval (free online book, Stanford)",
+    "url": "https://nlp.stanford.edu/IR-book/",
+    "note": "",
+    "lesson": "search-systems"
+   },
+   {
+    "title": "Snowflake source and design notes (Twitter, GitHub)",
+    "url": "https://github.com/twitter-archive/snowflake",
+    "note": "",
+    "lesson": "unique-id-generation"
+   },
+   {
+    "title": "RFC 9562: Universally Unique IDentifiers, including UUID version 7",
+    "url": "https://www.rfc-editor.org/rfc/rfc9562",
+    "note": "",
+    "lesson": "unique-id-generation"
+   },
+   {
+    "title": "Timeouts, retries and backoff with jitter (Amazon Builders' Library)",
+    "url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
+    "note": "",
+    "lesson": "reliability-and-observability"
+   },
+   {
+    "title": "OpenTelemetry documentation",
+    "url": "https://opentelemetry.io/docs/",
+    "note": "",
+    "lesson": "reliability-and-observability"
+   },
+   {
     "title": "Redirections in HTTP (MDN)",
     "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Redirections",
     "note": "",
@@ -2076,6 +2142,24 @@
     "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
     "note": "",
     "lesson": "design-url-shortener"
+   },
+   {
+    "title": "Scaling your API with rate limiters (Stripe engineering blog)",
+    "url": "https://stripe.com/blog/rate-limiters",
+    "note": "",
+    "lesson": "design-rate-limiter"
+   },
+   {
+    "title": "429 Too Many Requests (MDN)",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+    "note": "",
+    "lesson": "design-rate-limiter"
+   },
+   {
+    "title": "Redis INCR command docs, including the rate limiter pattern",
+    "url": "https://redis.io/docs/latest/commands/incr/",
+    "note": "",
+    "lesson": "design-rate-limiter"
    },
    {
     "title": "The WebSocket API (MDN)",
@@ -2100,6 +2184,168 @@
     "url": "https://redis.io/docs/latest/develop/data-types/",
     "note": "",
     "lesson": "design-news-feed"
+   },
+   {
+    "title": "Firebase Cloud Messaging documentation",
+    "url": "https://firebase.google.com/docs/cloud-messaging",
+    "note": "",
+    "lesson": "design-notification-system"
+   },
+   {
+    "title": "Sending notification requests to APNs (Apple developer docs)",
+    "url": "https://developer.apple.com/documentation/usernotifications/sending-notification-requests-to-apns",
+    "note": "",
+    "lesson": "design-notification-system"
+   },
+   {
+    "title": "Amazon SQS dead-letter queues",
+    "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html",
+    "note": "",
+    "lesson": "design-notification-system"
+   },
+   {
+    "title": "Trie (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Trie",
+    "note": "",
+    "lesson": "design-autocomplete"
+   },
+   {
+    "title": "How Google autocomplete works (Google blog)",
+    "url": "https://blog.google/products/search/how-google-autocomplete-works-search/",
+    "note": "",
+    "lesson": "design-autocomplete"
+   },
+   {
+    "title": "Redis sorted sets",
+    "url": "https://redis.io/docs/latest/develop/data-types/sorted-sets/",
+    "note": "",
+    "lesson": "design-leaderboard"
+   },
+   {
+    "title": "Skip list (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Skip_list",
+    "note": "",
+    "lesson": "design-leaderboard"
+   },
+   {
+    "title": "Introduction to Information Retrieval, chapter 20: Web crawling (Stanford, free)",
+    "url": "https://nlp.stanford.edu/IR-book/html/htmledition/web-crawling-and-indexes-1.html",
+    "note": "",
+    "lesson": "design-web-crawler"
+   },
+   {
+    "title": "How Google interprets robots.txt (Google Search Central)",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt",
+    "note": "",
+    "lesson": "design-web-crawler"
+   },
+   {
+    "title": "Bloom filter (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bloom_filter",
+    "note": "",
+    "lesson": "design-web-crawler"
+   },
+   {
+    "title": "HTTP Live Streaming overview (Apple developer docs)",
+    "url": "https://developer.apple.com/documentation/http-live-streaming",
+    "note": "",
+    "lesson": "design-video-streaming"
+   },
+   {
+    "title": "Netflix Open Connect",
+    "url": "https://openconnect.netflix.com/en/",
+    "note": "",
+    "lesson": "design-video-streaming"
+   },
+   {
+    "title": "Netflix Technology Blog",
+    "url": "https://netflixtechblog.com/",
+    "note": "",
+    "lesson": "design-video-streaming"
+   },
+   {
+    "title": "H3: Uber's hexagonal hierarchical spatial index (Uber engineering blog)",
+    "url": "https://www.uber.com/blog/h3/",
+    "note": "",
+    "lesson": "design-ride-hailing"
+   },
+   {
+    "title": "H3 documentation",
+    "url": "https://h3geo.org/docs/",
+    "note": "",
+    "lesson": "design-ride-hailing"
+   },
+   {
+    "title": "Redis geospatial indexes",
+    "url": "https://redis.io/docs/latest/develop/data-types/geospatial/",
+    "note": "",
+    "lesson": "design-ride-hailing"
+   },
+   {
+    "title": "Designing robust and predictable APIs with idempotency (Stripe blog)",
+    "url": "https://stripe.com/blog/idempotency",
+    "note": "",
+    "lesson": "design-payment-system"
+   },
+   {
+    "title": "Stripe webhooks documentation",
+    "url": "https://docs.stripe.com/webhooks",
+    "note": "",
+    "lesson": "design-payment-system"
+   },
+   {
+    "title": "PCI Security Standards Council",
+    "url": "https://www.pcisecuritystandards.org/",
+    "note": "",
+    "lesson": "design-payment-system"
+   },
+   {
+    "title": "PostgreSQL explicit locking (SELECT FOR UPDATE)",
+    "url": "https://www.postgresql.org/docs/current/explicit-locking.html",
+    "note": "",
+    "lesson": "design-ticket-booking"
+   },
+   {
+    "title": "PostgreSQL transaction isolation",
+    "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+    "note": "",
+    "lesson": "design-ticket-booking"
+   },
+   {
+    "title": "Redis SET command, including NX and expiry options",
+    "url": "https://redis.io/docs/latest/commands/set/",
+    "note": "",
+    "lesson": "design-ticket-booking"
+   },
+   {
+    "title": "Dropbox engineering blog",
+    "url": "https://dropbox.tech/",
+    "note": "",
+    "lesson": "design-file-sync"
+   },
+   {
+    "title": "Rolling hash and content-defined chunking (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rolling_hash",
+    "note": "",
+    "lesson": "design-file-sync"
+   },
+   {
+    "title": "Dynamo: Amazon's Highly Available Key-value Store (paper, All Things Distributed)",
+    "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
+    "note": "",
+    "lesson": "design-key-value-store"
+   },
+   {
+    "title": "Apache Cassandra architecture overview",
+    "url": "https://cassandra.apache.org/doc/latest/cassandra/architecture/overview.html",
+    "note": "",
+    "lesson": "design-key-value-store"
+   },
+   {
+    "title": "Designing Data-Intensive Applications resources (Martin Kleppmann)",
+    "url": "https://dataintensive.net/",
+    "note": "",
+    "lesson": "design-key-value-store"
    }
   ],
   "lld": [

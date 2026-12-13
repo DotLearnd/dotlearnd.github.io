@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Why is a creator's upload sent straight to object storage with a pre-signed URL?",
+  "options": [
+   "It makes the video public",
+   "It transcodes the video",
+   "App servers stay free and the client can resume a large upload",
+   "It skips authentication"
+  ],
+  "answer": 2,
+  "why": "Large uploads bypass app servers, and multipart uploads can resume after a dropped connection."
+ },
+ {
+  "q": "Bandwidth drops suddenly while watching. What does an adaptive player do?",
+  "options": [
+   "Switches the next segments to a lower quality",
+   "Freezes until bandwidth returns",
+   "Restarts the video",
+   "Downloads the whole file"
+  ],
+  "answer": 0,
+  "why": "It picks each segment's quality from measured speed and buffer level, trading quality for smooth playback."
+ },
+ {
+  "q": "What does an HLS or DASH manifest contain?",
+  "options": [
+   "The full video bytes",
+   "User comments",
+   "DRM keys only",
+   "The list of available qualities and their segments"
+  ],
+  "answer": 3,
+  "why": "The manifest tells the player which renditions exist and where each segment is."
+ },
+ {
+  "q": "A 60-minute video needs 6 resolutions. How do you transcode it quickly?",
+  "options": [
+   "One big machine encodes it start to finish",
+   "Split it into pieces and encode piece × resolution jobs in parallel",
+   "Only encode 1080p",
+   "Let the CDN encode it"
+  ],
+  "answer": 1,
+  "why": "Parallel jobs across a worker pool turn hours of encoding into minutes."
+ },
+ {
+  "q": "Why are video segments ideal for CDN caching?",
+  "options": [
+   "They are encrypted",
+   "They are immutable small files that can be cached for a long time",
+   "They change every hour",
+   "They are tiny text files"
+  ],
+  "answer": 1,
+  "why": "Content that never changes can be cached at the edge indefinitely."
+ },
+ {
+  "q": "Why might a service encode its most popular videos in AV1?",
+  "options": [
+   "AV1 encodes faster",
+   "AV1 needs no CDN",
+   "Browsers require it",
+   "AV1 costs more compute once but saves bandwidth on every view"
+  ],
+  "answer": 3,
+  "why": "For heavily watched videos, the bandwidth savings across millions of views outweigh the extra encoding cost."
+ },
+ {
+  "q": "How should view counts be updated for a viral video?",
+  "options": [
+   "Send view events to a queue and add aggregated counts in batches",
+   "UPDATE the row on every view",
+   "Count only on page refresh",
+   "Store counts in the CDN"
+  ],
+  "answer": 0,
+  "why": "Batching removes the single-row write hotspot; displayed counts lag slightly."
+ },
+ {
+  "q": "Where does almost all watch traffic come from in a large video service?",
+  "options": [
+   "The metadata database",
+   "The upload service",
+   "CDN edge caches near users",
+   "The transcoding workers"
+  ],
+  "answer": 2,
+  "why": "Serving from edges keeps latency low and avoids moving huge traffic across the internet."
+ },
+ {
+  "q": "A transcoding worker crashes halfway through a job. What happens in a good design?",
+  "options": [
+   "The video is lost",
+   "The creator must re-upload",
+   "Viewers see a broken video",
+   "The job is retried from the safe raw file in storage"
+  ],
+  "answer": 3,
+  "why": "Stateless workers and a stored original mean failures only delay processing."
+ },
+ {
+  "q": "Why start playback at a lower quality?",
+  "options": [
+   "To save storage",
+   "So the first segment arrives quickly and playback begins sooner",
+   "Because high quality needs a login",
+   "To avoid DRM"
+  ],
+  "answer": 1,
+  "why": "A smaller first segment downloads faster; the player can then step up as it measures bandwidth."
+ }
+]

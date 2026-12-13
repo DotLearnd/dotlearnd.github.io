@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Where should a photo app keep the 3 MB image files themselves?",
+  "options": [
+   "In a BLOB column of the users table",
+   "In the app servers' local disks",
+   "In object storage, with metadata in the database",
+   "In Redis"
+  ],
+  "answer": 2,
+  "why": "Object storage is cheap and durable for large files; the database keeps the small metadata row and the object key."
+ },
+ {
+  "q": "What is the main reason a CDN lowers latency?",
+  "options": [
+   "It serves cached copies from edge servers near the user",
+   "It compresses files better than the origin",
+   "It uses faster disks",
+   "It skips TLS"
+  ],
+  "answer": 0,
+  "why": "A nearby edge means a short network round trip instead of crossing continents to the origin."
+ },
+ {
+  "q": "Which naming approach removes most cache invalidation pain?",
+  "options": [
+   "Overwrite the same key on every change",
+   "Use very long cache lifetimes on changing keys",
+   "Disable the CDN for images",
+   "Give each version a new key and update the URL"
+  ],
+  "answer": 3,
+  "why": "Immutable, versioned keys can be cached forever, and changes appear as new URLs with fresh cache entries."
+ },
+ {
+  "q": "Why use a pre-signed URL for uploads?",
+  "options": [
+   "It makes files public",
+   "The client uploads straight to storage without your servers handling the bytes or your keys leaking",
+   "It compresses the upload",
+   "It avoids the need for a database"
+  ],
+  "answer": 1,
+  "why": "The signed link allows one operation on one key for a short time, keeping servers free and credentials private."
+ },
+ {
+  "q": "A 2 GB upload keeps failing at 90 percent on a flaky connection. What helps most?",
+  "options": [
+   "A bigger app server",
+   "Multipart upload with retryable parts",
+   "A push CDN",
+   "Longer cache lifetimes"
+  ],
+  "answer": 1,
+  "why": "Only the failed parts need to be retried, and parts can upload in parallel."
+ },
+ {
+  "q": "Which header is right for a per-user account page?",
+  "options": [
+   "Cache-Control: public, max-age=31536000",
+   "Cache-Control: immutable",
+   "No header at all",
+   "Cache-Control: private, no-store"
+  ],
+  "answer": 3,
+  "why": "Private responses must never be cached and served by a shared CDN to other users."
+ },
+ {
+  "q": "After upload, videos must be transcoded into several resolutions. How should this run?",
+  "options": [
+   "Asynchronously, triggered by an upload event through a queue",
+   "Inside the upload request before returning",
+   "On the CDN edge",
+   "In the database"
+  ],
+  "answer": 0,
+  "why": "Transcoding is slow; an event and workers let the upload return fast while processing happens in the background."
+ },
+ {
+  "q": "How do you let only authorised users download a private file through a CDN?",
+  "options": [
+   "Make the bucket public but hide the URL",
+   "Use round robin",
+   "Issue short-lived signed URLs after a permission check",
+   "Store the file in the database"
+  ],
+  "answer": 2,
+  "why": "Signed, expiring URLs prove the app approved the request, and the link stops working soon after."
+ },
+ {
+  "q": "When is a push CDN a better fit than a pull CDN?",
+  "options": [
+   "For user avatars that change randomly",
+   "For private documents",
+   "When traffic is low",
+   "When you know the content in advance, such as a big release"
+  ],
+  "answer": 3,
+  "why": "Pushing ahead of time places the content at every edge before the rush, so the first users do not all miss."
+ },
+ {
+  "q": "Photos older than a year are rarely viewed. What cuts storage cost?",
+  "options": [
+   "Delete them",
+   "A lifecycle rule moving them to a cheaper storage class",
+   "Move them into the database",
+   "Serve them without a CDN"
+  ],
+  "answer": 1,
+  "why": "Infrequent-access and archive classes cost less per gigabyte for data that is rarely read."
+ }
+]

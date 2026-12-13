@@ -1,0 +1,112 @@
+[
+ {
+  "q": "You change the last few kilobytes of a 2 GB file. With content-hashed chunks, what uploads?",
+  "options": [
+   "The whole 2 GB file",
+   "Nothing",
+   "Only the chunk or chunks whose hash changed",
+   "Every chunk, because the file changed"
+  ],
+  "answer": 2,
+  "why": "Unchanged chunks keep their hashes, so the server already has them."
+ },
+ {
+  "q": "Why does content-defined chunking beat fixed-size chunks for inserts?",
+  "options": [
+   "Boundaries follow the data, so an insert changes only nearby chunks",
+   "It uses smaller chunks",
+   "It skips hashing",
+   "It compresses better"
+  ],
+  "answer": 0,
+  "why": "With fixed sizes, one inserted byte shifts every boundary and changes every hash."
+ },
+ {
+  "q": "Where should file chunks live?",
+  "options": [
+   "In the metadata database",
+   "On the notification servers",
+   "In Redis only",
+   "In object storage keyed by content hash"
+  ],
+  "answer": 3,
+  "why": "Chunks are large and immutable, which suits cheap, durable object storage."
+ },
+ {
+  "q": "Why upload chunks before committing the new version's metadata?",
+  "options": [
+   "It is faster",
+   "So no committed version ever points to a missing chunk",
+   "To skip permission checks",
+   "Metadata cannot be written first"
+  ],
+  "answer": 1,
+  "why": "Committing first could expose a version other devices cannot download."
+ },
+ {
+  "q": "A device was offline for a week. How does it catch up?",
+  "options": [
+   "Re-downloads every file",
+   "Asks for changes since its cursor in the change journal",
+   "Waits for new notifications only",
+   "Asks the user"
+  ],
+  "answer": 1,
+  "why": "The journal holds every change in order, so the cursor tells the server exactly what was missed."
+ },
+ {
+  "q": "Two offline edits to the same file are committed, both based on version 7. What happens?",
+  "options": [
+   "The second overwrites the first silently",
+   "Both are merged automatically",
+   "Both are rejected",
+   "The first becomes version 8 and the second is saved as a conflicted copy"
+  ],
+  "answer": 3,
+  "why": "Optimistic concurrency rejects the stale commit, and keeping a conflicted copy loses no work."
+ },
+ {
+  "q": "What is the role of push notifications in sync correctness?",
+  "options": [
+   "They are hints to check now; the change journal guarantees nothing is missed",
+   "They carry the file data",
+   "They replace the metadata database",
+   "They resolve conflicts"
+  ],
+  "answer": 0,
+  "why": "A lost notification only delays sync, because the device reads the journal from its cursor."
+ },
+ {
+  "q": "Why can't you delete a chunk as soon as one file version is removed?",
+  "options": [
+   "Chunks are encrypted",
+   "Object storage forbids deletes",
+   "Other versions or other files may still reference the same chunk",
+   "Chunks are too large"
+  ],
+  "answer": 2,
+  "why": "Deduplication shares chunks, so deletion needs reference counts or mark-and-sweep."
+ },
+ {
+  "q": "What privacy risk comes with deduplicating chunks across all users?",
+  "options": [
+   "Slower uploads",
+   "Files get corrupted",
+   "Chunks become public",
+   "It can reveal whether a known file already exists in the system"
+  ],
+  "answer": 3,
+  "why": "An instant 'already have it' response can leak that someone else stored the same file."
+ },
+ {
+  "q": "How should metadata be partitioned?",
+  "options": [
+   "By file size",
+   "By namespace, such as a user's root or a shared folder",
+   "By chunk hash",
+   "Randomly per request"
+  ],
+  "answer": 1,
+  "why": "A namespace's files, versions and journal are read together, so they belong in one partition."
+ }
+]

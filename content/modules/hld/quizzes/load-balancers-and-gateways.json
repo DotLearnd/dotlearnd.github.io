@@ -1,0 +1,112 @@
+[
+ {
+  "q": "You need to send /api/* to API servers and /static/* to a cache tier. Which load balancer can do this?",
+  "options": [
+   "Layer 4, because it is faster",
+   "Either, since both see the path",
+   "Layer 7, because it can read the URL path",
+   "Neither; this needs DNS"
+  ],
+  "answer": 2,
+  "why": "Only a layer 7 balancer parses the HTTP request, so only it can route by path."
+ },
+ {
+  "q": "Requests vary from 5 ms to 5 s. Which algorithm keeps load most even with little effort?",
+  "options": [
+   "Least connections",
+   "Round robin",
+   "Weighted round robin",
+   "Random"
+  ],
+  "answer": 0,
+  "why": "Slow requests hold connections open, so least connections naturally sends new work to servers that are not stuck on slow requests."
+ },
+ {
+  "q": "Each app server keeps a local cache of user data. How should the balancer route to make good use of it?",
+  "options": [
+   "Round robin",
+   "Least response time",
+   "Sticky sessions with a random cookie",
+   "Consistent hashing on user ID"
+  ],
+  "answer": 3,
+  "why": "Hashing the user ID sends each user to the same server, and consistent hashing moves only a small share of users when servers change."
+ },
+ {
+  "q": "Every server's health check queries the shared database. The database has a 10-second blip. What happens?",
+  "options": [
+   "Nothing; health checks ignore the database",
+   "All servers fail their checks and the balancer has nowhere to send traffic",
+   "Only one server is marked down",
+   "The balancer switches to layer 4"
+  ],
+  "answer": 1,
+  "why": "Tying liveness to a shared dependency makes every server look dead at once, turning a blip into a full outage."
+ },
+ {
+  "q": "What is the main fix for the problems caused by sticky sessions?",
+  "options": [
+   "Use a layer 4 balancer",
+   "Keep session state in a shared store or signed token so servers are stateless",
+   "Add more servers",
+   "Use round robin"
+  ],
+  "answer": 1,
+  "why": "Stateless servers let any server handle any request, which removes uneven load and lost sessions."
+ },
+ {
+  "q": "Which job belongs in the API gateway?",
+  "options": [
+   "Calculating a premium user's discount",
+   "Deciding whether stock is available",
+   "Writing orders to the database",
+   "Checking the JWT and rate limiting per API key"
+  ],
+  "answer": 3,
+  "why": "Auth and rate limiting are cross-cutting concerns the gateway handles once; business rules belong in services."
+ },
+ {
+  "q": "How do managed cloud load balancers avoid being a single point of failure?",
+  "options": [
+   "They are spread across several nodes and availability zones",
+   "They run on one very large machine",
+   "They cache every response",
+   "They use sticky sessions"
+  ],
+  "answer": 0,
+  "why": "Running many balancer nodes across zones means one failure does not take the front door down."
+ },
+ {
+  "q": "Many balancer nodes cannot share exact connection counts. Which algorithm gives near-least-connections results with little coordination?",
+  "options": [
+   "Round robin",
+   "IP hash",
+   "Power of two choices",
+   "Weighted random"
+  ],
+  "answer": 2,
+  "why": "Picking two random servers and choosing the less busy one gets close to least connections using only local information."
+ },
+ {
+  "q": "A mobile home screen needs data from three services. What gateway feature cuts the app's round trips?",
+  "options": [
+   "TLS termination",
+   "Weighted routing",
+   "Health checks",
+   "Request aggregation"
+  ],
+  "answer": 3,
+  "why": "The gateway can fan out to the three services and return one combined response."
+ },
+ {
+  "q": "Which statement about layer 4 balancers is true?",
+  "options": [
+   "They can retry a failed HTTP request on another server",
+   "They route whole connections using IPs and ports",
+   "They must end TLS",
+   "They route by cookie"
+  ],
+  "answer": 1,
+  "why": "Layer 4 sees only the transport layer, so it picks a server per connection and cannot inspect HTTP."
+ }
+]

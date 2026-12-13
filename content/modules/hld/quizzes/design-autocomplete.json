@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Why cache the top k completions at every trie node?",
+  "options": [
+   "To save memory",
+   "To make inserts faster",
+   "So a lookup is just a walk down the prefix, with no subtree search",
+   "Because tries cannot store counts"
+  ],
+  "answer": 2,
+  "why": "A short prefix's subtree can hold millions of queries; caching top k turns the lookup into O(prefix length)."
+ },
+ {
+  "q": "What is the main cost of caching top k at every node?",
+  "options": [
+   "More memory and harder updates, so the trie is built offline",
+   "Slower lookups",
+   "Lower accuracy",
+   "It needs a SQL database"
+  ],
+  "answer": 0,
+  "why": "A count change can affect every prefix of a query, which is why rebuilding in batches is simpler."
+ },
+ {
+  "q": "How do weighted counts help suggestions?",
+  "options": [
+   "They make old popular queries rank higher",
+   "They remove duplicates",
+   "They speed up lookups",
+   "Recent searches count more, so rankings follow current interest"
+  ],
+  "answer": 3,
+  "why": "Decaying older counts lets current trends rise while stale queries fade."
+ },
+ {
+  "q": "A news story breaks now. Hourly rebuilds will miss it for up to an hour. What helps?",
+  "options": [
+   "Rebuild every second",
+   "A small streaming layer that detects trending queries and merges them at serving time",
+   "Ask users to refresh",
+   "Turn off caching"
+  ],
+  "answer": 1,
+  "why": "A real-time layer handles the few spiking queries while the main trie stays stable."
+ },
+ {
+  "q": "Why shard by measured traffic instead of evenly by letters?",
+  "options": [
+   "Letters are hard to compare",
+   "Far more queries start with some letters than others",
+   "Tries need it",
+   "It makes caching impossible"
+  ],
+  "answer": 1,
+  "why": "Even letter ranges would leave some shards overloaded, such as those holding 's'."
+ },
+ {
+  "q": "What does client-side debouncing do?",
+  "options": [
+   "Retries failed requests",
+   "Encrypts the query",
+   "Sorts suggestions",
+   "Sends a request only after the user pauses briefly"
+  ],
+  "answer": 3,
+  "why": "Waiting for a short pause skips requests for keystrokes the user quickly types past."
+ },
+ {
+  "q": "How should servers switch to a new trie snapshot?",
+  "options": [
+   "Load it beside the old one and swap a reference atomically",
+   "Stop serving, load, restart",
+   "Edit the old trie in place",
+   "Delete the old trie first"
+  ],
+  "answer": 0,
+  "why": "An atomic swap means no request sees a half-built trie and there is no downtime."
+ },
+ {
+  "q": "Why drop queries searched by very few distinct users?",
+  "options": [
+   "They slow the trie",
+   "They cannot be stored",
+   "They are noise and may contain personal information",
+   "They break sorting"
+  ],
+  "answer": 2,
+  "why": "Rare queries add little value and can leak private details like names or addresses."
+ },
+ {
+  "q": "A phrase is newly flagged as offensive. How do you remove it before the next build?",
+  "options": [
+   "Wait for the next build",
+   "Delete the trie",
+   "Change the shard map",
+   "Apply the blocklist at serving time as well"
+  ],
+  "answer": 3,
+  "why": "Filtering at serving time takes effect immediately."
+ },
+ {
+  "q": "With 10M users, 10 searches each and about 20 characters per search, roughly how many lookups per day if every keystroke queries?",
+  "options": [
+   "200 million",
+   "2 billion",
+   "20 billion",
+   "20 million"
+  ],
+  "answer": 1,
+  "why": "10M × 10 × 20 = 2 billion lookups a day, about 23,000 per second on average."
+ }
+]

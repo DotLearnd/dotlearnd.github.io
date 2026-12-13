@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Why does 'SELECT COUNT(*) WHERE score > mine' scale badly for rank?",
+  "options": [
+   "COUNT is not supported",
+   "It locks the table",
+   "It may scan millions of index entries for each request",
+   "Indexes cannot sort scores"
+  ],
+  "answer": 2,
+  "why": "A mid-table player's rank requires counting every higher score, which grows with the number of players."
+ },
+ {
+  "q": "Which Redis command returns a player's rank in a sorted set ordered high to low?",
+  "options": [
+   "ZREVRANK",
+   "ZSCORE",
+   "ZADD",
+   "ZCARD"
+  ],
+  "answer": 0,
+  "why": "ZREVRANK gives the 0-based position when ordering from highest to lowest score."
+ },
+ {
+  "q": "What is the cost of ZINCRBY on a sorted set with n members?",
+  "options": [
+   "O(1)",
+   "O(n)",
+   "O(n log n)",
+   "O(log n)"
+  ],
+  "answer": 3,
+  "why": "Updating a score repositions the member in the skip list in logarithmic time."
+ },
+ {
+  "q": "Who should be allowed to add points to the leaderboard?",
+  "options": [
+   "The player's browser",
+   "The game server or judge, through a validated score service",
+   "Anyone with the API URL",
+   "The CDN"
+  ],
+  "answer": 1,
+  "why": "Clients can be tampered with; trusted servers compute and validate scores."
+ },
+ {
+  "q": "To rank equal scores by who reached them first, what do you store?",
+  "options": [
+   "The username first",
+   "A combined score of points plus an inverted timestamp",
+   "Only the timestamp",
+   "Two separate sorted sets"
+  ],
+  "answer": 1,
+  "why": "Encoding time into the score breaks ties in favour of the earlier achiever."
+ },
+ {
+  "q": "How do you support a weekly leaderboard?",
+  "options": [
+   "Delete the all-time board weekly",
+   "Filter the all-time set by date",
+   "Recompute from SQL every request",
+   "A separate sorted set per week with an expiry after it ends"
+  ],
+  "answer": 3,
+  "why": "Per-window sets are updated from each event and expire on their own."
+ },
+ {
+  "q": "How do you show a leaderboard among a player's 200 friends?",
+  "options": [
+   "Fetch the friends' scores with ZMSCORE and sort them in the API",
+   "Create a sorted set per friend pair",
+   "Scan the whole global set",
+   "Ask each friend's client"
+  ],
+  "answer": 0,
+  "why": "200 scores are cheap to fetch and sort, so no separate set is needed."
+ },
+ {
+  "q": "Redis crashes and loses its data. How do you recover?",
+  "options": [
+   "Start everyone at zero",
+   "Ask players to re-enter scores",
+   "Rebuild the sorted sets from the durable scores database or event log",
+   "Restore from the CDN"
+  ],
+  "answer": 2,
+  "why": "The database is the source of truth, so the in-memory index can always be rebuilt."
+ },
+ {
+  "q": "Users are sharded across several Redis nodes by user ID. How do you get the global top 10?",
+  "options": [
+   "Ask one random shard",
+   "Sum all scores",
+   "It is impossible",
+   "Ask every shard for its top 10 and merge"
+  ],
+  "answer": 3,
+  "why": "The global top 10 must be among the shards' top 10s, so merging them is exact and cheap."
+ },
+ {
+  "q": "What is a practical way to show rank for players far down the list?",
+  "options": [
+   "Always compute exactly with SQL",
+   "Show an approximate rank or percentile from a score histogram",
+   "Hide their rank",
+   "Round to the nearest million"
+  ],
+  "answer": 1,
+  "why": "Exact ranks matter at the top; approximate positions are fine and cheap for the long tail."
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "q": "5 million drivers send a location every 4 seconds. About how many writes per second is that?",
+  "options": [
+   "125,000",
+   "20 million",
+   "1.25 million",
+   "5 million"
+  ],
+  "answer": 2,
+  "why": "5,000,000 ÷ 4 = 1.25 million updates per second."
+ },
+ {
+  "q": "Why search the rider's geohash cell and its neighbours?",
+  "options": [
+   "A closer driver may be just across a cell border",
+   "To use more servers",
+   "Geohash requires 9 lookups",
+   "To find drivers in other cities"
+  ],
+  "answer": 0,
+  "why": "Cell borders split nearby points; the neighbouring ring catches drivers close to the edge."
+ },
+ {
+  "q": "What makes H3 hexagons attractive for driver searches?",
+  "options": [
+   "They are smaller than squares",
+   "They need no index",
+   "They work only in cities",
+   "Every neighbour is the same distance from the centre"
+  ],
+  "answer": 3,
+  "why": "Uniform neighbour distances make rings around a point and area-based metrics cleaner."
+ },
+ {
+  "q": "Two matchers want driver 17 at the same moment. What prevents double booking?",
+  "options": [
+   "Asking the driver to choose",
+   "An atomic lock per driver, such as SET with NX and an expiry",
+   "Sorting riders by name",
+   "A bigger database"
+  ],
+  "answer": 1,
+  "why": "Only one matcher can set the lock; the other moves to its next candidate."
+ },
+ {
+  "q": "Should every driver location point be written to the main durable trip database?",
+  "options": [
+   "Yes, on the hot path",
+   "No; keep the latest position in memory and stream raw points to cheap storage",
+   "Yes, but only at night",
+   "Only for premium drivers"
+  ],
+  "answer": 1,
+  "why": "Locations are ephemeral and high volume; durable storage is for trips and payments."
+ },
+ {
+  "q": "How should candidate drivers be ranked?",
+  "options": [
+   "Straight-line distance only",
+   "Alphabetically",
+   "By how long they have been online",
+   "Estimated time of arrival by road, plus rating and acceptance rate"
+  ],
+  "answer": 3,
+  "why": "A driver 500 m away across a river may take longer than one 1 km away on the same road."
+ },
+ {
+  "q": "Why partition the geo index by city or region?",
+  "options": [
+   "Load spreads out and an outage in one city does not affect others",
+   "To simplify billing",
+   "Cities have different time zones",
+   "It is required by law"
+  ],
+  "answer": 0,
+  "why": "Riders and drivers only interact locally, so geographic partitions split load and isolate failures."
+ },
+ {
+  "q": "A late 'driver arrived' event arrives after the trip is already in progress. What protects the trip state?",
+  "options": [
+   "Ignoring all events",
+   "Deleting the trip",
+   "Conditional state transitions that only apply from the expected state",
+   "Restarting the app"
+  ],
+  "answer": 2,
+  "why": "Each transition checks the current state, so out-of-order events cannot move the trip backwards."
+ },
+ {
+  "q": "Rider and driver connections land on different gateway servers. How do location updates reach the rider?",
+  "options": [
+   "The rider polls the database every second",
+   "The driver sends to the rider directly",
+   "Updates are emailed",
+   "A pub/sub layer routes updates to the gateway holding the rider's WebSocket"
+  ],
+  "answer": 3,
+  "why": "Pub/sub connects the producer of updates with whichever server holds the subscriber's connection."
+ },
+ {
+  "q": "How is surge pricing typically computed?",
+  "options": [
+   "Once a month per country",
+   "Per small area from recent ride requests versus available drivers",
+   "From the rider's phone model",
+   "At random"
+  ],
+  "answer": 1,
+  "why": "Comparing demand and supply per cell over recent minutes gives local, timely multipliers."
+ }
+]

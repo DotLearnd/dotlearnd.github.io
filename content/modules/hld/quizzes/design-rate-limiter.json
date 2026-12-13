@@ -1,0 +1,112 @@
+[
+ {
+  "q": "With a fixed window limit of 100 per minute, what is the worst burst a client can send in about 2 seconds?",
+  "options": [
+   "100 requests",
+   "50 requests",
+   "About 200 requests",
+   "Unlimited"
+  ],
+  "answer": 2,
+  "why": "100 at the end of one window plus 100 at the start of the next pass the fixed counter."
+ },
+ {
+  "q": "Limit 100/min. It is 15 s into the current minute; the previous minute had 80 requests and the current has 30. What is the sliding window counter estimate?",
+  "options": [
+   "90",
+   "110",
+   "50",
+   "30"
+  ],
+  "answer": 0,
+  "why": "30 + 80 × 0.75 = 90, because 75% of the previous minute still overlaps the last 60 seconds."
+ },
+ {
+  "q": "Which algorithm allows short bursts while keeping the average rate fixed?",
+  "options": [
+   "Leaky bucket",
+   "Fixed window",
+   "Sliding window log",
+   "Token bucket"
+  ],
+  "answer": 3,
+  "why": "Tokens build up to the bucket's capacity, so a burst can spend them, then refill holds the average rate."
+ },
+ {
+  "q": "200 gateway nodes each run their own in-memory token bucket for the same API key. What goes wrong?",
+  "options": [
+   "Nothing",
+   "The client can get up to 200 times the limit",
+   "Requests become slower",
+   "Redis runs out of memory"
+  ],
+  "answer": 1,
+  "why": "Each node counts separately, so the limit must be shared, for example in Redis."
+ },
+ {
+  "q": "Two nodes read '99 used' from Redis at the same time and both allow the request. What fixes this?",
+  "options": [
+   "Bigger Redis instance",
+   "An atomic Lua script or INCR",
+   "Longer TTL",
+   "More gateway nodes"
+  ],
+  "answer": 1,
+  "why": "Redis runs a script or INCR atomically, so concurrent checks cannot both see the same count."
+ },
+ {
+  "q": "Which response tells a limited client when to try again?",
+  "options": [
+   "500 with no headers",
+   "404",
+   "200 with an error message",
+   "429 with Retry-After"
+  ],
+  "answer": 3,
+  "why": "429 Too Many Requests plus Retry-After lets clients back off correctly."
+ },
+ {
+  "q": "Redis is unreachable. For a general public API limit, what do most teams choose?",
+  "options": [
+   "Fail open, often with a rough local limiter as backup",
+   "Fail closed and block all requests",
+   "Crash the gateway",
+   "Switch to client-side limiting"
+  ],
+  "answer": 0,
+  "why": "Failing open keeps the product available; strict endpoints like login may fail closed instead."
+ },
+ {
+  "q": "Which limit is a good candidate to fail closed when the limiter store is down?",
+  "options": [
+   "Product listing reads",
+   "Static file downloads",
+   "OTP SMS sends per phone number",
+   "Health checks"
+  ],
+  "answer": 2,
+  "why": "OTP sends cost money and can be abused, so blocking briefly is safer than allowing unlimited sends."
+ },
+ {
+  "q": "How does Redis Cluster keep one client's count consistent?",
+  "options": [
+   "All shards hold every key",
+   "Counts are averaged across shards",
+   "It uses two-phase commit",
+   "Each key lives on exactly one shard"
+  ],
+  "answer": 3,
+  "why": "Keys are hashed to one shard, so all updates for a client's key go to the same place."
+ },
+ {
+  "q": "What is the main drawback of the sliding window log?",
+  "options": [
+   "It allows edge bursts",
+   "Memory grows with the number of requests in the window",
+   "It cannot be atomic",
+   "It needs a database"
+  ],
+  "answer": 1,
+  "why": "It stores a timestamp per request, so a high limit means many entries per client."
+ }
+]

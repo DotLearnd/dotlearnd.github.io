@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Why does WHERE text LIKE '%shoes%' get slow on a big table?",
+  "options": [
+   "LIKE is not supported by indexes at all",
+   "Strings are stored compressed",
+   "The leading wildcard stops a B-tree index from being used, so every row is scanned",
+   "It locks the table"
+  ],
+  "answer": 2,
+  "why": "A B-tree can only help with a known prefix; '%shoes%' can match anywhere, forcing a full scan."
+ },
+ {
+  "q": "Postings: red → {1,3,5}, shoes → {3,5,8}. Which documents match 'red shoes' as an AND query?",
+  "options": [
+   "{3,5}",
+   "{1,3,5,8}",
+   "{1,8}",
+   "{5}"
+  ],
+  "answer": 0,
+  "why": "An AND query intersects the posting lists, giving documents 3 and 5."
+ },
+ {
+  "q": "What lets a search engine answer the phrase query \"running shoes\"?",
+  "options": [
+   "Stop-word removal",
+   "IDF",
+   "Sharding",
+   "Storing term positions in the postings"
+  ],
+  "answer": 3,
+  "why": "Positions show whether the two words appear next to each other in the right order."
+ },
+ {
+  "q": "Why does IDF give more weight to 'leather' than to 'red' in a product search?",
+  "options": [
+   "Leather is a longer word",
+   "Leather appears in fewer documents, so a match says more",
+   "Red is a stop word",
+   "IDF prefers nouns"
+  ],
+  "answer": 1,
+  "why": "Rare terms are more discriminating, so inverse document frequency boosts them."
+ },
+ {
+  "q": "A user types 'runing'. What feature still finds 'running'?",
+  "options": [
+   "Stemming",
+   "Fuzzy matching within a small edit distance",
+   "Field boosts",
+   "Replicas"
+  ],
+  "answer": 1,
+  "why": "Fuzzy matching allows terms one or two edits away, which forgives typos."
+ },
+ {
+  "q": "Which is the most reliable way to keep a search index in sync with the database?",
+  "options": [
+   "App writes to both in the same request",
+   "Never update the index",
+   "Users trigger reindexing",
+   "Change data capture into a queue, consumed by an indexer"
+  ],
+  "answer": 3,
+  "why": "CDC reads every committed change from the database log, so the index cannot silently miss writes the way failed dual writes can."
+ },
+ {
+  "q": "Why do search engines describe indexing as near-real-time?",
+  "options": [
+   "New documents become searchable after a periodic refresh, often about a second",
+   "They batch updates once a day",
+   "They use eventual DNS",
+   "Queries are cached for an hour"
+  ],
+  "answer": 0,
+  "why": "New writes go into in-memory segments that are opened for search on each refresh."
+ },
+ {
+  "q": "In a sharded search cluster, how is a query answered?",
+  "options": [
+   "Only the shard holding the first word is queried",
+   "A random shard answers",
+   "Every shard returns its top results and a coordinator merges them",
+   "The database answers"
+  ],
+  "answer": 2,
+  "why": "Each shard indexes part of the documents, so all must be asked (scatter) and the results merged (gather)."
+ },
+ {
+  "q": "Search results show a price that may be a few seconds stale. The checkout page must be exact. What should you do?",
+  "options": [
+   "Trust the search price",
+   "Rebuild the index on every checkout",
+   "Disable caching",
+   "Fetch live price and stock by ID from the database or cache"
+  ],
+  "answer": 3,
+  "why": "The search index is a derived copy; exact live fields should come from the source of truth."
+ },
+ {
+  "q": "A small internal tool has 20,000 rows and needs basic text search. A sensible choice?",
+  "options": [
+   "A dedicated Elasticsearch cluster with 10 shards",
+   "Postgres full-text search with a GIN index",
+   "A CDN",
+   "Redis sorted sets"
+  ],
+  "answer": 1,
+  "why": "Postgres full-text search avoids running and syncing a separate cluster when data and needs are modest."
+ }
+]

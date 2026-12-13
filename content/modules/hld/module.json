@@ -11,12 +11,17 @@
     },
     {
       "title": "Building blocks",
-      "blurb": "Caches, databases at scale, partitioning and message queues: the parts every design is made of.",
+      "blurb": "Load balancers, caches, databases, queues, storage, search and IDs: the parts every design is made of, and how to keep them running.",
       "articles": [
+        "load-balancers-and-gateways",
         "caching",
         "databases-at-scale",
         "consistent-hashing",
-        "messaging-and-async"
+        "messaging-and-async",
+        "cdn-and-blob-storage",
+        "search-systems",
+        "unique-id-generation",
+        "reliability-and-observability"
       ]
     },
     {
@@ -24,8 +29,25 @@
       "blurb": "Full walkthroughs of the questions interviewers ask most, from requirements to trade-offs.",
       "articles": [
         "design-url-shortener",
+        "design-rate-limiter",
         "design-chat-app",
-        "design-news-feed"
+        "design-news-feed",
+        "design-notification-system",
+        "design-autocomplete",
+        "design-leaderboard"
+      ]
+    },
+    {
+      "title": "Harder design questions",
+      "blurb": "Larger systems where correctness, scale and failure handling all matter: crawlers, video, rides, payments, bookings, file sync and storage.",
+      "articles": [
+        "design-web-crawler",
+        "design-video-streaming",
+        "design-ride-hailing",
+        "design-payment-system",
+        "design-ticket-booking",
+        "design-file-sync",
+        "design-key-value-store"
       ]
     }
   ]

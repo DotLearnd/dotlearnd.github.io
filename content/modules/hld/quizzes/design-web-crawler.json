@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which structure keeps a crawler from hitting one website too often?",
+  "options": [
+   "One global FIFO queue",
+   "A Bloom filter",
+   "Per-host back queues with a next-allowed time",
+   "A CDN"
+  ],
+  "answer": 2,
+  "why": "Each host's queue can only be served after its delay has passed, so one site never gets a flood."
+ },
+ {
+  "q": "A Bloom filter says a URL was 'probably seen'. What is the risk?",
+  "options": [
+   "The crawler may occasionally skip a genuinely new URL",
+   "The crawler visits the URL twice",
+   "The filter crashes",
+   "Nothing can go wrong"
+  ],
+  "answer": 0,
+  "why": "Bloom filters have false positives but no false negatives, so a few new URLs may be skipped."
+ },
+ {
+  "q": "Which pair of URLs should normalise to the same value?",
+  "options": [
+   "https://a.com/x and https://a.com/y",
+   "https://a.com and https://b.com",
+   "/x?page=1 and /x?page=2",
+   "HTTP://A.com:80/x#top and http://a.com/x"
+  ],
+  "answer": 3,
+  "why": "Normalisation lowercases scheme and host, drops default ports and removes fragments."
+ },
+ {
+  "q": "Two pages differ only in a date and an ad. What detects them as near duplicates?",
+  "options": [
+   "SHA-256 of the body",
+   "A SimHash-style fingerprint",
+   "URL normalisation",
+   "robots.txt"
+  ],
+  "answer": 1,
+  "why": "SimHash gives similar documents fingerprints that differ in few bits; an exact hash would change completely."
+ },
+ {
+  "q": "A site has a calendar with an endless 'next month' link. What protects the crawler?",
+  "options": [
+   "Bigger disks",
+   "Caps on pages per host, URL length and depth",
+   "More fetchers",
+   "Ignoring robots.txt"
+  ],
+  "answer": 1,
+  "why": "Limits stop a spider trap from consuming unlimited crawl budget."
+ },
+ {
+  "q": "Why partition the crawler's work by host hash?",
+  "options": [
+   "To balance disk space only",
+   "Because DNS requires it",
+   "To randomise crawling",
+   "So each host's queue, robots rules and politeness timer live on one node"
+  ],
+  "answer": 3,
+  "why": "Keeping a host on one node makes politeness decisions local with no cross-node coordination."
+ },
+ {
+  "q": "A host returns 503 repeatedly. What should the crawler do?",
+  "options": [
+   "Slow down for that host and retry later",
+   "Retry immediately in a loop",
+   "Delete all its URLs",
+   "Switch user agent"
+  ],
+  "answer": 0,
+  "why": "503 and 429 signal overload; backing off is polite and avoids being blocked."
+ },
+ {
+  "q": "What makes checking an unchanged page cheap on re-crawl?",
+  "options": [
+   "Downloading it with compression",
+   "Skipping DNS",
+   "A conditional request with If-Modified-Since or ETag",
+   "Using a Bloom filter"
+  ],
+  "answer": 2,
+  "why": "The server can answer 304 Not Modified without sending the body."
+ },
+ {
+  "q": "About how much memory does a Bloom filter need for 1 billion URLs at a 1% false-positive rate?",
+  "options": [
+   "About 12 MB",
+   "About 120 GB",
+   "About 1.2 TB",
+   "About 1.2 GB"
+  ],
+  "answer": 3,
+  "why": "Roughly 10 bits per item, so 10 billion bits, which is about 1.2 GB."
+ },
+ {
+  "q": "Why use asynchronous I/O in the fetchers?",
+  "options": [
+   "To parse HTML faster",
+   "Most time is spent waiting on the network, so one machine can keep hundreds of requests in flight",
+   "To avoid robots.txt",
+   "To compress pages"
+  ],
+  "answer": 1,
+  "why": "Async I/O lets a machine overlap many slow downloads instead of blocking a thread per request."
+ }
+]
