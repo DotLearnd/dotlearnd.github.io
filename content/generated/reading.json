@@ -1578,6 +1578,36 @@
     "url": "https://12factor.net/",
     "note": "a short, practical checklist for running services safely",
     "lesson": "running-pilots-and-proving-value"
+   },
+   {
+    "title": "OWASP Secrets Management Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+    "note": "",
+    "lesson": "security-and-compliance-for-fdes"
+   },
+   {
+    "title": "What is GDPR",
+    "url": "https://gdpr.eu/what-is-gdpr/",
+    "note": "a plain overview of the EU's data protection rules",
+    "lesson": "security-and-compliance-for-fdes"
+   },
+   {
+    "title": "Google SRE workbook: Alerting on SLOs",
+    "url": "https://sre.google/workbook/alerting-on-slos/",
+    "note": "",
+    "lesson": "supporting-customers-in-production"
+   },
+   {
+    "title": "Atlassian: blameless postmortems",
+    "url": "https://www.atlassian.com/incident-management/postmortem/blameless",
+    "note": "",
+    "lesson": "supporting-customers-in-production"
+   },
+   {
+    "title": "SVPG articles",
+    "url": "https://www.svpg.com/articles/",
+    "note": "by Marty Cagan, on product discovery and working with product teams",
+    "lesson": "turning-field-work-into-product"
    }
   ],
   "frontend": [
@@ -1900,6 +1930,42 @@
     "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html",
     "note": "relevant when automations fetch URLs from user input",
     "lesson": "workflow-automation-with-n8n-and-agents"
+   },
+   {
+    "title": "Record linkage on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Record_linkage",
+    "note": "an overview of matching methods",
+    "lesson": "deduplication-and-account-matching"
+   },
+   {
+    "title": "Python difflib documentation",
+    "url": "https://docs.python.org/3/library/difflib.html",
+    "note": "",
+    "lesson": "deduplication-and-account-matching"
+   },
+   {
+    "title": "Salesforce merge() API call",
+    "url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_calls_merge.htm",
+    "note": "",
+    "lesson": "deduplication-and-account-matching"
+   },
+   {
+    "title": "dbt: How we structure our dbt projects",
+    "url": "https://docs.getdbt.com/best-practices/how-we-structure/1-guide-overview",
+    "note": "",
+    "lesson": "gtm-data-warehouse-and-reverse-etl"
+   },
+   {
+    "title": "Kimball dimensional modelling techniques",
+    "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/",
+    "note": "",
+    "lesson": "gtm-data-warehouse-and-reverse-etl"
+   },
+   {
+    "title": "Evan Miller's sample size calculator",
+    "url": "https://www.evanmiller.org/ab-testing/sample-size.html",
+    "note": "",
+    "lesson": "experiments-and-attribution"
    }
   ],
   "hld": [

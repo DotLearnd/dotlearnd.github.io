@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Why do GTM teams load data into a warehouse?",
+    "options": [
+      "To join CRM, product and billing data that no single tool holds",
+      "To replace the CRM",
+      "To send emails faster",
+      "To avoid writing SQL"
+    ],
+    "answer": 0,
+    "why": "Cross-system questions need one place to join data, and one source for metrics."
+  },
+  {
+    "q": "Why load raw data before cleaning it?",
+    "options": [
+      "Raw data is smaller",
+      "Cleaning is not allowed",
+      "You can rebuild models when definitions change and debug odd numbers",
+      "It is required by law"
+    ],
+    "answer": 2,
+    "why": "Keeping raw data lets you re-run models and trace problems back."
+  },
+  {
+    "q": "A rep deletes a duplicate contact in the CRM. What must the warehouse sync handle?",
+    "options": [
+      "Nothing",
+      "Renaming the table",
+      "Doubling the row",
+      "The delete, so the old row doesn't inflate counts"
+    ],
+    "answer": 3,
+    "why": "Missed deletes leave stale rows that inflate counts."
+  },
+  {
+    "q": "Which dbt layer holds one row per account with its key facts, built for a purpose?",
+    "options": [
+      "Raw",
+      "Marts",
+      "Staging",
+      "Seeds"
+    ],
+    "answer": 1,
+    "why": "Marts are purpose-built tables such as dim_accounts."
+  },
+  {
+    "q": "What does reverse ETL do?",
+    "options": [
+      "Copies the warehouse to a backup",
+      "Deletes old data",
+      "Syncs warehouse results back into tools like the CRM",
+      "Loads CRM data into the warehouse"
+    ],
+    "answer": 2,
+    "why": "Reverse ETL puts modelled data where sales and marketing work."
+  },
+  {
+    "q": "Your sync and reps both edit the same CRM field. What is the risk?",
+    "options": [
+      "One silently undoes the other",
+      "Faster syncs",
+      "Better data",
+      "Lower API usage"
+    ],
+    "answer": 0,
+    "why": "Make synced fields read-only or use a separate field."
+  },
+  {
+    "q": "Which habit protects CRM API limits in a sync job?",
+    "options": [
+      "Rewrite every record every hour",
+      "Use single-record calls",
+      "Disable tests",
+      "Send only rows that changed, in batches"
+    ],
+    "answer": 3,
+    "why": "Sending only changes in batches saves API calls."
+  }
+]

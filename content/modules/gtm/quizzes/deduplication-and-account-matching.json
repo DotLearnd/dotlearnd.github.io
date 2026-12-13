@@ -1,0 +1,79 @@
+[
+  {
+    "q": "A lead signs up with priya@gmail.com. How should lead-to-account matching treat the domain?",
+    "options": [
+      "Ignore it as a free email domain and use other signals",
+      "Match it to the account with domain gmail.com",
+      "Create a new account called Gmail",
+      "Reject the lead"
+    ],
+    "answer": 0,
+    "why": "Free email domains say nothing about the company, so never match on them."
+  },
+  {
+    "q": "What does https://www.Acme.com/about normalise to as a domain?",
+    "options": [
+      "www.acme.com",
+      "Acme.com/about",
+      "acme.com",
+      "https://acme.com"
+    ],
+    "answer": 2,
+    "why": "Strip the scheme, www and path, and lowercase."
+  },
+  {
+    "q": "A fuzzy name match scores between your low and high thresholds. What should happen?",
+    "options": [
+      "Merge automatically",
+      "Delete both records",
+      "Treat them as different and stop",
+      "Send the pair to human review"
+    ],
+    "answer": 3,
+    "why": "The middle band goes to review, because a wrong automatic merge is costly."
+  },
+  {
+    "q": "During a merge, the survivor has a phone number and the duplicate's field is empty. What should the merged record keep?",
+    "options": [
+      "The empty value",
+      "The survivor's phone number",
+      "Neither",
+      "A random value"
+    ],
+    "answer": 1,
+    "why": "Never let an empty value overwrite a filled one."
+  },
+  {
+    "q": "Why use the CRM's merge API instead of deleting the duplicate?",
+    "options": [
+      "It is faster to type",
+      "Deleting is not allowed",
+      "It moves related activities and opportunities and keeps history",
+      "It removes the need for matching"
+    ],
+    "answer": 2,
+    "why": "Merge APIs carry related records to the survivor, so history isn't lost."
+  },
+  {
+    "q": "Which is the best way to stop new duplicates from form submissions?",
+    "options": [
+      "Look up existing contacts by normalised email before creating one",
+      "Monthly cleanup",
+      "Ask sales to check",
+      "Turn off the form"
+    ],
+    "answer": 0,
+    "why": "Prevention at entry is cheaper than cleanup later."
+  },
+  {
+    "q": "Which metric shows that more new leads are being linked to accounts automatically?",
+    "options": [
+      "Bad merge reports",
+      "Review queue size",
+      "Email open rate",
+      "Match rate"
+    ],
+    "answer": 3,
+    "why": "Match rate is the share of new leads linked to an account automatically."
+  }
+]

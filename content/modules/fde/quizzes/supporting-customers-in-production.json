@@ -1,0 +1,79 @@
+[
+  {
+    "q": "A nightly sync reports success but processed 0 records, when 5,000 is normal. What does this most likely mean?",
+    "options": [
+      "Something is broken upstream or in the job",
+      "Everything is fine",
+      "The customer has no data",
+      "Monitoring is misconfigured"
+    ],
+    "answer": 0,
+    "why": "A sharp volume drop is a classic sign of a silent failure, even without errors."
+  },
+  {
+    "q": "What should you do first when a customer's integration goes down?",
+    "options": [
+      "Find the root cause before saying anything",
+      "Write the post-incident review",
+      "Acknowledge to the customer and work to restore service",
+      "Wait for the next scheduled run"
+    ],
+    "answer": 2,
+    "why": "Acknowledge quickly and mitigate; root cause can follow once service is back."
+  },
+  {
+    "q": "What is the main purpose of a blameless review?",
+    "options": [
+      "To find who to discipline",
+      "To satisfy the contract",
+      "To shorten the incident",
+      "To find system causes so the problem doesn't recur"
+    ],
+    "answer": 3,
+    "why": "People share the truth when they won't be punished, which is what you need to fix the system."
+  },
+  {
+    "q": "Why should alerts be rare and actionable?",
+    "options": [
+      "Alerts cost money to send",
+      "Noisy alerts train people to ignore them",
+      "Customers can't read alerts",
+      "Rare alerts are faster"
+    ],
+    "answer": 1,
+    "why": "Alert fatigue means the real alert gets ignored too."
+  },
+  {
+    "q": "Which is an SLO rather than an SLA?",
+    "options": [
+      "A contract clause with service credits",
+      "A price discount",
+      "An internal target of 99% of tickets routed within five minutes",
+      "A support phone number"
+    ],
+    "answer": 2,
+    "why": "An SLO is the target you work to; an SLA is the contractual promise with consequences."
+  },
+  {
+    "q": "When is a good time to write a runbook entry?",
+    "options": [
+      "The second time you fix the same problem",
+      "Never, keep it in your head",
+      "Only after a major outage",
+      "Only before go-live"
+    ],
+    "answer": 0,
+    "why": "A repeat problem is a sign others will meet it too, so write it down then."
+  },
+  {
+    "q": "Which sign shows a handover is not finished?",
+    "options": [
+      "The customer has a dashboard",
+      "Runbooks exist",
+      "Access was cleaned up",
+      "The customer still messages you personally about every small issue"
+    ],
+    "answer": 3,
+    "why": "A finished handover means named owners handle issues without you."
+  }
+]

@@ -10,7 +10,7 @@ function learner(p: Partial<State['profile']>): State {
 }
 
 test('days never exceed the daily hours unless one item is longer', () => {
-  const plan = buildPlan(learner({ dailyHours: 2, interviewDate: '2027-06-01' }), '2026-12-11');
+  const plan = buildPlan(learner({ dailyHours: 2, interviewDate: '2028-06-01' }), '2026-12-11');
   assert.ok(plan.days.length > 0);
   for (const d of plan.days) assert.ok(d.minutes <= 120 || d.entries.length === 1);
   assert.equal(plan.days[0].day, '2026-12-11');

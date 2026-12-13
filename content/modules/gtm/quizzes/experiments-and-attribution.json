@@ -1,0 +1,79 @@
+[
+  {
+    "q": "High-intent accounts got a new sequence and replied at 12% versus 4% overall. Why isn't that proof it worked?",
+    "options": [
+      "High-intent accounts would likely reply more anyway, so selection is mixed in",
+      "12% is too low",
+      "Reply rates can't be measured",
+      "4% is the wrong baseline for all tests"
+    ],
+    "answer": 0,
+    "why": "The comparison mixes who was chosen with what was done."
+  },
+  {
+    "q": "People at one company could compare emails with each other. At what level should you randomise?",
+    "options": [
+      "By email",
+      "By day",
+      "By account",
+      "By rep"
+    ],
+    "answer": 2,
+    "why": "Randomising by account stops treatment leaking within a company."
+  },
+  {
+    "q": "What is a holdout?",
+    "options": [
+      "A group that gets double the emails",
+      "Accounts that refused to reply",
+      "A test that ran too long",
+      "A small random group kept out of an always-on change"
+    ],
+    "answer": 3,
+    "why": "Holdouts show the lift of programmes everyone else receives."
+  },
+  {
+    "q": "3 of 50 convert in control and 6 of 50 in treatment. What is the best conclusion?",
+    "options": [
+      "The change doubled conversions",
+      "The sample is too small to tell",
+      "The change hurt conversions",
+      "Stop all experiments"
+    ],
+    "answer": 1,
+    "why": "With so few samples the difference could easily be chance."
+  },
+  {
+    "q": "Why is stopping a test as soon as it looks good a problem?",
+    "options": [
+      "It costs more",
+      "It makes the test slower",
+      "Peeking inflates false positives",
+      "It is required by statistics"
+    ],
+    "answer": 2,
+    "why": "Checking repeatedly and stopping on a good result raises the chance of a false win."
+  },
+  {
+    "q": "Which statement about last-touch attribution is true?",
+    "options": [
+      "It gives all credit to the final touch and can favour actions taken by already-decided buyers",
+      "It proves which touch caused the deal",
+      "It spreads credit equally",
+      "It only works for B2C"
+    ],
+    "answer": 0,
+    "why": "Attribution models are rules for splitting credit, not measurements of cause."
+  },
+  {
+    "q": "Why check that a leading metric still predicts revenue?",
+    "options": [
+      "Leading metrics never change",
+      "Revenue is always fast",
+      "It is a legal requirement",
+      "Meetings that never become opportunities aren't a real win"
+    ],
+    "answer": 3,
+    "why": "A leading metric only helps if it tracks the lagging outcome."
+  }
+]

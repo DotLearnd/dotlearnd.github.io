@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Your pilot only needs to read CRM records. What access should you request first?",
+    "options": [
+      "A scoped read-only service account",
+      "A personal admin login",
+      "The CRM owner's password",
+      "Full API access for all objects"
+    ],
+    "answer": 0,
+    "why": "Least privilege: a named, read-only service account is enough to start and is easy to audit and switch off."
+  },
+  {
+    "q": "You pasted an API key into a team chat by mistake. What is the right next step?",
+    "options": [
+      "Delete the message and carry on",
+      "Ask people not to look",
+      "Rotate the key",
+      "Encrypt the chat export"
+    ],
+    "answer": 2,
+    "why": "Once a secret has been in a place you don't control, assume it is exposed and rotate it."
+  },
+  {
+    "q": "Routing support tickets needs the ticket text and the product. What should you do with customers' phone numbers?",
+    "options": [
+      "Copy them in case they're useful later",
+      "Hash them and keep them forever",
+      "Store them in a separate bucket",
+      "Leave them out of the data you move"
+    ],
+    "answer": 3,
+    "why": "Data minimisation: move only the fields the agreed purpose needs."
+  },
+  {
+    "q": "Why is pseudonymising emails with a salted hash useful for test data?",
+    "options": [
+      "It makes the data smaller",
+      "It keeps joins and counts working without exposing the real addresses",
+      "It is required for all production data",
+      "It encrypts the data for transfer"
+    ],
+    "answer": 1,
+    "why": "The same input maps to the same fake value, so analysis still works while real addresses stay private."
+  },
+  {
+    "q": "When should you ask a customer about data residency rules?",
+    "options": [
+      "After the pilot succeeds",
+      "Only if their lawyers raise it",
+      "During discovery",
+      "When writing the final handover"
+    ],
+    "answer": 2,
+    "why": "Residency can change the architecture, so it belongs in discovery."
+  },
+  {
+    "q": "A job wrote wrong values to a production field. What comes first?",
+    "options": [
+      "Stop the job so the harm stops",
+      "Write the incident report",
+      "Find who caused it",
+      "Wait to see if anyone notices"
+    ],
+    "answer": 0,
+    "why": "Contain first: stop the harm, then tell the customer, then document and fix the cause."
+  },
+  {
+    "q": "Which artefact often helps a security review most for a specific deployment?",
+    "options": [
+      "A marketing brochure",
+      "The product's full source code",
+      "A list of every engineer's name",
+      "A one-page data flow diagram of this deployment"
+    ],
+    "answer": 3,
+    "why": "Reviewers want to see which systems connect, what data flows where and which accounts exist."
+  }
+]

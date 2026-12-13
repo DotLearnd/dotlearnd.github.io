@@ -1037,6 +1037,39 @@
        "diagrams": 1
       }
      ]
+    },
+    {
+     "title": "After go-live",
+     "blurb": "Security and data care on customer projects, keeping deployments healthy, and turning field work into product.",
+     "articles": [
+      {
+       "slug": "security-and-compliance-for-fdes",
+       "title": "Security, access and compliance on customer projects",
+       "summary": "How a forward deployed engineer works safely inside a customer's systems - least-privilege access, handling personal data, secrets, audit trails, and the security review questions you should be ready to answer.",
+       "level": "intermediate",
+       "minutes": 14,
+       "quiz": 7,
+       "diagrams": 0
+      },
+      {
+       "slug": "supporting-customers-in-production",
+       "title": "Supporting customers in production",
+       "summary": "What happens after go-live - monitoring a deployment, handling incidents with a customer, runbooks, on-call habits, and handing work over so it keeps running without you.",
+       "level": "intermediate",
+       "minutes": 13,
+       "quiz": 7,
+       "diagrams": 0
+      },
+      {
+       "slug": "turning-field-work-into-product",
+       "title": "Turning field work into product",
+       "summary": "How forward deployed engineers spot repeated customer needs, decide what to generalise, write feedback product teams can act on, and avoid becoming a custom-software shop.",
+       "level": "intermediate",
+       "minutes": 13,
+       "quiz": 7,
+       "diagrams": 0
+      }
+     ]
     }
    ]
   },
@@ -1219,6 +1252,39 @@
        "minutes": 16,
        "quiz": 7,
        "diagrams": 1
+      }
+     ]
+    },
+    {
+     "title": "Data and measurement",
+     "blurb": "Clean matching, a shared warehouse with reverse ETL, and experiments that prove what worked.",
+     "articles": [
+      {
+       "slug": "deduplication-and-account-matching",
+       "title": "Deduplication and lead-to-account matching",
+       "summary": "Why duplicate and unlinked records break routing, scoring and reporting, and how GTM engineers normalise, match and merge records safely.",
+       "level": "intermediate",
+       "minutes": 13,
+       "quiz": 7,
+       "diagrams": 0
+      },
+      {
+       "slug": "gtm-data-warehouse-and-reverse-etl",
+       "title": "The GTM data warehouse and reverse ETL",
+       "summary": "How GTM teams pull CRM, product and billing data into one warehouse, model it into accounts and funnels, and push the results back into the tools sales and marketing use.",
+       "level": "intermediate",
+       "minutes": 13,
+       "quiz": 7,
+       "diagrams": 0
+      },
+      {
+       "slug": "experiments-and-attribution",
+       "title": "Experiments and attribution for GTM",
+       "summary": "How to tell whether a campaign, sequence or routing change actually worked - A/B tests, holdouts, sample sizes, and the limits of attribution models.",
+       "level": "intermediate",
+       "minutes": 13,
+       "quiz": 7,
+       "diagrams": 0
       }
      ]
     }

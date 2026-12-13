@@ -17,6 +17,15 @@
         "fde-interviews",
         "running-pilots-and-proving-value"
       ]
+    },
+    {
+      "title": "After go-live",
+      "blurb": "Security and data care on customer projects, keeping deployments healthy, and turning field work into product.",
+      "articles": [
+        "security-and-compliance-for-fdes",
+        "supporting-customers-in-production",
+        "turning-field-work-into-product"
+      ]
     }
   ]
 }

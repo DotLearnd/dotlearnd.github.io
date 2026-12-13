@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Why is building every customer request as a separate script risky for an FDE team?",
+    "options": [
+      "The team ends up maintaining fragile one-off code instead of winning customers",
+      "Scripts run too slowly",
+      "Customers dislike scripts",
+      "Scripts can't be tested"
+    ],
+    "answer": 0,
+    "why": "One-off code multiplies, breaks on upgrades and only its author can support it."
+  },
+  {
+    "q": "A need has appeared at two customers. What level of reuse usually fits first?",
+    "options": [
+      "A product feature",
+      "A new microservice",
+      "A written playbook",
+      "Nothing, wait for ten customers"
+    ],
+    "answer": 2,
+    "why": "Match the level to the evidence: a cheap playbook first, a toolkit or feature as the pattern grows."
+  },
+  {
+    "q": "When generalising a file importer, what belongs in configuration?",
+    "options": [
+      "Validation logic",
+      "Idempotent loading",
+      "Error reporting",
+      "Column mapping and date format"
+    ],
+    "answer": 3,
+    "why": "Configuration holds what varies between customers; shared code holds what stays the same."
+  },
+  {
+    "q": "What is a good test that you generalised the right thing?",
+    "options": [
+      "The code has many options",
+      "A new FDE can onboard the next customer with only a config file",
+      "It was built in one day",
+      "It has no tests"
+    ],
+    "answer": 1,
+    "why": "If new customers need only configuration, the variable parts were captured correctly."
+  },
+  {
+    "q": "What should the 'ask' in a feedback note describe?",
+    "options": [
+      "The exact UI design",
+      "The database schema",
+      "The outcome the users need",
+      "The engineer's preferred framework"
+    ],
+    "answer": 2,
+    "why": "Describing the outcome leaves the product team room to design for all customers."
+  },
+  {
+    "q": "Which metric best shows field work is being turned into product?",
+    "options": [
+      "Days from contract to first value falling over time",
+      "Number of meetings held",
+      "Lines of code written",
+      "Number of customer emails"
+    ],
+    "answer": 0,
+    "why": "Falling time to value and fewer one-off scripts show reuse is working."
+  },
+  {
+    "q": "What is the danger of generalising after seeing just one customer?",
+    "options": [
+      "It is always too cheap",
+      "Product teams forbid it",
+      "Customers stop paying",
+      "You guess wrong about what varies"
+    ],
+    "answer": 3,
+    "why": "With one example, you can't tell which parts change between customers, so the design misses."
+  }
+]

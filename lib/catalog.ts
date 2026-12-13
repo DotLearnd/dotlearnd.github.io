@@ -18,7 +18,7 @@ export interface Module {
 
 const CATALOGUE: Omit<Module, 'status'>[] = [
   { id: 'dsa', name: 'Data structures and algorithms', short: 'DSA', stage: 1,
-    blurb: 'Patterns, visual walkthroughs and a 400-problem path, from Big-O to dynamic programming.' },
+    blurb: 'Patterns, visual walkthroughs and a path of nearly 600 problems, from Big-O to dynamic programming.' },
   { id: 'dbms', name: 'Databases and SQL', short: 'DBMS', stage: 2,
     blurb: 'Relational model, SQL from SELECT to window functions, normal forms, transactions and indexes.' },
   { id: 'os', name: 'Operating systems', short: 'OS', stage: 2,

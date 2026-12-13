@@ -1,13 +1,28 @@
 # LearnD
 
-Free interview prep, built for people preparing on their own. A dark terminal look in black and gold, no ads, no paywall.
+Free interview prep, built for people preparing on their own. Calm teal on deep slate, live tiles that move, no ads and no paywall.
 
-![Dashboard](docs/dashboard.png)
+**Live at [dotlearnd.github.io](https://dotlearnd.github.io/)**
+
+[![LearnD in 30 seconds](docs/showcase.gif)](https://dotlearnd.github.io/media/learnd-showcase.mp4)
+
+The 32-second showcase video in full HD: [watch it](https://dotlearnd.github.io/media/learnd-showcase.mp4) or [open the file](public/media/learnd-showcase.mp4).
+
+| Home | Daily puzzles |
+| --- | --- |
+| ![Home dashboard with live tiles](docs/dashboard.png) | ![Daily puzzles](docs/daily-puzzles.png) |
+| **Courses** | **DSA path** |
+| ![Courses](docs/courses.png) | ![DSA path](docs/dsa-path.png) |
+
+<p align="center"><img src="docs/phone.png" alt="LearnD on a phone" width="300"></p>
 
 **What is in it**
 
-- A 19-step DSA path with 400+ items (391 problems with LeetCode links, plus concept checks), tagged Amazon, Blind 75 and Top 180, with original articles, code in Python, C++, Java and JavaScript, step-by-step visualizers and quizzes.
-- Subject modules (databases, OS, networks, design, backend, data and more) as their content is written, 14 roles built from shared subjects, and a planner built from your interview date.
+- Nine role paths (software engineer, AI engineer, forward deployed engineer, GTM engineer, ML engineer, data engineer, data analyst, platform and SRE, security engineer), each an ordered list of courses.
+- 22 free courses with 223 lessons: every course has modules of short lessons, a quiz per lesson, practice, free videos and reading, a final test and a badge.
+- A 19-step DSA path with 600+ items (579 problems with LeetCode links, plus concept checks), tagged Amazon, Blind 75 and Top 180, with original articles, code in Python, C++, Java and JavaScript, step-by-step visualizers and quizzes.
+- Daily puzzles: three new puzzles a day for everyone (guess the number, predict the output, count the islands, BFS and DFS order, bits, spot the bug), with a puzzle streak, a shareable result and practice rounds.
+- A placement quiz that starts you at the right level, an in-browser Python runner, and a planner built from your interview date and daily hours.
 - Company guides for 32 companies, with interview experiences shared by learners (filter by role, result and year).
 - Comments under articles, with reporting, automatic hiding after three reports, and an admin panel for moderation, users, stats and extra articles with quizzes.
 - An AI mock interview (DSA, system design, low-level design, behavioural with Amazon's Leadership Principles, role-specific and HR) with a scorecard at the end. You bring your own API key (Anthropic, Gemini, OpenRouter, Groq, OpenAI and more); it stays in your browser.

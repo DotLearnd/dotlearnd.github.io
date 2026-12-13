@@ -17,6 +17,15 @@
         "ai-outreach-and-measurement",
         "workflow-automation-with-n8n-and-agents"
       ]
+    },
+    {
+      "title": "Data and measurement",
+      "blurb": "Clean matching, a shared warehouse with reverse ETL, and experiments that prove what worked.",
+      "articles": [
+        "deduplication-and-account-matching",
+        "gtm-data-warehouse-and-reverse-etl",
+        "experiments-and-attribution"
+      ]
     }
   ]
 }

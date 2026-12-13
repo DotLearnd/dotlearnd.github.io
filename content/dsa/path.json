@@ -119,6 +119,55 @@
      "title": "Reverse an array using recursion",
      "kind": "problem",
      "difficulty": "Easy"
+    },
+    {
+     "key": "add-digits",
+     "title": "Add Digits",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "add-digits"
+    },
+    {
+     "key": "ugly-number",
+     "title": "Ugly Number",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "ugly-number"
+    },
+    {
+     "key": "factorial-trailing-zeroes",
+     "title": "Factorial Trailing Zeroes",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "factorial-trailing-zeroes"
+    },
+    {
+     "key": "excel-sheet-column-number",
+     "title": "Excel Sheet Column Number",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "excel-sheet-column-number"
+    },
+    {
+     "key": "power-of-three",
+     "title": "Power of Three",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "power-of-three"
+    },
+    {
+     "key": "self-dividing-numbers",
+     "title": "Self Dividing Numbers",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "self-dividing-numbers"
+    },
+    {
+     "key": "count-odd-numbers-in-an-interval-range",
+     "title": "Count Odd Numbers in an Interval Range",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "count-odd-numbers-in-an-interval-range"
     }
    ]
   },
@@ -219,6 +268,69 @@
      "kind": "problem",
      "difficulty": "Easy",
      "lc": "intersection-of-two-arrays-ii"
+    },
+    {
+     "key": "relative-sort-array",
+     "title": "Relative Sort Array",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "relative-sort-array"
+    },
+    {
+     "key": "largest-number",
+     "title": "Largest Number",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "largest-number"
+    },
+    {
+     "key": "h-index",
+     "title": "H-Index",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "h-index"
+    },
+    {
+     "key": "sort-array-by-parity",
+     "title": "Sort Array By Parity",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "sort-array-by-parity"
+    },
+    {
+     "key": "squares-of-a-sorted-array",
+     "title": "Squares of a Sorted Array",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "squares-of-a-sorted-array"
+    },
+    {
+     "key": "first-unique-character-in-a-string",
+     "title": "First Unique Character in a String",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "first-unique-character-in-a-string"
+    },
+    {
+     "key": "ransom-note",
+     "title": "Ransom Note",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "ransom-note"
+    },
+    {
+     "key": "longest-harmonious-subsequence",
+     "title": "Longest Harmonious Subsequence",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "longest-harmonious-subsequence"
+    },
+    {
+     "key": "find-all-duplicates-in-an-array",
+     "title": "Find All Duplicates in an Array",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "find-all-duplicates-in-an-array"
     }
    ]
   },
@@ -349,6 +461,62 @@
      "kind": "problem",
      "difficulty": "Easy",
      "lc": "plus-one"
+    },
+    {
+     "key": "find-pivot-index",
+     "title": "Find Pivot Index",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "find-pivot-index"
+    },
+    {
+     "key": "running-sum-of-1d-array",
+     "title": "Running Sum of 1d Array",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "running-sum-of-1d-array"
+    },
+    {
+     "key": "remove-element",
+     "title": "Remove Element",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "remove-element"
+    },
+    {
+     "key": "find-all-numbers-disappeared-in-an-array",
+     "title": "Find All Numbers Disappeared in an Array",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "find-all-numbers-disappeared-in-an-array"
+    },
+    {
+     "key": "third-maximum-number",
+     "title": "Third Maximum Number",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "third-maximum-number"
+    },
+    {
+     "key": "monotonic-array",
+     "title": "Monotonic Array",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "monotonic-array"
+    },
+    {
+     "key": "can-place-flowers",
+     "title": "Can Place Flowers",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "can-place-flowers"
+    },
+    {
+     "key": "maximum-average-subarray-i",
+     "title": "Maximum Average Subarray I",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "maximum-average-subarray-i"
     }
    ]
   },
@@ -609,6 +777,83 @@
      "kind": "problem",
      "difficulty": "Medium",
      "lc": "best-time-to-buy-and-sell-stock-ii"
+    },
+    {
+     "key": "first-missing-positive",
+     "title": "First Missing Positive",
+     "kind": "problem",
+     "difficulty": "Hard",
+     "lc": "first-missing-positive"
+    },
+    {
+     "key": "game-of-life",
+     "title": "Game of Life",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "game-of-life"
+    },
+    {
+     "key": "maximum-sum-circular-subarray",
+     "title": "Maximum Sum Circular Subarray",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "maximum-sum-circular-subarray"
+    },
+    {
+     "key": "continuous-subarray-sum",
+     "title": "Continuous Subarray Sum",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "continuous-subarray-sum"
+    },
+    {
+     "key": "subarray-sums-divisible-by-k",
+     "title": "Subarray Sums Divisible by K",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "subarray-sums-divisible-by-k"
+    },
+    {
+     "key": "longest-mountain-in-array",
+     "title": "Longest Mountain in Array",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "longest-mountain-in-array"
+    },
+    {
+     "key": "summary-ranges",
+     "title": "Summary Ranges",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "summary-ranges"
+    },
+    {
+     "key": "interval-list-intersections",
+     "title": "Interval List Intersections",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "interval-list-intersections"
+    },
+    {
+     "key": "diagonal-traverse",
+     "title": "Diagonal Traverse",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "diagonal-traverse"
+    },
+    {
+     "key": "range-sum-query-immutable",
+     "title": "Range Sum Query - Immutable",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "range-sum-query-immutable"
+    },
+    {
+     "key": "range-sum-query-2d-immutable",
+     "title": "Range Sum Query 2D - Immutable",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "range-sum-query-2d-immutable"
     }
    ]
   },
@@ -820,6 +1065,62 @@
      "kind": "problem",
      "difficulty": "Medium",
      "lc": "find-a-peak-element-ii"
+    },
+    {
+     "key": "guess-number-higher-or-lower",
+     "title": "Guess Number Higher or Lower",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "guess-number-higher-or-lower"
+    },
+    {
+     "key": "first-bad-version",
+     "title": "First Bad Version",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "first-bad-version"
+    },
+    {
+     "key": "valid-perfect-square",
+     "title": "Valid Perfect Square",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "valid-perfect-square"
+    },
+    {
+     "key": "arranging-coins",
+     "title": "Arranging Coins",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "arranging-coins"
+    },
+    {
+     "key": "find-k-closest-elements",
+     "title": "Find K Closest Elements",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "find-k-closest-elements"
+    },
+    {
+     "key": "minimized-maximum-of-products-distributed-to-any-store",
+     "title": "Minimized Maximum of Products Distributed to Any Store",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "minimized-maximum-of-products-distributed-to-any-store"
+    },
+    {
+     "key": "magnetic-force-between-two-balls",
+     "title": "Magnetic Force Between Two Balls",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "magnetic-force-between-two-balls"
+    },
+    {
+     "key": "count-negative-numbers-in-a-sorted-matrix",
+     "title": "Count Negative Numbers in a Sorted Matrix",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "count-negative-numbers-in-a-sorted-matrix"
     }
    ]
   },
@@ -1017,6 +1318,104 @@
      "tags": [
       "blind75"
      ]
+    },
+    {
+     "key": "valid-palindrome-ii",
+     "title": "Valid Palindrome II",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "valid-palindrome-ii"
+    },
+    {
+     "key": "reverse-string",
+     "title": "Reverse String",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "reverse-string"
+    },
+    {
+     "key": "length-of-last-word",
+     "title": "Length of Last Word",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "length-of-last-word"
+    },
+    {
+     "key": "is-subsequence",
+     "title": "Is Subsequence",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "is-subsequence"
+    },
+    {
+     "key": "word-pattern",
+     "title": "Word Pattern",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "word-pattern"
+    },
+    {
+     "key": "zigzag-conversion",
+     "title": "Zigzag Conversion",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "zigzag-conversion"
+    },
+    {
+     "key": "string-compression",
+     "title": "String Compression",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "string-compression"
+    },
+    {
+     "key": "multiply-strings",
+     "title": "Multiply Strings",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "multiply-strings"
+    },
+    {
+     "key": "add-binary",
+     "title": "Add Binary",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "add-binary"
+    },
+    {
+     "key": "add-strings",
+     "title": "Add Strings",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "add-strings"
+    },
+    {
+     "key": "longest-palindrome",
+     "title": "Longest Palindrome",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "longest-palindrome"
+    },
+    {
+     "key": "minimum-remove-to-make-valid-parentheses",
+     "title": "Minimum Remove to Make Valid Parentheses",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "minimum-remove-to-make-valid-parentheses"
+    },
+    {
+     "key": "text-justification",
+     "title": "Text Justification",
+     "kind": "problem",
+     "difficulty": "Hard",
+     "lc": "text-justification"
+    },
+    {
+     "key": "reverse-words-in-a-string-iii",
+     "title": "Reverse Words in a String III",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "reverse-words-in-a-string-iii"
     }
    ]
   },
@@ -1213,6 +1612,69 @@
      "tags": [
       "sde"
      ]
+    },
+    {
+     "key": "remove-linked-list-elements",
+     "title": "Remove Linked List Elements",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "remove-linked-list-elements"
+    },
+    {
+     "key": "swap-nodes-in-pairs",
+     "title": "Swap Nodes in Pairs",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "swap-nodes-in-pairs"
+    },
+    {
+     "key": "partition-list",
+     "title": "Partition List",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "partition-list"
+    },
+    {
+     "key": "reverse-linked-list-ii",
+     "title": "Reverse Linked List II",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "reverse-linked-list-ii"
+    },
+    {
+     "key": "remove-duplicates-from-sorted-list-ii",
+     "title": "Remove Duplicates from Sorted List II",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "remove-duplicates-from-sorted-list-ii"
+    },
+    {
+     "key": "design-linked-list",
+     "title": "Design Linked List",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "design-linked-list"
+    },
+    {
+     "key": "convert-binary-number-in-a-linked-list-to-integer",
+     "title": "Convert Binary Number in a Linked List to Integer",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "convert-binary-number-in-a-linked-list-to-integer"
+    },
+    {
+     "key": "maximum-twin-sum-of-a-linked-list",
+     "title": "Maximum Twin Sum of a Linked List",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "maximum-twin-sum-of-a-linked-list"
+    },
+    {
+     "key": "add-two-numbers-ii",
+     "title": "Add Two Numbers II",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "add-two-numbers-ii"
     }
    ]
   },
@@ -1400,6 +1862,62 @@
      "tags": [
       "sde"
      ]
+    },
+    {
+     "key": "combinations",
+     "title": "Combinations",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "combinations"
+    },
+    {
+     "key": "letter-case-permutation",
+     "title": "Letter Case Permutation",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "letter-case-permutation"
+    },
+    {
+     "key": "restore-ip-addresses",
+     "title": "Restore IP Addresses",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "restore-ip-addresses"
+    },
+    {
+     "key": "n-queens-ii",
+     "title": "N-Queens II",
+     "kind": "problem",
+     "difficulty": "Hard",
+     "lc": "n-queens-ii"
+    },
+    {
+     "key": "matchsticks-to-square",
+     "title": "Matchsticks to Square",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "matchsticks-to-square"
+    },
+    {
+     "key": "partition-to-k-equal-sum-subsets",
+     "title": "Partition to K Equal Sum Subsets",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "partition-to-k-equal-sum-subsets"
+    },
+    {
+     "key": "beautiful-arrangement",
+     "title": "Beautiful Arrangement",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "beautiful-arrangement"
+    },
+    {
+     "key": "gray-code",
+     "title": "Gray Code",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "gray-code"
     }
    ]
   },
@@ -1495,6 +2013,55 @@
      "title": "XOR of numbers in a range L to R",
      "kind": "problem",
      "difficulty": "Medium"
+    },
+    {
+     "key": "hamming-distance",
+     "title": "Hamming Distance",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "hamming-distance"
+    },
+    {
+     "key": "power-of-four",
+     "title": "Power of Four",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "power-of-four"
+    },
+    {
+     "key": "complement-of-base-10-integer",
+     "title": "Complement of Base 10 Integer",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "complement-of-base-10-integer"
+    },
+    {
+     "key": "total-hamming-distance",
+     "title": "Total Hamming Distance",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "total-hamming-distance"
+    },
+    {
+     "key": "find-the-difference",
+     "title": "Find the Difference",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "find-the-difference"
+    },
+    {
+     "key": "xor-queries-of-a-subarray",
+     "title": "XOR Queries of a Subarray",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "xor-queries-of-a-subarray"
+    },
+    {
+     "key": "maximum-product-of-word-lengths",
+     "title": "Maximum Product of Word Lengths",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "maximum-product-of-word-lengths"
     }
    ]
   },
@@ -1729,6 +2296,90 @@
      "tags": [
       "sde"
      ]
+    },
+    {
+     "key": "backspace-string-compare",
+     "title": "Backspace String Compare",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "backspace-string-compare"
+    },
+    {
+     "key": "remove-all-adjacent-duplicates-in-string",
+     "title": "Remove All Adjacent Duplicates In String",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "remove-all-adjacent-duplicates-in-string"
+    },
+    {
+     "key": "simplify-path",
+     "title": "Simplify Path",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "simplify-path"
+    },
+    {
+     "key": "baseball-game",
+     "title": "Baseball Game",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "baseball-game"
+    },
+    {
+     "key": "car-fleet",
+     "title": "Car Fleet",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "car-fleet"
+    },
+    {
+     "key": "132-pattern",
+     "title": "132 Pattern",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "132-pattern"
+    },
+    {
+     "key": "remove-duplicate-letters",
+     "title": "Remove Duplicate Letters",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "remove-duplicate-letters"
+    },
+    {
+     "key": "basic-calculator",
+     "title": "Basic Calculator",
+     "kind": "problem",
+     "difficulty": "Hard",
+     "lc": "basic-calculator"
+    },
+    {
+     "key": "longest-valid-parentheses",
+     "title": "Longest Valid Parentheses",
+     "kind": "problem",
+     "difficulty": "Hard",
+     "lc": "longest-valid-parentheses"
+    },
+    {
+     "key": "number-of-recent-calls",
+     "title": "Number of Recent Calls",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "number-of-recent-calls"
+    },
+    {
+     "key": "dota2-senate",
+     "title": "Dota2 Senate",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "dota2-senate"
+    },
+    {
+     "key": "removing-stars-from-a-string",
+     "title": "Removing Stars From a String",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "removing-stars-from-a-string"
     }
    ]
   },
@@ -1861,6 +2512,55 @@
      "tags": [
       "sde"
      ]
+    },
+    {
+     "key": "contains-duplicate-ii",
+     "title": "Contains Duplicate II",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "contains-duplicate-ii"
+    },
+    {
+     "key": "minimum-difference-between-highest-and-lowest-of-k-scores",
+     "title": "Minimum Difference Between Highest and Lowest of K Scores",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "minimum-difference-between-highest-and-lowest-of-k-scores"
+    },
+    {
+     "key": "maximum-number-of-vowels-in-a-substring-of-given-length",
+     "title": "Maximum Number of Vowels in a Substring of Given Length",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "maximum-number-of-vowels-in-a-substring-of-given-length"
+    },
+    {
+     "key": "longest-subarray-of-1s-after-deleting-one-element",
+     "title": "Longest Subarray of 1's After Deleting One Element",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "longest-subarray-of-1s-after-deleting-one-element"
+    },
+    {
+     "key": "minimum-operations-to-reduce-x-to-zero",
+     "title": "Minimum Operations to Reduce X to Zero",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "minimum-operations-to-reduce-x-to-zero"
+    },
+    {
+     "key": "sliding-window-median",
+     "title": "Sliding Window Median",
+     "kind": "problem",
+     "difficulty": "Hard",
+     "lc": "sliding-window-median"
+    },
+    {
+     "key": "substring-with-concatenation-of-all-words",
+     "title": "Substring with Concatenation of All Words",
+     "kind": "problem",
+     "difficulty": "Hard",
+     "lc": "substring-with-concatenation-of-all-words"
     }
    ]
   },
@@ -2008,6 +2708,62 @@
      "tags": [
       "sde"
      ]
+    },
+    {
+     "key": "top-k-frequent-words",
+     "title": "Top K Frequent Words",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "top-k-frequent-words"
+    },
+    {
+     "key": "kth-smallest-element-in-a-sorted-matrix",
+     "title": "Kth Smallest Element in a Sorted Matrix",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "kth-smallest-element-in-a-sorted-matrix"
+    },
+    {
+     "key": "furthest-building-you-can-reach",
+     "title": "Furthest Building You Can Reach",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "furthest-building-you-can-reach"
+    },
+    {
+     "key": "single-threaded-cpu",
+     "title": "Single-Threaded CPU",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "single-threaded-cpu"
+    },
+    {
+     "key": "seat-reservation-manager",
+     "title": "Seat Reservation Manager",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "seat-reservation-manager"
+    },
+    {
+     "key": "maximum-performance-of-a-team",
+     "title": "Maximum Performance of a Team",
+     "kind": "problem",
+     "difficulty": "Hard",
+     "lc": "maximum-performance-of-a-team"
+    },
+    {
+     "key": "minimum-number-of-refueling-stops",
+     "title": "Minimum Number of Refueling Stops",
+     "kind": "problem",
+     "difficulty": "Hard",
+     "lc": "minimum-number-of-refueling-stops"
+    },
+    {
+     "key": "the-k-weakest-rows-in-a-matrix",
+     "title": "The K Weakest Rows in a Matrix",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "the-k-weakest-rows-in-a-matrix"
     }
    ]
   },
@@ -2141,6 +2897,62 @@
      "tags": [
       "sde"
      ]
+    },
+    {
+     "key": "maximum-units-on-a-truck",
+     "title": "Maximum Units on a Truck",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "maximum-units-on-a-truck"
+    },
+    {
+     "key": "two-city-scheduling",
+     "title": "Two City Scheduling",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "two-city-scheduling"
+    },
+    {
+     "key": "queue-reconstruction-by-height",
+     "title": "Queue Reconstruction by Height",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "queue-reconstruction-by-height"
+    },
+    {
+     "key": "minimum-deletions-to-make-character-frequencies-unique",
+     "title": "Minimum Deletions to Make Character Frequencies Unique",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "minimum-deletions-to-make-character-frequencies-unique"
+    },
+    {
+     "key": "largest-perimeter-triangle",
+     "title": "Largest Perimeter Triangle",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "largest-perimeter-triangle"
+    },
+    {
+     "key": "wiggle-subsequence",
+     "title": "Wiggle Subsequence",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "wiggle-subsequence"
+    },
+    {
+     "key": "broken-calculator",
+     "title": "Broken Calculator",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "broken-calculator"
+    },
+    {
+     "key": "bag-of-tokens",
+     "title": "Bag of Tokens",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "bag-of-tokens"
     }
    ]
   },
@@ -2502,6 +3314,104 @@
      "tags": [
       "amazon"
      ]
+    },
+    {
+     "key": "minimum-depth-of-binary-tree",
+     "title": "Minimum Depth of Binary Tree",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "minimum-depth-of-binary-tree"
+    },
+    {
+     "key": "path-sum",
+     "title": "Path Sum",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "path-sum"
+    },
+    {
+     "key": "sum-root-to-leaf-numbers",
+     "title": "Sum Root to Leaf Numbers",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "sum-root-to-leaf-numbers"
+    },
+    {
+     "key": "average-of-levels-in-binary-tree",
+     "title": "Average of Levels in Binary Tree",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "average-of-levels-in-binary-tree"
+    },
+    {
+     "key": "merge-two-binary-trees",
+     "title": "Merge Two Binary Trees",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "merge-two-binary-trees"
+    },
+    {
+     "key": "leaf-similar-trees",
+     "title": "Leaf-Similar Trees",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "leaf-similar-trees"
+    },
+    {
+     "key": "sum-of-left-leaves",
+     "title": "Sum of Left Leaves",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "sum-of-left-leaves"
+    },
+    {
+     "key": "binary-tree-level-order-traversal-ii",
+     "title": "Binary Tree Level Order Traversal II",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "binary-tree-level-order-traversal-ii"
+    },
+    {
+     "key": "path-sum-iii",
+     "title": "Path Sum III",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "path-sum-iii"
+    },
+    {
+     "key": "house-robber-iii",
+     "title": "House Robber III",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "house-robber-iii"
+    },
+    {
+     "key": "find-duplicate-subtrees",
+     "title": "Find Duplicate Subtrees",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "find-duplicate-subtrees"
+    },
+    {
+     "key": "longest-zigzag-path-in-a-binary-tree",
+     "title": "Longest ZigZag Path in a Binary Tree",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "longest-zigzag-path-in-a-binary-tree"
+    },
+    {
+     "key": "maximum-level-sum-of-a-binary-tree",
+     "title": "Maximum Level Sum of a Binary Tree",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "maximum-level-sum-of-a-binary-tree"
+    },
+    {
+     "key": "even-odd-tree",
+     "title": "Even Odd Tree",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "even-odd-tree"
     }
    ]
   },
@@ -2673,6 +3583,62 @@
      "tags": [
       "sde"
      ]
+    },
+    {
+     "key": "minimum-absolute-difference-in-bst",
+     "title": "Minimum Absolute Difference in BST",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "minimum-absolute-difference-in-bst"
+    },
+    {
+     "key": "range-sum-of-bst",
+     "title": "Range Sum of BST",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "range-sum-of-bst"
+    },
+    {
+     "key": "trim-a-binary-search-tree",
+     "title": "Trim a Binary Search Tree",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "trim-a-binary-search-tree"
+    },
+    {
+     "key": "convert-bst-to-greater-tree",
+     "title": "Convert BST to Greater Tree",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "convert-bst-to-greater-tree"
+    },
+    {
+     "key": "unique-binary-search-trees",
+     "title": "Unique Binary Search Trees",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "unique-binary-search-trees"
+    },
+    {
+     "key": "unique-binary-search-trees-ii",
+     "title": "Unique Binary Search Trees II",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "unique-binary-search-trees-ii"
+    },
+    {
+     "key": "balance-a-binary-search-tree",
+     "title": "Balance a Binary Search Tree",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "balance-a-binary-search-tree"
+    },
+    {
+     "key": "find-mode-in-binary-search-tree",
+     "title": "Find Mode in Binary Search Tree",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "find-mode-in-binary-search-tree"
     }
    ]
   },
@@ -3031,6 +3997,132 @@
      "tags": [
       "sde"
      ]
+    },
+    {
+     "key": "find-the-town-judge",
+     "title": "Find the Town Judge",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "find-the-town-judge"
+    },
+    {
+     "key": "find-if-path-exists-in-graph",
+     "title": "Find if Path Exists in Graph",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "find-if-path-exists-in-graph"
+    },
+    {
+     "key": "island-perimeter",
+     "title": "Island Perimeter",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "island-perimeter"
+    },
+    {
+     "key": "max-area-of-island",
+     "title": "Max Area of Island",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "max-area-of-island"
+    },
+    {
+     "key": "keys-and-rooms",
+     "title": "Keys and Rooms",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "keys-and-rooms"
+    },
+    {
+     "key": "all-paths-from-source-to-target",
+     "title": "All Paths From Source to Target",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "all-paths-from-source-to-target"
+    },
+    {
+     "key": "evaluate-division",
+     "title": "Evaluate Division",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "evaluate-division"
+    },
+    {
+     "key": "minimum-genetic-mutation",
+     "title": "Minimum Genetic Mutation",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "minimum-genetic-mutation"
+    },
+    {
+     "key": "open-the-lock",
+     "title": "Open the Lock",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "open-the-lock"
+    },
+    {
+     "key": "snakes-and-ladders",
+     "title": "Snakes and Ladders",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "snakes-and-ladders"
+    },
+    {
+     "key": "reorder-routes-to-make-all-paths-lead-to-the-city-zero",
+     "title": "Reorder Routes to Make All Paths Lead to the City Zero",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "reorder-routes-to-make-all-paths-lead-to-the-city-zero"
+    },
+    {
+     "key": "nearest-exit-from-entrance-in-maze",
+     "title": "Nearest Exit from Entrance in Maze",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "nearest-exit-from-entrance-in-maze"
+    },
+    {
+     "key": "shortest-bridge",
+     "title": "Shortest Bridge",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "shortest-bridge"
+    },
+    {
+     "key": "as-far-from-land-as-possible",
+     "title": "As Far from Land as Possible",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "as-far-from-land-as-possible"
+    },
+    {
+     "key": "satisfiability-of-equality-equations",
+     "title": "Satisfiability of Equality Equations",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "satisfiability-of-equality-equations"
+    },
+    {
+     "key": "minimum-height-trees",
+     "title": "Minimum Height Trees",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "minimum-height-trees"
+    },
+    {
+     "key": "bus-routes",
+     "title": "Bus Routes",
+     "kind": "problem",
+     "difficulty": "Hard",
+     "lc": "bus-routes"
+    },
+    {
+     "key": "reconstruct-itinerary",
+     "title": "Reconstruct Itinerary",
+     "kind": "problem",
+     "difficulty": "Hard",
+     "lc": "reconstruct-itinerary"
     }
    ]
   },
@@ -3461,6 +4553,132 @@
      "tags": [
       "sde"
      ]
+    },
+    {
+     "key": "n-th-tribonacci-number",
+     "title": "N-th Tribonacci Number",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "n-th-tribonacci-number"
+    },
+    {
+     "key": "perfect-squares",
+     "title": "Perfect Squares",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "perfect-squares"
+    },
+    {
+     "key": "integer-break",
+     "title": "Integer Break",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "integer-break"
+    },
+    {
+     "key": "ones-and-zeroes",
+     "title": "Ones and Zeroes",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "ones-and-zeroes"
+    },
+    {
+     "key": "last-stone-weight-ii",
+     "title": "Last Stone Weight II",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "last-stone-weight-ii"
+    },
+    {
+     "key": "uncrossed-lines",
+     "title": "Uncrossed Lines",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "uncrossed-lines"
+    },
+    {
+     "key": "minimum-ascii-delete-sum-for-two-strings",
+     "title": "Minimum ASCII Delete Sum for Two Strings",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "minimum-ascii-delete-sum-for-two-strings"
+    },
+    {
+     "key": "domino-and-tromino-tiling",
+     "title": "Domino and Tromino Tiling",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "domino-and-tromino-tiling"
+    },
+    {
+     "key": "solving-questions-with-brainpower",
+     "title": "Solving Questions With Brainpower",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "solving-questions-with-brainpower"
+    },
+    {
+     "key": "out-of-boundary-paths",
+     "title": "Out of Boundary Paths",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "out-of-boundary-paths"
+    },
+    {
+     "key": "knight-probability-in-chessboard",
+     "title": "Knight Probability in Chessboard",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "knight-probability-in-chessboard"
+    },
+    {
+     "key": "stone-game",
+     "title": "Stone Game",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "stone-game"
+    },
+    {
+     "key": "predict-the-winner",
+     "title": "Predict the Winner",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "predict-the-winner"
+    },
+    {
+     "key": "longest-arithmetic-subsequence",
+     "title": "Longest Arithmetic Subsequence",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "longest-arithmetic-subsequence"
+    },
+    {
+     "key": "maximum-length-of-repeated-subarray",
+     "title": "Maximum Length of Repeated Subarray",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "maximum-length-of-repeated-subarray"
+    },
+    {
+     "key": "number-of-dice-rolls-with-target-sum",
+     "title": "Number of Dice Rolls With Target Sum",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "number-of-dice-rolls-with-target-sum"
+    },
+    {
+     "key": "count-vowels-permutation",
+     "title": "Count Vowels Permutation",
+     "kind": "problem",
+     "difficulty": "Hard",
+     "lc": "count-vowels-permutation"
+    },
+    {
+     "key": "dungeon-game",
+     "title": "Dungeon Game",
+     "kind": "problem",
+     "difficulty": "Hard",
+     "lc": "dungeon-game"
     }
    ]
   },
@@ -3556,6 +4774,48 @@
      "tags": [
       "blind75"
      ]
+    },
+    {
+     "key": "search-suggestions-system",
+     "title": "Search Suggestions System",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "search-suggestions-system"
+    },
+    {
+     "key": "map-sum-pairs",
+     "title": "Map Sum Pairs",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "map-sum-pairs"
+    },
+    {
+     "key": "short-encoding-of-words",
+     "title": "Short Encoding of Words",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "short-encoding-of-words"
+    },
+    {
+     "key": "palindrome-pairs",
+     "title": "Palindrome Pairs",
+     "kind": "problem",
+     "difficulty": "Hard",
+     "lc": "palindrome-pairs"
+    },
+    {
+     "key": "concatenated-words",
+     "title": "Concatenated Words",
+     "kind": "problem",
+     "difficulty": "Hard",
+     "lc": "concatenated-words"
+    },
+    {
+     "key": "stream-of-characters",
+     "title": "Stream of Characters",
+     "kind": "problem",
+     "difficulty": "Hard",
+     "lc": "stream-of-characters"
     }
    ]
   },
@@ -3624,6 +4884,62 @@
      "kind": "problem",
      "difficulty": "Medium",
      "lc": "design-underground-system"
+    },
+    {
+     "key": "design-hashmap",
+     "title": "Design HashMap",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "design-hashmap"
+    },
+    {
+     "key": "design-hashset",
+     "title": "Design HashSet",
+     "kind": "problem",
+     "difficulty": "Easy",
+     "lc": "design-hashset"
+    },
+    {
+     "key": "design-circular-deque",
+     "title": "Design Circular Deque",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "design-circular-deque"
+    },
+    {
+     "key": "design-a-number-container-system",
+     "title": "Design a Number Container System",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "design-a-number-container-system"
+    },
+    {
+     "key": "stock-price-fluctuation",
+     "title": "Stock Price Fluctuation",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "stock-price-fluctuation"
+    },
+    {
+     "key": "design-authentication-manager",
+     "title": "Design Authentication Manager",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "design-authentication-manager"
+    },
+    {
+     "key": "design-a-food-rating-system",
+     "title": "Design a Food Rating System",
+     "kind": "problem",
+     "difficulty": "Medium",
+     "lc": "design-a-food-rating-system"
+    },
+    {
+     "key": "all-oone-data-structure",
+     "title": "All O`one Data Structure",
+     "kind": "problem",
+     "difficulty": "Hard",
+     "lc": "all-oone-data-structure"
     }
    ]
   }
