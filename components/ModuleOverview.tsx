@@ -57,7 +57,7 @@ export function ModuleOverview({ id }: { id: string }) {
   return (
     <div className="page course-page">
       <nav className="small muted crumb-line" aria-label="Breadcrumb">
-        <Link href="/learn/">Courses</Link> <span className="faint">/</span> <span>{info.short}</span>
+        <Link href="/learn/">Courses</Link> <span className="faint">/</span> <span>{info.name}</span>
       </nav>
 
       <header className="card course-hero">

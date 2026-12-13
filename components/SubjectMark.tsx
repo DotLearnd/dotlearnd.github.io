@@ -8,7 +8,7 @@ export function subjectTone(id: string): string {
 
 export function SubjectMark({ id, size = 44 }: { id: string; size?: number }) {
   const info = moduleInfo(id);
-  const letter = (info.short || info.name).replace(/[^A-Za-z0-9]/g, '').charAt(0).toUpperCase();
+  const letter = (info.name || info.short).replace(/[^A-Za-z0-9]/g, '').charAt(0).toUpperCase();
   return (
     <span className={`subject-mark tone-${subjectTone(id)}`} style={{ width: size, height: size, fontSize: size * 0.42 }} aria-hidden="true">
       {letter}
