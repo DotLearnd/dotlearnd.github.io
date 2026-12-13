@@ -153,6 +153,11 @@ h1 { font-weight: 700; }
 }
 
 @media (max-width: 420px) {
+  .top-search { flex: 0 0 40px; width: 40px; padding: 0; justify-content: center; }
+  .top-search > span, .top-search > kbd { display: none; }
+  .topbar .spacer, .topbar .top-spacer { flex: 1; }
+}
+@media (max-width: 340px) {
   .topbar .stat-pill[title='Points'] { display: none; }
 }
 
