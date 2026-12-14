@@ -19,7 +19,16 @@ export const metadata: Metadata = {
   title: { default: 'Korkai: free interview prep', template: '%s · Korkai' },
   description: 'Free interview preparation: DSA with visual walkthroughs, a study planner, quizzes and progress tracking.',
   manifest: `${base}/manifest.webmanifest`,
-  icons: { icon: [{ url: `${base}/icons/icon.svg`, type: "image/svg+xml" }, { url: `${base}/icons/icon-192.png`, sizes: "192x192" }], apple: `${base}/icons/apple-touch-icon.png` },
+  metadataBase: new URL('https://dotlearnd.github.io'),
+  icons: { icon: [{ url: `${base}/icons/korkai-icon.svg`, type: "image/svg+xml" }, { url: `${base}/icons/korkai-192.png`, sizes: "192x192" }], apple: `${base}/icons/korkai-apple-touch.png` },
+  openGraph: {
+    type: 'website',
+    siteName: 'Korkai',
+    title: 'Korkai: free interview prep',
+    description: 'Free interview preparation: DSA with visual walkthroughs, a study planner, quizzes and progress tracking.',
+    images: [{ url: `${base}/og.png`, width: 1200, height: 630, alt: 'Korkai, கொற்கை: free interview prep for tech roles' }],
+  },
+  twitter: { card: 'summary_large_image', title: 'Korkai: free interview prep', images: [`${base}/og.png`] },
   appleWebApp: { capable: true, title: 'Korkai', statusBarStyle: 'default' },
 };
 

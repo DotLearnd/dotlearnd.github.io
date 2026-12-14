@@ -45,12 +45,22 @@ export const ITerminal = (p: SVGProps<SVGSVGElement>) => <svg {...base(p)}><rect
 export const IPrinter = (p: SVGProps<SVGSVGElement>) => <svg {...base(p)}><path d="M6 9V3h12v6M6 18H4a1.5 1.5 0 0 1-1.5-1.5v-6A1.5 1.5 0 0 1 4 9h16a1.5 1.5 0 0 1 1.5 1.5v6A1.5 1.5 0 0 1 20 18h-2" /><path d="M6 14h12v7H6z" /></svg>;
 
 export function Logo({ size = 30 }: { size?: number }) {
-  // Korkai's mark: steps going up, one at a time, ending in a dot.
+  // Korkai's mark: an olai chuvadi (palm-leaf manuscript) being written on with an ezhuthani,
+  // the way Tamil was kept and taught.
   return (
-    <svg width={size} height={size} viewBox="0 0 40 40" aria-hidden="true" className="logo">
-      <rect width="40" height="40" rx="10" fill="#0f766e" />
-      <path d="M10 29h6v-6h6v-6h6v-6" fill="none" stroke="#ffffff" strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" />
-      <circle cx="28" cy="11" r="3" fill="#ffffff" />
+    <svg width={size} height={size} viewBox="0 0 64 64" aria-hidden="true" className="logo">
+      <rect width="64" height="64" rx="14" fill="#0f766e" />
+      <path d="M7 41 C7 35 12 35 18 35 L46 35 C52 35 57 37.4 57 41 C57 44.6 52 47 46 47 L18 47 C12 47 7 47 7 41 Z" fill="#ffffff" stroke="#0f766e" strokeWidth="2.6" paintOrder="stroke" />
+      <path d="M7 32 C7 23.5 12 23.5 18 23.5 L46 23.5 C52 23.5 57 26.9 57 32 C57 37.1 52 40.5 46 40.5 L18 40.5 C12 40.5 7 40.5 7 32 Z" fill="#ffffff" stroke="#0f766e" strokeWidth="2.6" paintOrder="stroke" />
+      <circle cx="14" cy="32" r="2.2" fill="#0f766e" />
+      <path d="M21 28.6 L49 28.6" stroke="#0f766e" strokeWidth="1.9" strokeLinecap="round" />
+      <path d="M21 35.4 L36 35.4" stroke="#0f766e" strokeWidth="1.9" strokeLinecap="round" />
+      <path d="M53 11 L41.5 35" stroke="#0f766e" strokeWidth="7.4" strokeLinecap="round" />
+      <path d="M53 11 L44 30" stroke="#ffffff" strokeWidth="3.4" strokeLinecap="round" />
+      <path d="M42.3 29.2 L45.7 30.8 L41.2 35.6 Z" fill="#ffffff" stroke="#ffffff" strokeWidth="0.8" strokeLinejoin="round" />
+      <circle cx="53.6" cy="9.8" r="3" fill="#ffffff" stroke="#0f766e" strokeWidth="2" paintOrder="stroke" />
+      <path d="M14 47 C14 51 16 53 17 56" fill="none" stroke="#ffffff" strokeWidth="2.3" strokeLinecap="round" />
+      <circle cx="17.4" cy="56.6" r="2.5" fill="#ffffff" />
     </svg>
   );
 }

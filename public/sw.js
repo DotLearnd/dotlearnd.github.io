@@ -7,7 +7,7 @@
 // offline reading survive the update.
 const VERSION = 'learnd-v3';
 const SCOPE = new URL(self.registration.scope).pathname; // "/" or "/korkai/"
-const SHELL = ['', 'learn/', 'learn/dsa/', 'practice/', 'planner/', 'progress/', 'settings/', 'start/', 'companies/', 'resume/', 'offline.html', 'manifest.webmanifest', 'icons/icon-192.png'].map(p => SCOPE + p);
+const SHELL = ['', 'learn/', 'learn/dsa/', 'practice/', 'planner/', 'progress/', 'settings/', 'start/', 'companies/', 'resume/', 'offline.html', 'manifest.webmanifest', 'icons/korkai-192.png'].map(p => SCOPE + p);
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -104,8 +104,8 @@ self.addEventListener('push', event => {
   event.waitUntil(
     self.registration.showNotification(title, {
       body: String(data.body || 'Time for a little practice.').slice(0, 240),
-      icon: SCOPE + 'icons/icon-192.png',
-      badge: SCOPE + 'icons/icon-192.png',
+      icon: SCOPE + 'icons/korkai-192.png',
+      badge: SCOPE + 'icons/korkai-192.png',
       tag: data.tag || 'korkai-reminder',
       renotify: false,
       data: { url: inApp(data.url) },
