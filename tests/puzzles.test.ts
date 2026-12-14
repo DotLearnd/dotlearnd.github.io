@@ -64,7 +64,7 @@ test('every bug points at a real line', () => {
 });
 
 test('share text and puzzle streak', () => {
-  assert.equal(shareText('2026-12-13', ['first', 'solved', 'missed']), 'LearnD daily #1 2/3\n🟩🟨⬛\nhttps://dotlearnd.github.io/daily/');
+  assert.equal(shareText('2026-12-13', ['first', 'solved', 'missed']), 'Korkai daily #1 2/3\n🟩🟨⬛\nhttps://dotlearnd.github.io/daily/');
   const keys = ['z:2026-12-11', 'z:2026-12-12', 'z:2026-12-13', 'a:x', 'z:2026-12-09'];
   assert.equal(puzzleStreak(keys, '2026-12-13', addDays), 3);
   assert.equal(puzzleStreak(keys, '2026-12-14', addDays), 3);

@@ -1,6 +1,6 @@
 // @ts-nocheck -- Deno code for Supabase Edge Functions; the Next.js type check does not know Deno or npm: imports.
 //
-// LearnD reminders. Called once an hour by pg_cron (see the SQL at the bottom of this file).
+// Korkai reminders. Called once an hour by pg_cron (see the SQL at the bottom of this file).
 // For every learner whose chosen reminder hour is now, in their own time zone:
 //   - if they have done nothing yet today: a streak nudge by phone push and/or email;
 //   - on Sundays, if they asked for it: the weekly summary instead (by email, and push if on).
@@ -12,8 +12,8 @@
 //   VAPID_PRIVATE_KEY  from the same command; never put this one in the website
 //   VAPID_SUBJECT      mailto:you@example.com (who push services can contact)
 //   RESEND_API_KEY     from resend.com (optional: without it no emails are sent)
-//   REMINDER_FROM      e.g. "LearnD <reminders@yourdomain.com>" (a domain verified in Resend)
-//   SITE_URL           e.g. https://learnd.vercel.app (links in emails and notifications)
+//   REMINDER_FROM      e.g. "Korkai <reminders@yourdomain.com>" (a domain verified in Resend)
+//   SITE_URL           e.g. https://korkai.vercel.app (links in emails and notifications)
 // SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY are provided by Supabase automatically.
 //
 // Deploy without JWT checks, because pg_cron and email links do not carry a Supabase login:
@@ -24,7 +24,7 @@ import { createClient } from 'npm:@supabase/supabase-js@2';
 import webpush from 'npm:web-push@3.6.7';
 
 const env = (k: string) => Deno.env.get(k) || '';
-const SITE = env('SITE_URL').replace(/\/+$/, '') || 'https://learnd.vercel.app';
+const SITE = env('SITE_URL').replace(/\/+$/, '') || 'https://korkai.vercel.app';
 const FN_URL = `${env('SUPABASE_URL').replace(/\/+$/, '')}/functions/v1/reminders`;
 
 const db = createClient(env('SUPABASE_URL'), env('SUPABASE_SERVICE_ROLE_KEY'), { auth: { persistSession: false } });
@@ -75,8 +75,8 @@ function nudge(u: Due) {
   const body = streak > 0
     ? `You haven't studied yet today. One problem or one article keeps your ${streak}-day streak alive.`
     : "You haven't studied yet today. One problem or one short article is enough to start a streak.";
-  const text = `Hi ${firstName(u.name)},\n\n${body}\n\nPick up where you left off: ${SITE}/\n\nYou get this because you turned on reminders in LearnD. Turn them off: ${settingsLink(u)}`;
-  const html = emailHtml(title, `<p>Hi ${esc(firstName(u.name))},</p><p>${esc(body)}</p>`, 'Open LearnD', `${SITE}/`, u);
+  const text = `Hi ${firstName(u.name)},\n\n${body}\n\nPick up where you left off: ${SITE}/\n\nYou get this because you turned on reminders in Korkai. Turn them off: ${settingsLink(u)}`;
+  const html = emailHtml(title, `<p>Hi ${esc(firstName(u.name))},</p><p>${esc(body)}</p>`, 'Open Korkai', `${SITE}/`, u);
   return { title, body, text, html, url: '/' };
 }
 
@@ -91,11 +91,11 @@ function summary(u: Due) {
     `Current streak: ${u.streak} day${u.streak === 1 ? '' : 's'}`,
   ];
   const quiet = u.week_days_active === 0;
-  const title = quiet ? 'Your LearnD week: a fresh start' : `Your LearnD week: ${u.week_days_active} day${u.week_days_active === 1 ? '' : 's'} active`;
+  const title = quiet ? 'Your Korkai week: a fresh start' : `Your Korkai week: ${u.week_days_active} day${u.week_days_active === 1 ? '' : 's'} active`;
   const close = quiet ? 'A new week starts tomorrow. Ten minutes a day adds up fast.' : u.done_today ? 'Nice work this week.' : "You haven't studied yet today; there is still time to add one more day.";
   const body = quiet ? close : `${gained != null ? `+${gained} points, ` : ''}${u.week_articles} articles, ${u.week_problems} problems. Streak: ${u.streak}.`;
-  const text = `Hi ${firstName(u.name)},\n\nHere is your week on LearnD:\n\n${lines.map(l => `- ${l}`).join('\n')}\n\n${close}\n\nSee your progress: ${SITE}/progress/\n\nTurn off these emails: ${settingsLink(u)}`;
-  const html = emailHtml(title, `<p>Hi ${esc(firstName(u.name))},</p><p>Here is your week on LearnD:</p><table role="presentation" cellpadding="6" style="border-collapse:collapse;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px">${lines.map(l => { const [k, v] = l.split(': '); return `<tr><td style="color:#9aa8b0">${esc(k)}</td><td style="color:#4fb8a6;font-weight:700">${esc(v)}</td></tr>`; }).join('')}</table><p>${esc(close)}</p>`, 'See my progress', `${SITE}/progress/`, u);
+  const text = `Hi ${firstName(u.name)},\n\nHere is your week on Korkai:\n\n${lines.map(l => `- ${l}`).join('\n')}\n\n${close}\n\nSee your progress: ${SITE}/progress/\n\nTurn off these emails: ${settingsLink(u)}`;
+  const html = emailHtml(title, `<p>Hi ${esc(firstName(u.name))},</p><p>Here is your week on Korkai:</p><table role="presentation" cellpadding="6" style="border-collapse:collapse;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px">${lines.map(l => { const [k, v] = l.split(': '); return `<tr><td style="color:#9aa8b0">${esc(k)}</td><td style="color:#4fb8a6;font-weight:700">${esc(v)}</td></tr>`; }).join('')}</table><p>${esc(close)}</p>`, 'See my progress', `${SITE}/progress/`, u);
   return { title, body, text, html, url: '/progress/' };
 }
 
@@ -106,7 +106,7 @@ function emailHtml(title: string, inner: string, cta: string, href: string, u: D
 <h1 style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:20px;margin:0 0 14px">${esc(title)}</h1>
 <div style="font-size:15px;line-height:1.6">${inner}</div>
 <p style="margin:24px 0"><a href="${esc(href)}" style="background:#4fb8a6;color:#061210;padding:11px 18px;text-decoration:none;font-weight:700;font-family:ui-monospace,Menlo,Consolas,monospace;border-radius:4px">${esc(cta)}</a></p>
-<p style="font-size:12px;color:#66635c">You get this because you turned it on in LearnD settings. <a href="${esc(settingsLink(u))}" style="color:#9aa8b0">Unsubscribe</a></p>
+<p style="font-size:12px;color:#66635c">You get this because you turned it on in Korkai settings. <a href="${esc(settingsLink(u))}" style="color:#9aa8b0">Unsubscribe</a></p>
 </div></body></html>`;
 }
 
@@ -165,7 +165,7 @@ async function runHourly() {
       if (u.is_sunday && u.weekly_summary && u.last_summary_on !== u.local_date) {
         const m = summary(u);
         const mailed = await sendEmail(u, m);
-        const pushed = u.push_reminders ? await sendPush(u, m, 'learnd-week') : 0;
+        const pushed = u.push_reminders ? await sendPush(u, m, 'korkai-week') : 0;
         await db.from('profiles').update({ last_summary_on: u.local_date, last_reminded_on: u.local_date, summary_points_base: u.points }).eq('id', u.user_id);
         if (mailed || pushed) summaries++;
         continue; // the summary already mentions today's practice
@@ -173,7 +173,7 @@ async function runHourly() {
       if (!u.done_today && u.last_reminded_on !== u.local_date && (u.email_reminders || u.push_reminders)) {
         const m = nudge(u);
         const mailed = u.email_reminders ? await sendEmail(u, m) : false;
-        const pushed = u.push_reminders ? await sendPush(u, m, 'learnd-streak') : 0;
+        const pushed = u.push_reminders ? await sendPush(u, m, 'korkai-streak') : 0;
         await db.from('profiles').update({ last_reminded_on: u.local_date }).eq('id', u.user_id);
         if (mailed || pushed) nudges++;
       }
@@ -208,7 +208,7 @@ Deno.serve(async req => {
     if (token) {
       const ok = await unsubscribe(token);
       if (req.method === 'GET') {
-        return new Response(ok ? 'LearnD: reminder and summary emails are now off for this address. You can turn them on again in Settings.' : 'LearnD: this unsubscribe link is not valid any more. Sign in and turn emails off in Settings.', { status: ok ? 200 : 404, headers: { ...CORS, 'Content-Type': 'text/plain; charset=utf-8' } });
+        return new Response(ok ? 'Korkai: reminder and summary emails are now off for this address. You can turn them on again in Settings.' : 'Korkai: this unsubscribe link is not valid any more. Sign in and turn emails off in Settings.', { status: ok ? 200 : 404, headers: { ...CORS, 'Content-Type': 'text/plain; charset=utf-8' } });
       }
       return json({ ok });
     }
@@ -231,18 +231,18 @@ create extension if not exists pg_net;
 
 -- 2. Keep the secret out of the job text by storing it in Vault (Project Settings > Vault),
 --    or replace the vault lookup below with the secret itself.
-select vault.create_secret('PASTE-THE-SAME-CRON_SECRET', 'learnd_cron_secret');
+select vault.create_secret('PASTE-THE-SAME-CRON_SECRET', 'korkai_cron_secret');
 
 -- 3. Schedule it at minute 0 of every hour. Replace YOUR-PROJECT with your project ref.
 select cron.schedule(
-  'learnd-reminders',
+  'korkai-reminders',
   '0 * * * *',
   $$
   select net.http_post(
     url := 'https://YOUR-PROJECT.supabase.co/functions/v1/reminders',
     headers := jsonb_build_object(
       'Content-Type', 'application/json',
-      'x-cron-secret', (select decrypted_secret from vault.decrypted_secrets where name = 'learnd_cron_secret')
+      'x-cron-secret', (select decrypted_secret from vault.decrypted_secrets where name = 'korkai_cron_secret')
     ),
     body := '{}'::jsonb,
     timeout_milliseconds := 55000
@@ -250,7 +250,7 @@ select cron.schedule(
   $$
 );
 
--- To stop it: select cron.unschedule('learnd-reminders');
+-- To stop it: select cron.unschedule('korkai-reminders');
 -- To see recent runs: select * from cron.job_run_details order by start_time desc limit 20;
 --                     select * from net._http_response order by created desc limit 20;
 */

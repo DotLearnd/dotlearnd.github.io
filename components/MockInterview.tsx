@@ -37,7 +37,7 @@ const LPS = [
   'Have Backbone; Disagree and Commit', 'Deliver Results', "Strive to be Earth's Best Employer", 'Success and Scale Bring Broad Responsibility',
 ];
 
-const STORE = 'learnd:mock';
+const STORE = 'korkai:mock';
 const START = 'Hello, I am ready to begin the interview.';
 
 function mainQuestions(kind: Kind, minutes: number) {
@@ -66,7 +66,7 @@ function interviewerPrompt(s: Setup) {
     'hr': `This is an HR round. Ask ${n} common HR questions, one at a time: introducing themselves, why this company, strengths and weaknesses, career goals, handling pressure, relocation, notice period and salary expectations. Follow up when answers are generic and note tone and clarity.`,
   };
   return [
-    `You are an experienced, fair and friendly interviewer running a realistic mock interview on LearnD, a free interview-preparation site.`,
+    `You are an experienced, fair and friendly interviewer running a realistic mock interview on Korkai, a free interview-preparation site.`,
     `The candidate is ${level}.${company ? ` Model the style and bar of ${company} interviews where you know it, without claiming to be from ${company}.` : ''} The interview should take about ${s.minutes} minutes.`,
     focus[s.kind],
     `How to run the interview:`,
@@ -80,7 +80,7 @@ function interviewerPrompt(s: Setup) {
   ].join('\n');
 }
 
-const FEEDBACK_PROMPT = `You are a senior interview coach. You will get the transcript of a mock interview on LearnD. Write honest, specific, encouraging feedback for the candidate in Markdown, using exactly these sections:
+const FEEDBACK_PROMPT = `You are a senior interview coach. You will get the transcript of a mock interview on Korkai. Write honest, specific, encouraging feedback for the candidate in Markdown, using exactly these sections:
 
 ## Overall
 One line with an overall score out of 10 and a hire signal (Strong no / No / Lean no / Lean yes / Yes / Strong yes) for the stated level, then 2 to 3 sentences of summary.
@@ -105,7 +105,7 @@ Judge only what is in the transcript. If the candidate answered very little, say
 function transcriptText(sess: Session, md = true) {
   const s = sess.setup;
   const lines = [
-    md ? `# LearnD mock interview` : `LearnD mock interview`,
+    md ? `# Korkai mock interview` : `Korkai mock interview`,
     ``,
     `Round: ${kindLabel(s)}${s.company ? ` · Company: ${companyName(s.company)}` : ''} · Level: ${LEVELS.find(l => l.id === s.level)!.label} · Length: ${s.minutes} min`,
     `Date: ${new Date(sess.startedAt).toLocaleString()}`,
@@ -239,7 +239,7 @@ export function MockInterview() {
     const blob = new Blob([transcriptText(sess)], { type: 'text/markdown' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `learnd-mock-${new Date(sess.startedAt).toISOString().slice(0, 10)}.md`;
+    a.download = `korkai-mock-${new Date(sess.startedAt).toISOString().slice(0, 10)}.md`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }

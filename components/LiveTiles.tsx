@@ -118,7 +118,7 @@ export function TopicStrip({ items }: { items: { href: string; label: string }[]
 
 // Questions without a picture, so the card stays small.
 const DAILY = PLACEMENT.filter(q => !q.visual);
-const DAILY_KEY = 'learnd:daily';
+const DAILY_KEY = 'korkai:daily';
 
 function questionFor(day: string) {
   let h = 0;

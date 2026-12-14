@@ -12,7 +12,7 @@ import {
 } from '@/lib/puzzles';
 import { IFlame, ICopy, ICheck } from './icons';
 
-const SAVE = 'learnd:puzzles:v1';
+const SAVE = 'korkai:puzzles:v1';
 type Saved = { day: string; outcomes: (Outcome | null)[] };
 
 function readSaved(day: string): (Outcome | null)[] {

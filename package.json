@@ -1,7 +1,7 @@
 {
-  "name": "learnd",
+  "name": "korkai",
   "version": "1.0.0",
-  "description": "LearnD: free interview prep",
+  "description": "Korkai: free interview prep",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

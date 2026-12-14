@@ -167,7 +167,7 @@ test.describe('Accounts', () => {
     await expect(rem.getByText('Email reminders', { exact: true })).toBeVisible();
     await expect(rem.getByText('Weekly summary', { exact: true })).toBeVisible();
     await expect(rem.getByLabel('Remind me at')).toBeVisible();
-    const known = /On for this device|Get a notification on this phone|blocked for LearnD|cannot receive notifications|not set up on this copy|work on the live site/;
+    const known = /On for this device|Get a notification on this phone|blocked for Korkai|cannot receive notifications|not set up on this copy|work on the live site/;
     await expect(rem.getByText(known), 'Phone notification status is stuck or unknown').toBeVisible({ timeout: 15_000 });
     const turnOn = rem.getByRole('button', { name: 'Turn on' });
     if (await turnOn.isVisible()) {
@@ -255,7 +255,7 @@ test.describe('Accounts', () => {
 
     await uiSignIn(page, testUser('a'));
     await go(page, '/admin/');
-    await expect(page.getByText('Not allowed. This page is for LearnD admins.'), 'A normal learner reached the admin panel').toBeVisible({ timeout: 15_000 });
+    await expect(page.getByText('Not allowed. This page is for Korkai admins.'), 'A normal learner reached the admin panel').toBeVisible({ timeout: 15_000 });
     await expect(page.getByRole('complementary', { name: 'Main' }).getByRole('link', { name: 'Admin' }), 'Admin link shown to a normal learner').toHaveCount(0);
 
     const a = await signedIn('a');

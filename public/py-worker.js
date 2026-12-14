@@ -1,4 +1,4 @@
-/* LearnD Python runner: runs learners' Python with Pyodide inside this Web Worker, so a slow
+/* Korkai Python runner: runs learners' Python with Pyodide inside this Web Worker, so a slow
  * or endless program never freezes the page. The page stops a run by terminating the worker.
  *
  * The page (lib/py-client.ts) sends { type: 'run', id, indexURL, src, user }:
@@ -31,7 +31,7 @@ async function load(indexURL) {
   importScripts(indexURL + 'pyodide.js');
   // eslint-disable-next-line no-undef
   var py = await loadPyodide({ indexURL: indexURL, stdout: function () {}, stderr: function () {} });
-  py.globals.set('__learnd_emit', emit);
+  py.globals.set('__korkai_emit', emit);
   return py;
 }
 
@@ -56,7 +56,7 @@ self.onmessage = async function (e) {
     current = { id: id, sent: 0 };
     self.postMessage({ type: 'started', id: id });
     pyodide.runPython(String(msg.src));
-    var result = pyodide.globals.get('__learnd_result');
+    var result = pyodide.globals.get('__korkai_result');
     self.postMessage({ type: 'done', id: id, result: String(result) });
   } catch (err) {
     self.postMessage({ type: 'fatal', id: id, error: String((err && err.message) || err), loading: stage === 'loading' });

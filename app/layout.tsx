@@ -16,11 +16,11 @@ import { ServiceWorker } from '@/components/ServiceWorker';
 const base = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
 export const metadata: Metadata = {
-  title: { default: 'LearnD: free interview prep', template: '%s · LearnD' },
+  title: { default: 'Korkai: free interview prep', template: '%s · Korkai' },
   description: 'Free interview preparation: DSA with visual walkthroughs, a study planner, quizzes and progress tracking.',
   manifest: `${base}/manifest.webmanifest`,
   icons: { icon: [{ url: `${base}/icons/icon.svg`, type: "image/svg+xml" }, { url: `${base}/icons/icon-192.png`, sizes: "192x192" }], apple: `${base}/icons/apple-touch-icon.png` },
-  appleWebApp: { capable: true, title: 'LearnD', statusBarStyle: 'default' },
+  appleWebApp: { capable: true, title: 'Korkai', statusBarStyle: 'default' },
 };
 
 export const viewport: Viewport = {
@@ -29,8 +29,12 @@ export const viewport: Viewport = {
   themeColor: '#f6f7f5',
 };
 
-// Applies the saved theme before the first paint, so there is no flash.
-const themeScript = `try{var t=localStorage.getItem('learnd:theme');if(!t)t='light';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}`;
+// Runs before the first paint. First, once per browser, copies anything saved under the old
+// name (LearnD used `learnd:` keys) to the matching `korkai:` key, so progress, settings and
+// drafts carry over after the rename; the old keys are left in place. Then applies the saved
+// theme, so there is no flash.
+const themeScript = `try{var L=localStorage;if(!L.getItem('korkai:moved')){var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));for(var j=0;j<ks.length;j++){var k=ks[j];if(k&&k.indexOf('learnd:')===0){var n='korkai:'+k.slice(7);if(L.getItem(n)===null)L.setItem(n,L.getItem(k))}}L.setItem('korkai:moved','1')}}catch(e){}
+try{var t=localStorage.getItem('korkai:theme');if(!t)t='light';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

@@ -84,7 +84,7 @@ export function Prompt() {
   }, [target]);
   return (
     <span className="prompt hide-sm" aria-hidden="true">
-      <span className="prompt-user">learnd</span><span className="faint">:</span><span className="prompt-path" suppressHydrationWarning>{typed}</span><span className="faint">$</span><span className="caret" />
+      <span className="prompt-user">korkai</span><span className="faint">:</span><span className="prompt-path" suppressHydrationWarning>{typed}</span><span className="faint">$</span><span className="caret" />
     </span>
   );
 }

@@ -67,7 +67,7 @@ test('module routes: only modules with content, never DSA, every article reachab
   assert.deepEqual(mods, liveModuleIds);
   assert.equal(new Set(mods).size, mods.length);
   assert.ok(!mods.includes('dsa'));
-  if (process.env.LEARND_SAMPLES !== '1') assert.ok(mods.every(m => !m.startsWith('_')), 'scratch folders are not published');
+  if (process.env.KORKAI_SAMPLES !== '1') assert.ok(mods.every(m => !m.startsWith('_')), 'scratch folders are not published');
   for (const m of MODULE_CONTENT) assert.ok(m.sections.length > 0 && m.sections.every(s => s.articles.length > 0), m.id);
   const arts = articleRouteParams();
   assert.equal(arts.length, allModuleArticles.length);

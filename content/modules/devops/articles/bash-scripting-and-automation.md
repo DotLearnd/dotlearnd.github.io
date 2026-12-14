@@ -25,7 +25,7 @@ This combination is often called **strict mode**. It is not perfect (some comman
 ## Variables and quoting
 
 ```bash
-name="LearnD"
+name="Korkai"
 backup_dir="/var/backups/${name}"
 today=$(date +%F)              # command substitution: 2026-12-12
 echo "Backing up to ${backup_dir}/${today}"

@@ -52,7 +52,7 @@ export function useTheme() {
   }, []);
   const set = (next: 'dark' | 'light') => {
     document.documentElement.dataset.theme = next;
-    try { localStorage.setItem('learnd:theme', next); } catch {}
+    try { localStorage.setItem('korkai:theme', next); } catch {}
     const meta = document.querySelector('meta[name="theme-color"]');
     meta?.setAttribute('content', next === 'dark' ? '#0d1114' : '#f6f7f5');
     setTheme(next);
@@ -117,7 +117,7 @@ export function Shell({ children }: { children: ReactNode }) {
   return (
     <div className="app">
       <aside className="sidebar side" aria-label="Main">
-        <Link href="/" className="brand" aria-label="LearnD home"><Logo size={30} /><span className="brand-name">LearnD</span></Link>
+        <Link href="/" className="brand" aria-label="Korkai home"><Logo size={30} /><span className="brand-name">Korkai</span></Link>
         <nav className="nav">
           {SECTIONS.map(s => {
             const open = section?.id === s.id;
@@ -141,7 +141,7 @@ export function Shell({ children }: { children: ReactNode }) {
       </aside>
       <div className="main">
         <header className="topbar">
-          <Link href="/" className="brand mobile-only" aria-label="LearnD home"><Logo size={28} /></Link>
+          <Link href="/" className="brand mobile-only" aria-label="Korkai home"><Logo size={28} /></Link>
           <Link href="/search/" className="top-search" aria-label="Search">
             <ISearch width={16} /><span className="ts-text">Search lessons, problems and companies</span><kbd>Ctrl K</kbd>
           </Link>

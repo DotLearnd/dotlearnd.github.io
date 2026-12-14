@@ -7,7 +7,7 @@ import { emptyState, markDone as markDoneFn, unmark, mergeStates, points as poin
 import { cloudEnabled, supabase, loadCloud, saveCloud, removeCloudItem } from '@/lib/supabase';
 import { migrateRoles } from '@/lib/catalog';
 
-const KEY = 'learnd:v1';
+const KEY = 'korkai:v1';
 
 export type SyncStatus = 'local' | 'saving' | 'saved' | 'error';
 
@@ -230,11 +230,11 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 }
 
 /**
- * Small browser-only value kept under `learnd:<name>` in localStorage (not synced, earns no
+ * Small browser-only value kept under `korkai:<name>` in localStorage (not synced, earns no
  * points, not counted as activity). Used for things like the resume builder and its checklist.
  */
 export function usePersisted<T>(name: string, initial: T): [T, (v: T | ((prev: T) => T)) => void, boolean] {
-  const storageKey = `learnd:${name}`;
+  const storageKey = `korkai:${name}`;
   const [value, setValue] = useState<T>(initial);
   const [loaded, setLoaded] = useState(false);
   useEffect(() => {

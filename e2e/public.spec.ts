@@ -27,10 +27,10 @@ test.describe('Landing and navigation', () => {
     await expect(page.getByRole('heading', { level: 1, name: /Prepare for your interview/ }), 'Landing headline missing').toBeVisible();
     await expect(page.getByRole('link', { name: /Get started, it takes 3 minutes/ })).toBeVisible();
     await expect(page.getByRole('link', { name: /^Browse / })).toBeVisible();
-    await expect(page).toHaveTitle(/LearnD/);
+    await expect(page).toHaveTitle(/Korkai/);
     await page.getByRole('link', { name: /Get started, it takes 3 minutes/ }).click();
     await expect(page, 'Get started should open the setup wizard').toHaveURL(at('/start/'));
-    await expect(page.getByRole('heading', { name: 'Welcome to LearnD' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Welcome to Korkai' })).toBeVisible();
   });
 
   test('PUB-02 landing page visualizer steps forward and back', async ({ page }) => {

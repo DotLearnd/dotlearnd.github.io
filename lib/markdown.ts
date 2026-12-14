@@ -1,4 +1,4 @@
-// Server-side (build-time) rendering of LearnD articles.
+// Server-side (build-time) rendering of Korkai articles.
 // Markdown becomes a list of segments: plain HTML, tabbed code groups, visualizers
 // (DSA) and animated diagrams (```seq and ```flow blocks, used by subject modules).
 import fs from 'node:fs';

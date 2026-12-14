@@ -108,7 +108,7 @@ Students can draw on internships, college projects, hackathons, open source or f
 
 ## For AI-focused FDE roles
 
-AI companies also ask about LLM application design: "How would you build a document question-answering tool for a law firm?" Expect to cover retrieval, permissions so lawyers only see their own matters, citations, evaluation, data handling and human review. The AI agents subject in LearnD covers those foundations.
+AI companies also ask about LLM application design: "How would you build a document question-answering tool for a law firm?" Expect to cover retrieval, permissions so lawyers only see their own matters, citations, evaluation, data handling and human review. The AI agents subject in Korkai covers those foundations.
 
 ## A two-week preparation plan
 

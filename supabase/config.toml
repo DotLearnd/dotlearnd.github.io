@@ -1,4 +1,4 @@
-# Supabase settings for LearnD. The Supabase GitHub integration reads this folder:
+# Supabase settings for Korkai. The Supabase GitHub integration reads this folder:
 # migrations/ are applied to the production project when they reach the main branch,
 # and the functions listed here are deployed with these settings.
 project_id = "learnd"

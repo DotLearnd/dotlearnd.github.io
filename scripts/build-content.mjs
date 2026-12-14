@@ -55,10 +55,10 @@ console.log(`content: ${articles.length} articles, ${articles.reduce((a, b) => a
 // content/modules/<id>/ holds module.json, articles/<slug>.md and quizzes/<slug>.json.
 // Writers fill these folders over time, so anything missing or half-written is skipped
 // here (scripts/check-modules.ts reports the problems). Folders whose names start with
-// "_" are scratch space and are left out, unless LEARND_SAMPLES=1 is set (used to try
+// "_" are scratch space and are left out, unless KORKAI_SAMPLES=1 is set (used to try
 // the engine with a sample module).
 const modRoot = path.join(root, 'content/modules');
-const withSamples = process.env.LEARND_SAMPLES === '1';
+const withSamples = process.env.KORKAI_SAMPLES === '1';
 const visible = name => !name.startsWith('.') && (withSamples || !name.startsWith('_'));
 const LEVELS = ['beginner', 'intermediate', 'advanced'];
 

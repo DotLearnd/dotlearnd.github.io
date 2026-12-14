@@ -23,7 +23,7 @@ const PYODIDE_NAME_ERROR = `Traceback (most recent call last):
   File "/lib/python312.zip/_pyodide/_base.py", line 411, in run_async
     coroutine = eval(self.code, globals, locals)
                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "<exec>", line 212, in __learnd_run
+  File "<exec>", line 212, in __korkai_run
   File "main.py", line 7, in <module>
     print(totl)
           ^^^^
@@ -47,7 +47,7 @@ test('a Pyodide traceback becomes a short message with the learner\'s line', () 
 
 test('the innermost frame of the learner\'s code is the line reported', () => {
   const tb = `Traceback (most recent call last):
-  File "<exec>", line 200, in __learnd_run
+  File "<exec>", line 200, in __korkai_run
   File "main.py", line 9, in <module>
     print(average([]))
   File "main.py", line 3, in average
@@ -64,7 +64,7 @@ ZeroDivisionError: division by zero`;
 
 test('syntax and indentation errors point at their line', () => {
   const syn = cleanTraceback(`Traceback (most recent call last):
-  File "<exec>", line 180, in __learnd_run
+  File "<exec>", line 180, in __korkai_run
   File "main.py", line 2
     if x > 1
             ^
@@ -111,9 +111,9 @@ test('pyStr makes valid Python string literals', () => {
 test('the program embeds the code, mode, input and cases as literals', () => {
   const code = 'print("hi")\nx = """tricky \\n quotes"""\n';
   const src = buildProgram(code, { mode: 'test', stdin: 'a\nb', fn: 'f', cases: [{ args: [1, [2]], expected: 3 }], compare: 'groups' });
-  assert.ok(src.includes('def __learnd_run('));
+  assert.ok(src.includes('def __korkai_run('));
   assert.ok(src.trimEnd().endsWith(')'));
-  const call = src.slice(src.lastIndexOf('__learnd_result = __learnd_run('));
+  const call = src.slice(src.lastIndexOf('__korkai_result = __korkai_run('));
   assert.ok(call.includes(JSON.stringify(code)), 'code is passed as a JSON string literal');
   assert.ok(call.includes(JSON.stringify('test')));
   assert.ok(call.includes(JSON.stringify('a\nb')));
@@ -122,7 +122,7 @@ test('the program embeds the code, mode, input and cases as literals', () => {
   assert.ok(src.includes(`'${USER_FILE}'`), 'code is compiled as main.py');
   // Outside test mode no cases are sent.
   const run = buildProgram(code, { mode: 'run', cases: [{ args: [], expected: 1 }] });
-  assert.ok(run.slice(run.lastIndexOf('__learnd_run(')).includes(JSON.stringify('[]')));
+  assert.ok(run.slice(run.lastIndexOf('__korkai_run(')).includes(JSON.stringify('[]')));
 });
 
 test('parseResult fills in missing fields', () => {
@@ -186,13 +186,13 @@ test('solving an exercise earns the points of a problem of that difficulty', () 
 // ---------- running the program with a real Python ----------
 
 const PY = ['python3', 'python'].find(cmd => spawnSync(cmd, ['--version']).status === 0);
-const dir = mkdtempSync(join(tmpdir(), 'learnd-py-'));
+const dir = mkdtempSync(join(tmpdir(), 'korkai-py-'));
 process.on('exit', () => rmSync(dir, { recursive: true, force: true }));
 let n = 0;
 
 function runPy(code: string, opts: ProgramOptions): RunResult {
   const file = join(dir, `prog${++n}.py`);
-  writeFileSync(file, buildProgram(code, opts) + '\nimport sys\nsys.__stdout__.write("\\n@@RESULT@@" + __learnd_result)\n');
+  writeFileSync(file, buildProgram(code, opts) + '\nimport sys\nsys.__stdout__.write("\\n@@RESULT@@" + __korkai_result)\n');
   const r = spawnSync(PY!, ['-I', file], { encoding: 'utf8', timeout: 20_000 });
   assert.equal(r.status, 0, r.stderr);
   const at = r.stdout.lastIndexOf('@@RESULT@@');

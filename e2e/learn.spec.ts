@@ -32,7 +32,7 @@ test.describe('Learn roadmap and modules', () => {
   test('LRN-01 courses are grouped, paths list the roles and a path shows its courses in order', async ({ page }) => {
     await go(page, '/learn/');
     await expect(page.getByRole('heading', { level: 1, name: 'Courses' })).toBeVisible();
-    await expect(page.getByRole('list', { name: 'How LearnD is organised' })).toContainText('Path');
+    await expect(page.getByRole('list', { name: 'How Korkai is organised' })).toContainText('Path');
     await expect(page.getByRole('region', { name: 'Core computer science' })).toBeVisible();
     await expect(page.getByRole('region', { name: 'Data and AI' }).getByRole('link', { name: /AI agents and LLM engineering/ })).toBeVisible();
     await page.getByRole('link', { name: /Pick a path for your role/ }).click();

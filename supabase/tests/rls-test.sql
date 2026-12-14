@@ -1,4 +1,4 @@
--- Row level security tests for LearnD. Run with supabase/tests/run-rls-tests.sh.
+-- Row level security tests for Korkai. Run with supabase/tests/run-rls-tests.sh.
 -- Two learners (A and B) and one admin (C). Every check raises an error if a rule leaks.
 \set ON_ERROR_STOP on
 insert into auth.users (id, raw_user_meta_data) values

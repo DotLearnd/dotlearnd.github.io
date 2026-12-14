@@ -2,7 +2,7 @@
 // - videos: YouTube videos from well-known teachers (each id checked before it was added),
 // - courses: free courses, books and guides,
 // - reading: the blogs and docs each lesson lists under "Further reading" (built from the articles),
-// - creator: LearnD's own YouTube and Instagram, shown once its links are filled in.
+// - creator: Korkai's own YouTube and Instagram, shown once its links are filled in.
 import videoData from '@/content/resources/videos.json';
 import courseData from '@/content/resources/courses.json';
 import creatorData from '@/content/creator.json';
@@ -14,7 +14,7 @@ export interface ReadingLink { title: string; url: string; note: string; lesson:
 export interface Creator { name: string; youtube: string; instagram: string; videos: { id: string; title: string; in: string[] }[] }
 
 export const CREATOR: Creator = creatorData as Creator;
-const OURS: Video[] = (CREATOR.videos || []).map(v => ({ ...v, channel: CREATOR.name || 'LearnD', ours: true }));
+const OURS: Video[] = (CREATOR.videos || []).map(v => ({ ...v, channel: CREATOR.name || 'Korkai', ours: true }));
 export const VIDEOS: Video[] = [...OURS, ...(videoData.videos as Video[])];
 export const FREE_COURSES: FreeCourse[] = courseData.courses as FreeCourse[];
 const READING = (readingData as { reading: Record<string, ReadingLink[]> }).reading;
@@ -40,7 +40,7 @@ export function readingFor(course: string): ReadingLink[] {
   return READING[course] || [];
 }
 
-/** Channels with the number of their videos on LearnD, most first. */
+/** Channels with the number of their videos on Korkai, most first. */
 export function channels(): { name: string; count: number }[] {
   const m = new Map<string, number>();
   for (const v of VIDEOS) m.set(v.channel, (m.get(v.channel) || 0) + 1);

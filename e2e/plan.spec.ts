@@ -29,7 +29,7 @@ async function takePlacement(page: Page, correct: number, { keyboard = false } =
 
 async function wizardToPlacement(page: Page, name = 'E2E Tester') {
   await go(page, '/start/');
-  await expect(page.getByRole('heading', { name: 'Welcome to LearnD' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Welcome to Korkai' })).toBeVisible();
   const next = page.getByRole('button', { name: 'Next', exact: true });
   await expect(next, 'Next should be disabled until a name is typed').toBeDisabled();
   await page.getByLabel('What should I call you?').fill(name);
@@ -303,11 +303,11 @@ test.describe('Settings (this browser)', () => {
     await seed(page, onboardedState({ name: 'Exporter' }, { 'a:two-pointers': { at } }, { [day(0)]: 1 }));
     await go(page, '/settings/');
     const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Download my progress' }).click()]);
-    expect(download.suggestedFilename()).toMatch(/^learnd-progress-\d{4}-\d{2}-\d{2}\.json$/);
+    expect(download.suggestedFilename()).toMatch(/^korkai-progress-\d{4}-\d{2}-\d{2}\.json$/);
     const file = await download.path();
     const fs = await import('node:fs');
     const exported = JSON.parse(fs.readFileSync(file, 'utf8'));
-    expect(exported, 'Export is not a LearnD state file').toMatchObject({ v: 1, profile: { name: 'Exporter' } });
+    expect(exported, 'Export is not a Korkai state file').toMatchObject({ v: 1, profile: { name: 'Exporter' } });
     expect(exported.done['a:two-pointers']).toBeTruthy();
 
     await page.getByRole('button', { name: 'Delete all progress' }).click();
@@ -319,6 +319,6 @@ test.describe('Settings (this browser)', () => {
     expect((await readState(page)).done['a:two-pointers'], 'Import did not bring the progress back').toBeTruthy();
 
     await page.locator('input[type=file]').setInputFiles({ name: 'bad.json', mimeType: 'application/json', buffer: Buffer.from('{"hello":1}') });
-    await expect(page.getByText('That file is not a LearnD export')).toBeVisible();
+    await expect(page.getByText('That file is not a Korkai export')).toBeVisible();
   });
 });

@@ -77,10 +77,10 @@ export function LearnHome() {
   );
 }
 
-/** The four levels of LearnD, in one line, so the words mean the same everywhere. */
+/** The four levels of Korkai, in one line, so the words mean the same everywhere. */
 export function OrgStrip() {
   return (
-    <ol className="org-strip" aria-label="How LearnD is organised">
+    <ol className="org-strip" aria-label="How Korkai is organised">
       <li><Link href="/paths/"><b>Path</b><span>for a role, an ordered list of courses</span></Link></li>
       <li><Link href="/learn/"><b>Course</b><span>one subject, with a final test and badge</span></Link></li>
       <li><span className="org-plain"><b>Module</b><span>a group of lessons inside a course</span></span></li>

@@ -1,4 +1,4 @@
-# Deploys LearnD to GitHub Pages on every push to main (and by hand from the Actions tab).
+# Deploys Korkai to GitHub Pages on every push to main (and by hand from the Actions tab).
 # The Supabase URL and publishable key are public values: they ship inside the site and
 # row level security in supabase/migrations protects the data. Repository variables with
 # the same names override the defaults below.

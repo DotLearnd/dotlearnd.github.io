@@ -4,11 +4,11 @@ import { useRouter } from 'next/navigation';
 import { ICopy, ICheck, IPlay } from './icons';
 
 /** sessionStorage key the playground reads once (components/py/Workbench.tsx HANDOFF_KEY). */
-const HANDOFF_KEY = 'learnd:py-handoff';
+const HANDOFF_KEY = 'korkai:py-handoff';
 
 const LABEL: Record<string, string> = { python: 'Python', cpp: 'C++', java: 'Java', javascript: 'JavaScript' };
-const KEY = 'learnd:lang';
-const EVENT = 'learnd-lang';
+const KEY = 'korkai:lang';
+const EVENT = 'korkai-lang';
 
 /** The language a learner picked once applies to every code box on every page. */
 export function usePreferredLang(available: string[]) {

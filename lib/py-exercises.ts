@@ -52,7 +52,7 @@ export const PY_EXERCISES: PyExercise[] = [
       'Return `True` if the string `s` reads the same forwards and backwards when you ignore case and every character that is not a letter or a digit, otherwise `False`. An empty string counts as a palindrome.\n\nTry it without building a new string: skip unwanted characters with two pointers.',
     starter:
       'def is_clean_palindrome(s):\n    # Your code here\n    return False\n\n\nif __name__ == "__main__":\n    print(is_clean_palindrome("Never odd or even!"))  # expect True\n',
-    tests: [t(true, 'Never odd or even!'), t(false, 'LearnD'), t(true, ''), t(true, 'A1b, B1a'), t(false, 'ab2a')],
+    tests: [t(true, 'Never odd or even!'), t(false, 'Korkai'), t(true, ''), t(true, 'A1b, B1a'), t(false, 'ab2a')],
     hidden: [t(true, '.,!'), t(true, 'Step on no pets'), t(false, 'race a car')],
   },
   {

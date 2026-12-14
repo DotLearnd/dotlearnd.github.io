@@ -31,7 +31,7 @@ function SettingsInner() {
     const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `learnd-progress-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `korkai-progress-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
   };
   const importData = async (f: File) => {
@@ -40,10 +40,10 @@ function SettingsInner() {
       if (s.v !== 1 || !s.done || !s.profile) throw new Error();
       replaceState({ ...emptyState(), ...s, profile: { ...emptyState().profile, ...s.profile }, updatedAt: new Date().toISOString() });
       toast('Progress imported');
-    } catch { toast('That file is not a LearnD export'); }
+    } catch { toast('That file is not a Korkai export'); }
   };
   const removeAccount = async () => {
-    if (!confirm('Delete your LearnD account? Your progress, comments, interview experiences and profile are removed for good. This cannot be undone.')) return;
+    if (!confirm('Delete your Korkai account? Your progress, comments, interview experiences and profile are removed for good. This cannot be undone.')) return;
     try { await deleteMyAccount(); toast('Your account has been deleted'); }
     catch { toast('Could not delete your account. Check your connection and try again.'); }
   };
@@ -118,7 +118,7 @@ function SettingsInner() {
 
       <section className="card section">
         <h3>Your data</h3>
-        <p className="small muted">Download a copy of your progress, bring one back, or start over. <Link href="/privacy/">What LearnD keeps about you</Link></p>
+        <p className="small muted">Download a copy of your progress, bring one back, or start over. <Link href="/privacy/">What Korkai keeps about you</Link></p>
         <div className="row wrap">
           <button className="btn" onClick={exportData}>Download my progress</button>
           <button className="btn" onClick={() => file.current?.click()}>Import a file</button>

@@ -7,7 +7,7 @@ roles: Software engineer II, Software engineer III, Senior software engineer, Da
 ---
 ## Overview
 
-Walmart is the world's largest retailer, and its technology arm, Walmart Global Tech, builds the systems behind its stores, e-commerce sites, supply chain, pharmacy, payments and advertising. Walmart Global Tech India has large teams in Bengaluru and Chennai, with more in Gurugram, and Indian engineers own major parts of the global platform. Walmart is also the majority owner of Flipkart and PhonePe, but those companies hire separately and have their own guides in LearnD.
+Walmart is the world's largest retailer, and its technology arm, Walmart Global Tech, builds the systems behind its stores, e-commerce sites, supply chain, pharmacy, payments and advertising. Walmart Global Tech India has large teams in Bengaluru and Chennai, with more in Gurugram, and Indian engineers own major parts of the global platform. Walmart is also the majority owner of Flipkart and PhonePe, but those companies hire separately and have their own guides in Korkai.
 
 Engineering work ranges from high-traffic e-commerce services to data platforms that track inventory across thousands of stores, and much of it runs on Java, Spring Boot, Kafka, Kubernetes and cloud data tools. Candidates commonly report Walmart looks for:
 

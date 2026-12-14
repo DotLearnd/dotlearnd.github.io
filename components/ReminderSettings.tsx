@@ -52,9 +52,9 @@ function UnsubscribeNotice() {
   };
   return (
     <div className="callout section" role="status">
-      {state === 'done' ? <>Done. LearnD will not send reminder or summary emails to that address any more. You can turn them back on below at any time.</>
+      {state === 'done' ? <>Done. Korkai will not send reminder or summary emails to that address any more. You can turn them back on below at any time.</>
         : state === 'bad' ? <>That unsubscribe link did not work. It may be old. Sign in and switch emails off below instead.</>
-        : <div className="row between wrap"><span>Stop LearnD reminder and summary emails for the address this link was sent to?</span><button className="btn sm primary" onClick={go} disabled={state === 'busy'}>Turn off emails</button></div>}
+        : <div className="row between wrap"><span>Stop Korkai reminder and summary emails for the address this link was sent to?</span><button className="btn sm primary" onClick={go} disabled={state === 'busy'}>Turn off emails</button></div>}
     </div>
   );
 }
@@ -143,7 +143,7 @@ export function ReminderSettings() {
     return (
       <section className="card section">
         {head}
-        <p className="small muted" style={{ margin: 0 }}>Streak reminders and the weekly summary need an account, and accounts are not switched on in this copy of LearnD. Your streak still counts here; just open LearnD each day.</p>
+        <p className="small muted" style={{ margin: 0 }}>Streak reminders and the weekly summary need an account, and accounts are not switched on in this copy of Korkai. Your streak still counts here; just open Korkai each day.</p>
       </section>
     );
   }
@@ -161,7 +161,7 @@ export function ReminderSettings() {
           <div className="skeleton" style={{ height: 120 }} />
         ) : (
           <div className="form-grid">
-            <p className="small muted" style={{ margin: 0 }}>LearnD only nudges you on days you haven&apos;t done anything yet, at the hour you choose.</p>
+            <p className="small muted" style={{ margin: 0 }}>Korkai only nudges you on days you haven&apos;t done anything yet, at the hour you choose.</p>
 
             <div className="reminder-row">
               <div>
@@ -170,9 +170,9 @@ export function ReminderSettings() {
                   {push === 'on' && 'On for this device.'}
                   {push === 'off' && 'Get a notification on this phone or computer.'}
                   {push === 'checking' && 'Checking this browser…'}
-                  {push === 'denied' && 'Notifications are blocked for LearnD in this browser. Allow them in the browser or phone settings, then come back.'}
-                  {push === 'unsupported' && 'This browser cannot receive notifications. On iPhone, add LearnD to your Home Screen first (Share, then Add to Home Screen) and open it from there.'}
-                  {push === 'no-key' && 'Phone notifications are not set up on this copy of LearnD yet (the site owner needs to add a VAPID key). Email reminders still work.'}
+                  {push === 'denied' && 'Notifications are blocked for Korkai in this browser. Allow them in the browser or phone settings, then come back.'}
+                  {push === 'unsupported' && 'This browser cannot receive notifications. On iPhone, add Korkai to your Home Screen first (Share, then Add to Home Screen) and open it from there.'}
+                  {push === 'no-key' && 'Phone notifications are not set up on this copy of Korkai yet (the site owner needs to add a VAPID key). Email reminders still work.'}
                   {push === 'no-worker' && 'Phone notifications work on the live site or the installed app, not in development mode.'}
                 </div>
               </div>

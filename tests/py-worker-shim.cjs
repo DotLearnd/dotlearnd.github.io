@@ -20,13 +20,13 @@ async function loadPyodide({ indexURL }) {
     globals: { get: k => globals.get(k), set: (k, v) => globals.set(k, v) },
     async loadPackagesFromImports() {},
     runPython(src) {
-      const out = execFileSync(workerData.python, ['-I', '-c', src + '\nimport sys\nsys.__stdout__.write("@@R@@" + __learnd_result)\n'], { encoding: 'utf8', timeout: 8000 });
+      const out = execFileSync(workerData.python, ['-I', '-c', src + '\nimport sys\nsys.__stdout__.write("@@R@@" + __korkai_result)\n'], { encoding: 'utf8', timeout: 8000 });
       // Like Pyodide, hand any printed text to the emit hook so streaming is exercised too.
       const result = out.slice(out.lastIndexOf('@@R@@') + 5);
-      const emit = globals.get('__learnd_emit');
+      const emit = globals.get('__korkai_emit');
       const parsed = JSON.parse(result);
       if (emit && parsed.stdout) emit('out', parsed.stdout);
-      globals.set('__learnd_result', result);
+      globals.set('__korkai_result', result);
     },
   };
 }

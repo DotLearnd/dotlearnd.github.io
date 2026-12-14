@@ -190,7 +190,7 @@ export function Experiences({ company, companyName }: { company: string; company
       </div>
 
       {!communityEnabled ? (
-        <div className="empty small">Interview experiences appear once LearnD is connected to its database. This copy runs in local mode.</div>
+        <div className="empty small">Interview experiences appear once Korkai is connected to its database. This copy runs in local mode.</div>
       ) : (
         <>
           {ready && !user && <div className="callout plain small" style={{ marginBottom: 14 }}>Interviewed at {companyName}? <Link href="/signin/">Sign in</Link> to share your experience and help the next person.</div>}

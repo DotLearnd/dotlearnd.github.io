@@ -474,7 +474,7 @@ export const OUTCOME_EMOJI: Record<Outcome, string> = { first: '🟩', solved: '
 
 export function shareText(day: string, outcomes: Outcome[], url = 'https://dotlearnd.github.io/daily/'): string {
   const solved = outcomes.filter(o => o !== 'missed').length;
-  return `LearnD daily #${puzzleNumber(day)} ${solved}/${outcomes.length}\n${outcomes.map(o => OUTCOME_EMOJI[o]).join('')}\n${url}`;
+  return `Korkai daily #${puzzleNumber(day)} ${solved}/${outcomes.length}\n${outcomes.map(o => OUTCOME_EMOJI[o]).join('')}\n${url}`;
 }
 
 /** Puzzle-day streak from the progress keys z:YYYY-MM-DD (any finished day counts). */

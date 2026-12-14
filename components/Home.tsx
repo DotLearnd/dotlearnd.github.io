@@ -8,7 +8,7 @@ import { modulesFor, MODULES, ROLES, type Module } from '@/lib/catalog';
 import { allModuleArticles, moduleProgress, startArticle } from '@/lib/modules';
 import type { State } from '@/lib/progress';
 
-/** Every article on LearnD: DSA plus every subject module. */
+/** Every article on Korkai: DSA plus every subject module. */
 const TOTAL_ARTICLES = ARTICLES.length + allModuleArticles.length;
 const LIVE_SUBJECTS = MODULES.filter(m => m.status === 'live');
 
@@ -74,7 +74,7 @@ function Landing() {
       </section>
 
       <section className="section how-list">
-        <h2>How LearnD works</h2>
+        <h2>How Korkai works</h2>
         <ol>
           <li><strong>Tell us your role and interview date.</strong> <span className="muted">A short quiz sets your level, so you skip what you already know.</span></li>
           <li><strong>Follow a plan for each day.</strong> <span className="muted">Miss a day and the plan spreads the work again.</span></li>

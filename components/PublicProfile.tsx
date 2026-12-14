@@ -20,7 +20,7 @@ function ShareButton({ handle, name }: { handle: string; name: string }) {
   const [msg, setMsg] = useState('');
   const share = async () => {
     const url = `${window.location.origin}${window.location.pathname}?h=${encodeURIComponent(handle)}`;
-    const data = { title: `${name} on LearnD`, text: `${name}'s interview prep progress on LearnD`, url };
+    const data = { title: `${name} on Korkai`, text: `${name}'s interview prep progress on Korkai`, url };
     try {
       if (navigator.share && window.matchMedia('(pointer: coarse)').matches) { await navigator.share(data); return; }
       await navigator.clipboard.writeText(url);
@@ -77,7 +77,7 @@ export function PublicProfile() {
 
   const data: Remote | null = isMe ? { name: mine.profile.name || mine.profile.handle, handle: mine.profile.handle, state: mine, stats: user ? myStats : undefined } : remote && typeof remote === 'object' ? remote : null;
   if (!data) {
-    if (!cloudEnabled) return <div className="page"><div className="empty">Public profiles need LearnD&apos;s online database, which isn&apos;t connected on this copy of the site.</div></div>;
+    if (!cloudEnabled) return <div className="page"><div className="empty">Public profiles need Korkai&apos;s online database, which isn&apos;t connected on this copy of the site.</div></div>;
     if (remote === 'private') return (
       <div className="page"><div className="empty">
         <h3 style={{ marginTop: 0 }}>This profile is private</h3>
@@ -113,7 +113,7 @@ export function PublicProfile() {
         <div style={{ flex: 1, minWidth: 180 }}>
           <h1 style={{ margin: 0 }}>{data.name}</h1>
           <p className="muted" style={{ margin: '2px 0 0' }}>@{data.handle}{s.profile.level ? ` · ${LEVEL_LABEL[s.profile.level]}` : ''}{roleNames.length ? ` · ${roleNames.join(', ')}` : ''}</p>
-          {data.joined ? <p className="tiny faint" style={{ margin: '4px 0 0' }}>Learning on LearnD since {new Date(data.joined).toLocaleDateString(undefined, { month: 'long', year: 'numeric' })}</p> : null}
+          {data.joined ? <p className="tiny faint" style={{ margin: '4px 0 0' }}>Learning on Korkai since {new Date(data.joined).toLocaleDateString(undefined, { month: 'long', year: 'numeric' })}</p> : null}
         </div>
         {(isMe ? mine.profile.isPublic : true) && data.handle ? <ShareButton handle={data.handle} name={data.name} /> : null}
       </div>

@@ -116,7 +116,7 @@ test.describe('Mock interview (fake AI provider)', () => {
     await expect(page.getByRole('button', { name: /Start interview/ })).toBeEnabled();
     const stored = await page.evaluate(() => Object.entries(localStorage).filter(([, v]) => v.includes('sk-ant-e2e')).map(([k]) => k));
     expect(stored.length, 'The key should be saved in this browser (localStorage)').toBeGreaterThan(0);
-    expect(stored.every(k => k.startsWith('learnd:')), `Key stored under unexpected names: ${stored.join(', ')}`).toBe(true);
+    expect(stored.every(k => k.startsWith('korkai:')), `Key stored under unexpected names: ${stored.join(', ')}`).toBe(true);
     await page.reload();
     await expect(page.getByRole('button', { name: /Start interview/ }), 'Key not remembered after reload').toBeEnabled();
     // Forget my key

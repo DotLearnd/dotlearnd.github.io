@@ -1,6 +1,6 @@
 'use client';
 // Videos (a light player that loads YouTube only when pressed), free courses and the blogs
-// and docs a course links to, plus LearnD's own channels once their links are filled in.
+// and docs a course links to, plus Korkai's own channels once their links are filled in.
 import Link from 'next/link';
 import { useState } from 'react';
 import { MODULES, moduleInfo } from '@/lib/catalog';
@@ -105,8 +105,8 @@ export function CreatorStrip() {
   return (
     <div className="card creator-strip">
       <div style={{ flex: 1, minWidth: 200 }}>
-        <div className="label">From {CREATOR.name || 'LearnD'}</div>
-        <span className="small muted">Short lessons and interview tips from the people behind LearnD.</span>
+        <div className="label">From {CREATOR.name || 'Korkai'}</div>
+        <span className="small muted">Short lessons and interview tips from the people behind Korkai.</span>
       </div>
       <div className="row" style={{ gap: 8, flexWrap: 'wrap' }}>
         {/^https:\/\//.test(CREATOR.youtube) && <a className="btn sm" href={CREATOR.youtube} target="_blank" rel="noopener noreferrer">YouTube <IExternal width={12} /></a>}

@@ -246,10 +246,10 @@ export function AdminPanel() {
     history.replaceState(null, '', `?tab=${t}`);
   };
 
-  if (!communityEnabled) return <div className="page"><h1>Admin</h1><div className="empty">The admin panel works once LearnD is connected to Supabase. See the README for setup.</div></div>;
+  if (!communityEnabled) return <div className="page"><h1>Admin</h1><div className="empty">The admin panel works once Korkai is connected to Supabase. See the README for setup.</div></div>;
   if (!ready || (user && me.loading)) return <div className="page"><div className="skeleton" style={{ height: 300 }} /></div>;
   if (!user) return <div className="page"><h1>Admin</h1><div className="empty"><Link href="/signin/">Sign in</Link> with an admin account.</div></div>;
-  if (!me.admin) return <div className="page"><h1>Admin</h1><div className="empty">Not allowed. This page is for LearnD admins.</div></div>;
+  if (!me.admin) return <div className="page"><h1>Admin</h1><div className="empty">Not allowed. This page is for Korkai admins.</div></div>;
 
   return (
     <div className="page">

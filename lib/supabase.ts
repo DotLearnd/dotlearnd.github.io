@@ -1,6 +1,6 @@
 'use client';
-// Supabase gives LearnD sign-in (Google, GitHub, email) and a Postgres database.
-// Without the two environment variables, LearnD runs in local mode: progress
+// Supabase gives Korkai sign-in (Google, GitHub, email) and a Postgres database.
+// Without the two environment variables, Korkai runs in local mode: progress
 // stays in this browser and the sign-in, leaderboard and public profiles are hidden.
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import type { State } from './progress';

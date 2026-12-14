@@ -1,5 +1,5 @@
 // Checks whether each AI provider in lib/ai-providers.ts answers calls made from a web page.
-// Sends the same CORS preflight (OPTIONS) a browser would send from LearnD's live address,
+// Sends the same CORS preflight (OPTIONS) a browser would send from Korkai's live address,
 // with no key, and prints one line per provider:
 //   CORS <id> status=<n> allow-origin=<…> allow-headers=<…> verdict=ok|blocked
 // Usage: node scripts/probe-cors.mjs [origin]

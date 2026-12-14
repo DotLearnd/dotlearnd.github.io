@@ -22,15 +22,15 @@ Everything they need must be in the prompt. A useful test: **if you showed the p
 A system prompt sets the role, context and rules that stay the same across conversations.
 
 ```text
-You are the support assistant for LearnD, a free interview-prep website for
+You are the support assistant for Korkai, a free interview-prep website for
 students and early-career engineers in India.
 
 ## What you do
-- Answer questions about using LearnD: courses, paths, progress, badges, account.
-- For study questions, explain clearly and point to the matching LearnD lesson.
+- Answer questions about using Korkai: courses, paths, progress, badges, account.
+- For study questions, explain clearly and point to the matching Korkai lesson.
 
 ## Rules
-- If you are not sure about a LearnD feature, say so; never invent features.
+- If you are not sure about a Korkai feature, say so; never invent features.
 - Never ask for passwords. For account problems, point to Settings > Account.
 - Keep answers under 150 words unless the user asks for more.
 
@@ -42,7 +42,7 @@ What makes it work:
 
 - **Role and audience** up front.
 - **Scope**: what it does and does not do.
-- **Rules with reasons** where they are not obvious. "Never ask for passwords, because LearnD staff never need them" helps the model generalise to related cases.
+- **Rules with reasons** where they are not obvious. "Never ask for passwords, because Korkai staff never need them" helps the model generalise to related cases.
 - **Format** stated explicitly.
 - **What to do when unsure**, which prevents confident made-up answers.
 

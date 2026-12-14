@@ -68,7 +68,7 @@ function WizardInner() {
 
         {stage === 0 && (
           <div className="wizard-pane" key="0">
-            <h1>Welcome to LearnD</h1>
+            <h1>Welcome to Korkai</h1>
             <p className="muted">A few quick questions and you&apos;ll have a plan built around you. Everything is saved in this browser, and you can sign in later to keep it on all your devices.</p>
             <label className="field"><span>What should I call you?</span>
               <input type="text" value={name} onChange={e => setName(e.target.value)} placeholder="Your first name" autoFocus maxLength={40} />

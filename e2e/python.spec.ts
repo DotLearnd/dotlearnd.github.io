@@ -127,7 +127,7 @@ test.describe('Python', () => {
   });
 
   test('PY-08 "Try it in Python" opens an article\'s code in the playground', async ({ page }) => {
-    await seed(page, null, { 'learnd:lang': 'python' });
+    await seed(page, null, { 'korkai:lang': 'python' });
     await go(page, '/learn/dsa/two-pointers/');
     await page.getByRole('button', { name: 'Try it in Python' }).first().click();
     await expect(page).toHaveURL(at('/code/playground/'));

@@ -52,7 +52,7 @@ export function Leaderboard() {
       <p className="muted">One global ranking by points. Only public profiles appear.</p>
       <MyCard rank={rank} />
       {!cloudEnabled ? (
-        <div className="empty">The leaderboard goes live once LearnD is connected to its database. Your points ({points}) are counted already.</div>
+        <div className="empty">The leaderboard goes live once Korkai is connected to its database. Your points ({points}) are counted already.</div>
       ) : err ? (
         <div className="empty">I couldn&apos;t load the leaderboard just now. Check your connection and try again.</div>
       ) : rows === null ? (

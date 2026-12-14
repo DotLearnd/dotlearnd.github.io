@@ -205,7 +205,7 @@ export function badges(s: State, today = dayKey()): Badge[] {
     list.push({ id, name, desc, icon });
     earned[id] = ok;
   };
-  add('first-step', 'First step', 'Finish anything on LearnD', '✦', Object.keys(s.done).length > 0);
+  add('first-step', 'First step', 'Finish anything on Korkai', '✦', Object.keys(s.done).length > 0);
   add('placed', 'Placed', 'Take the placement quiz', '◎', !!s.done['placement']);
   add('reader-5', 'Reader', 'Read 5 articles', '❏', c.articles >= 5);
   add('reader-all', 'Bookworm', `Read all ${ARTICLES.length} DSA articles`, '❐', c.dsaArticles >= ARTICLES.length);

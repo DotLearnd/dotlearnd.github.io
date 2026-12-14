@@ -1,4 +1,4 @@
-// Small line icons drawn for LearnD (stroke uses currentColor).
+// Small line icons drawn for Korkai (stroke uses currentColor).
 import type { SVGProps } from 'react';
 
 const base = (p: SVGProps<SVGSVGElement>) => ({ viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 1.8, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const, ...p });
@@ -45,7 +45,7 @@ export const ITerminal = (p: SVGProps<SVGSVGElement>) => <svg {...base(p)}><rect
 export const IPrinter = (p: SVGProps<SVGSVGElement>) => <svg {...base(p)}><path d="M6 9V3h12v6M6 18H4a1.5 1.5 0 0 1-1.5-1.5v-6A1.5 1.5 0 0 1 4 9h16a1.5 1.5 0 0 1 1.5 1.5v6A1.5 1.5 0 0 1 20 18h-2" /><path d="M6 14h12v7H6z" /></svg>;
 
 export function Logo({ size = 30 }: { size?: number }) {
-  // LearnD's mark: steps going up, one at a time, ending in a dot.
+  // Korkai's mark: steps going up, one at a time, ending in a dot.
   return (
     <svg width={size} height={size} viewBox="0 0 40 40" aria-hidden="true" className="logo">
       <rect width="40" height="40" rx="10" fill="#0f766e" />

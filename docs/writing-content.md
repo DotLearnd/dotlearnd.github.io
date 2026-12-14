@@ -1,4 +1,4 @@
-# Writing LearnD content
+# Writing Korkai content
 
 Every subject (module) lives in `content/modules/<module-id>/`. Company guides live in
 `content/companies/<company-id>.md`. Run `npx tsx scripts/check-modules.ts <module-id>`
@@ -43,7 +43,7 @@ Opening paragraph (no heading). Say what the reader will be able to do afterward
 …
 ```
 
-- `level` is `beginner`, `intermediate` or `advanced`. LearnD uses it with the reader's
+- `level` is `beginner`, `intermediate` or `advanced`. Korkai uses it with the reader's
   placement level to decide where they start.
 - `minutes` is an honest reading time (about 200 words a minute, plus time for code).
 - Use `##` and `###` headings only. Never `#`: the title is shown for you.
@@ -63,7 +63,7 @@ Opening paragraph (no heading). Say what the reader will be able to do afterward
 
 - When code is language-neutral (an algorithm, a class design), write it in four
   consecutive fenced blocks in this exact order: `python`, `cpp`, `java`, `javascript`,
-  with nothing but blank lines between them. LearnD shows them as tabs.
+  with nothing but blank lines between them. Korkai shows them as tabs.
 - For anything else use a single fenced block with its own language: `sql`, `bash`,
   `yaml`, `json`, `http`, `typescript`, `kotlin`, `swift`, `go`, `dockerfile`, `text`.
 - Keep examples short and runnable.

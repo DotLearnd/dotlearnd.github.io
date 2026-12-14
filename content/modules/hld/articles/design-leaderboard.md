@@ -4,7 +4,7 @@ summary: A walkthrough of a game or contest leaderboard - why SQL ranking querie
 level: intermediate
 minutes: 12
 ---
-Games, coding contests and learning apps (LearnD included) show leaderboards: the top 10 players, and "you are ranked 48,213th". Scores change constantly and everyone wants their rank right now. A simple database query works for a thousand users and falls over for ten million. After this lesson you will be able to design a leaderboard that answers top-k and rank queries in milliseconds, handles ties and time windows, and scales.
+Games, coding contests and learning apps (Korkai included) show leaderboards: the top 10 players, and "you are ranked 48,213th". Scores change constantly and everyone wants their rank right now. A simple database query works for a thousand users and falls over for ten million. After this lesson you will be able to design a leaderboard that answers top-k and rank queries in milliseconds, handles ties and time windows, and scales.
 
 ## Step 1: Requirements
 

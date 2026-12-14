@@ -12,7 +12,7 @@ HTTP is a **request and response** protocol. The client sends a request; the ser
 
 ```http
 GET /courses/networks?level=beginner HTTP/1.1
-Host: learnd.example
+Host: korkai.example
 User-Agent: curl/8.5.0
 Accept: application/json
 Cookie: session=7f3a9c
@@ -163,15 +163,15 @@ Points interviewers look for:
 
 ## Certificates and the chain of trust
 
-A certificate (X.509) binds a public key to names. It contains the **subject** and the list of names it covers (Subject Alternative Names, such as `learnd.example` and `*.learnd.example`), the **issuer**, a **validity period**, the **public key** and the issuer's **signature** over all of it.
+A certificate (X.509) binds a public key to names. It contains the **subject** and the list of names it covers (Subject Alternative Names, such as `korkai.example` and `*.korkai.example`), the **issuer**, a **validity period**, the **public key** and the issuer's **signature** over all of it.
 
 Nobody can check a stranger's signature without trusting someone first. Your operating system and browser ship a **trust store** of root certificate authority (CA) certificates. Servers send their own certificate plus **intermediate** certificates; the client builds a chain up to a root it trusts.
 
 ```flow
 title: Certificate chain validation
 Root CA (in trust store) -> Intermediate CA: signs
-Intermediate CA -> learnd.example certificate: signs
-learnd.example certificate -> Browser: presented in the handshake
+Intermediate CA -> korkai.example certificate: signs
+korkai.example certificate -> Browser: presented in the handshake
 note: The browser checks each signature up to a trusted root, the dates, and that the hostname matches a SAN entry.
 ```
 

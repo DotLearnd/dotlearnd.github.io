@@ -1,4 +1,4 @@
-// Shared helpers for the LearnD end-to-end suite.
+// Shared helpers for the Korkai end-to-end suite.
 //
 // - `test` / `expect`: Playwright's, plus a fixture that fails a test when the page throws an
 //   uncaught error (React hydration errors are reported separately, see `failOnHydration`).
@@ -22,7 +22,7 @@ function withSlash(u: string) {
   return u.endsWith('/') ? u : `${u}/`;
 }
 
-/** Path part of the base URL without the trailing slash: "" for a root site, "/learnd" for a sub-folder. */
+/** Path part of the base URL without the trailing slash: "" for a root site, "/korkai" for a sub-folder. */
 export const BASE_PATH = new URL(BASE_URL).pathname.replace(/\/$/, '');
 
 /** Opens an in-app path such as "/learn/dsa/" (relative to the base URL). */
@@ -55,7 +55,7 @@ export interface TestUser {
 export function testUser(key: 'a' | 'b'): TestUser {
   const password = process.env[`E2E_PASSWORD_${key.toUpperCase()}`];
   if (!password) throw new Error('E2E passwords are missing: global-setup did not run (start the suite with `npm run e2e`).');
-  return { key, email: `learnd-e2e-${runId()}-${key}@example.com`, password };
+  return { key, email: `korkai-e2e-${runId()}-${key}@example.com`, password };
 }
 
 export function created(what: string) {
@@ -67,7 +67,7 @@ export function leftover(what: string) {
 
 // ---------- page error fixture ----------
 
-/** Noise that is not LearnD's fault. */
+/** Noise that is not Korkai's fault. */
 const IGNORED_ERRORS: RegExp[] = [
   /ResizeObserver loop/i,
   /AbortError/i,
@@ -129,7 +129,7 @@ export const test = base.extend<Fixtures>({
 
 // ---------- learner state in localStorage ----------
 
-export const STATE_KEY = 'learnd:v1';
+export const STATE_KEY = 'korkai:v1';
 
 /** Local calendar day (YYYY-MM-DD), `offset` days from today. The browser runs in the same time zone. */
 export function day(offset = 0): string {
@@ -187,16 +187,16 @@ export function onboardedState(profile: SeedProfile = {}, done: Record<string, {
 export async function seed(target: Page | BrowserContext, state: object | null, extra: Record<string, string> = {}) {
   await target.addInitScript(([s, more]) => {
     try {
-      if (window.top !== window || sessionStorage.getItem('learnd-e2e-seeded')) return;
-      if (s) localStorage.setItem('learnd:v1', s);
+      if (window.top !== window || sessionStorage.getItem('korkai-e2e-seeded')) return;
+      if (s) localStorage.setItem('korkai:v1', s);
       for (const [k, v] of Object.entries(more)) localStorage.setItem(k, v);
-      sessionStorage.setItem('learnd-e2e-seeded', '1');
+      sessionStorage.setItem('korkai-e2e-seeded', '1');
     } catch { /* about:blank has no storage */ }
   }, [state ? JSON.stringify(state) : '', extra] as const);
 }
 
 export async function readState(page: Page): Promise<any> {
-  return page.evaluate(() => JSON.parse(localStorage.getItem('learnd:v1') || 'null'));
+  return page.evaluate(() => JSON.parse(localStorage.getItem('korkai:v1') || 'null'));
 }
 
 /** Sets an <input type=range> the way a learner dragging it would (React listens to "input"). */
@@ -322,7 +322,7 @@ export async function cloudProgressKeys(u: SignedIn): Promise<string[]> {
 
 // ---------- UI flows used by several specs ----------
 
-/** Signs in through the LearnD sign-in page and waits for the signed-in message. */
+/** Signs in through the Korkai sign-in page and waits for the signed-in message. */
 export async function uiSignIn(page: Page, user: TestUser) {
   await go(page, '/signin/');
   await page.getByRole('button', { name: 'Sign in', exact: true }).first().click();

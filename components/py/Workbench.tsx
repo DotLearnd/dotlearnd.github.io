@@ -10,7 +10,7 @@ import { cleanTraceback, summarizeTests, type RunMode, type RunResult, type Test
 import { pyRunner, RUN_LIMIT_MS, type Phase, type Outcome } from '@/lib/py-client';
 import { pyKey, pyPoints, type PyExercise } from '@/lib/py-exercises';
 
-export const HANDOFF_KEY = 'learnd:py-handoff';
+export const HANDOFF_KEY = 'korkai:py-handoff';
 
 type Tab = 'output' | 'vars' | 'debug' | 'tests';
 

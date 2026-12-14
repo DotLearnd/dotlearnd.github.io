@@ -8,5 +8,5 @@ export default async function globalSetup() {
   // 24 random characters plus a fixed tail so every password rule (digit, symbol, case) is met.
   process.env.E2E_PASSWORD_A ||= `${randomBytes(18).toString('base64url')}aA1!`;
   process.env.E2E_PASSWORD_B ||= `${randomBytes(18).toString('base64url')}bB2!`;
-  console.log(`E2E run id: ${process.env.E2E_RUN_ID} (test accounts learnd-e2e-${process.env.E2E_RUN_ID}-a/b@example.com)`);
+  console.log(`E2E run id: ${process.env.E2E_RUN_ID} (test accounts korkai-e2e-${process.env.E2E_RUN_ID}-a/b@example.com)`);
 }

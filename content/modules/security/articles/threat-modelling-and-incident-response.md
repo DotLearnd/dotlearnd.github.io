@@ -154,9 +154,9 @@ Sooner or later someone outside your team will find a vulnerability. Make it eas
 - For widely used software, fixed vulnerabilities get a **CVE** identifier, and severity is commonly expressed with a **CVSS** score. A **bug bounty** programme adds rewards and a platform for managing reports.
 
 ```text
-Contact: mailto:security@learnd.example
+Contact: mailto:security@korkai.example
 Expires: 2027-12-31T23:59:59Z
-Policy: https://learnd.example/security/disclosure
+Policy: https://korkai.example/security/disclosure
 Preferred-Languages: en, hi
 ```
 

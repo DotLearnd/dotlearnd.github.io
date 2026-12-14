@@ -14,7 +14,7 @@ DNS (Domain Name System) replaces the single file with a **distributed, hierarch
 
 ## The hierarchy
 
-Read a name from right to left. `www.learnd.example.in.` really ends with a dot, the **root**.
+Read a name from right to left. `www.korkai.example.in.` really ends with a dot, the **root**.
 
 ```flow
 title: The DNS hierarchy for www.shop.example.in

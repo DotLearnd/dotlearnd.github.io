@@ -216,7 +216,7 @@ export const TEMPLATES: Template[] = [
       extrasTitle: 'Training and certificates',
       extras: [
         { label: '', items: 'Full stack web development course, 6 months, 30+ graded assignments (2024)' },
-        { label: '', items: 'LearnD: DSA path and DBMS module completed' },
+        { label: '', items: 'Korkai: DSA path and DBMS module completed' },
       ],
       order: ['summary', 'skills', 'projects', 'experience', 'education', 'extras'],
     },

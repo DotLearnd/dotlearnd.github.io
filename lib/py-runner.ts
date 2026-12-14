@@ -7,7 +7,7 @@
 //   3. The driver compiles the learner's code as "main.py" (so line numbers match the editor),
 //      runs it with input() fed from the Input box, captures print output, and (by mode)
 //      records a line-by-line trace or runs test cases. It never raises: errors come back as
-//      a traceback string inside a JSON result stored in the Python global `__learnd_result`.
+//      a traceback string inside a JSON result stored in the Python global `__korkai_result`.
 //   4. parseResult() reads that JSON and cleanTraceback() turns a traceback into a short,
 //      friendly message with the learner's line number and a one-line hint.
 
@@ -44,8 +44,8 @@ export function pyStr(s: string): string {
 const DRIVER = String.raw`
 import sys, json, traceback, builtins, io, copy, reprlib, types, time, inspect, linecache
 
-def __learnd_run(SRC, MODE, STDIN, CASES_JSON, FN, COMPARE, TRACE_LIMIT, OUT_LIMIT):
-    emit = globals().get('__learnd_emit')
+def __korkai_run(SRC, MODE, STDIN, CASES_JSON, FN, COMPARE, TRACE_LIMIT, OUT_LIMIT):
+    emit = globals().get('__korkai_emit')
     # Lets tracebacks show the learner's source lines (mtime None: linecache never drops it).
     linecache.cache['${USER_FILE}'] = (len(SRC), None, SRC.splitlines(True), '${USER_FILE}')
     CASES = json.loads(CASES_JSON)
@@ -273,7 +273,7 @@ def __learnd_run(SRC, MODE, STDIN, CASES_JSON, FN, COMPARE, TRACE_LIMIT, OUT_LIM
 
 /**
  * The Python source the worker runs. It defines the driver, calls it with the learner's code
- * and stores the JSON result in the global `__learnd_result`.
+ * and stores the JSON result in the global `__korkai_result`.
  */
 export function buildProgram(code: string, opts: ProgramOptions): string {
   const cases = opts.mode === 'test' ? opts.cases || [] : [];
@@ -287,7 +287,7 @@ export function buildProgram(code: string, opts: ProgramOptions): string {
     String(Math.max(1, Math.floor(opts.traceLimit ?? TRACE_LIMIT))),
     String(OUTPUT_LIMIT),
   ];
-  return `${DRIVER}\n__learnd_result = __learnd_run(${args.join(', ')})\n`;
+  return `${DRIVER}\n__korkai_result = __korkai_run(${args.join(', ')})\n`;
 }
 
 // ---------- results ----------

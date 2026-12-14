@@ -59,7 +59,7 @@ export function AiSettings({ ai, compact = false }: { ai: ReturnType<typeof useA
       </div>
       <p className="callout plain small" style={{ margin: 0 }}>
         <IShield width={14} height={14} aria-hidden="true" /> Your key is saved only in this browser (local storage) and is sent only to the provider you choose below, straight from your device.
-        It never goes to LearnD or our database. Anyone who uses this browser profile could read it, so use <b>Forget my key</b> on a shared computer.
+        It never goes to Korkai or our database. Anyone who uses this browser profile could read it, so use <b>Forget my key</b> on a shared computer.
         Calls are billed by your provider to your account.
       </p>
 
@@ -86,7 +86,7 @@ export function AiSettings({ ai, compact = false }: { ai: ReturnType<typeof useA
 
       {p.browser === 'blocked' ? (
         <p className="callout small" role="alert" style={{ margin: 0 }}>
-          <b>{p.label} will not work in LearnD yet.</b> Its servers refuse calls made from a web page (they send no CORS permission), and LearnD never
+          <b>{p.label} will not work in Korkai yet.</b> Its servers refuse calls made from a web page (they send no CORS permission), and Korkai never
           passes your key through a server of its own. You can still save a key here, and it will work once {p.label} allows browser calls.
           Until then, pick another provider.
         </p>
@@ -100,7 +100,7 @@ export function AiSettings({ ai, compact = false }: { ai: ReturnType<typeof useA
             <span>Base URL</span>
             <input type="url" inputMode="url" placeholder="https://api.example.com/v1" value={config.baseUrl}
               onChange={e => set({ baseUrl: e.target.value })} spellCheck={false} autoCapitalize="off" />
-            <span className="hint">LearnD calls <code>/chat/completions</code> under it.</span>
+            <span className="hint">Korkai calls <code>/chat/completions</code> under it.</span>
           </label>
         ) : null}
 

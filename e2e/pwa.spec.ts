@@ -11,7 +11,7 @@ test.describe('PWA and offline', () => {
     const res = await request.get(manifestUrl);
     expect(res.status(), `Manifest ${manifestUrl} did not load`).toBe(200);
     const m = await res.json();
-    expect(m).toMatchObject({ name: expect.stringContaining('LearnD'), short_name: 'LearnD', display: 'standalone' });
+    expect(m).toMatchObject({ name: expect.stringContaining('Korkai'), short_name: 'Korkai', display: 'standalone' });
     expect(m.icons?.length, 'Manifest lists no icons').toBeGreaterThan(0);
     expect(m.icons.some((i: any) => i.sizes === '512x512'), 'A 512x512 icon is needed to install the app').toBe(true);
     for (const icon of m.icons) {

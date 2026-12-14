@@ -6,7 +6,7 @@ import { allModuleArticles, COMPANY_GUIDES } from '@/lib/modules';
 import { moduleInfo, COMPANY_GROUPS } from '@/lib/catalog';
 import { SearchView, type SearchEntry } from '@/components/SearchView';
 
-export const metadata: Metadata = { title: 'Search', description: 'Search every LearnD article and company guide.' };
+export const metadata: Metadata = { title: 'Search', description: 'Search every Korkai article and company guide.' };
 
 // Company guides link to their pages only once those pages exist (they are built separately).
 const companyPages = fs.existsSync(path.join(process.cwd(), 'app/companies/[id]'));

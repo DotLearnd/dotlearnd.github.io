@@ -1,10 +1,12 @@
-// LearnD service worker: makes the app installable and readable offline.
+// Korkai service worker: makes the app installable and readable offline.
 // - Built files (_next/static) never change, so they are served from the cache first.
 // - Pages are fetched fresh when online and kept for offline reading.
 // - "Save for offline" on the DSA page asks this worker to store every article.
 // - Streak reminders and the weekly summary arrive as push messages (see supabase/functions/reminders).
+// The cache keeps its name from before the LearnD -> Korkai rename, so articles saved for
+// offline reading survive the update.
 const VERSION = 'learnd-v3';
-const SCOPE = new URL(self.registration.scope).pathname; // "/" or "/learnd/"
+const SCOPE = new URL(self.registration.scope).pathname; // "/" or "/korkai/"
 const SHELL = ['', 'learn/', 'learn/dsa/', 'practice/', 'planner/', 'progress/', 'settings/', 'start/', 'companies/', 'resume/', 'offline.html', 'manifest.webmanifest', 'icons/icon-192.png'].map(p => SCOPE + p);
 
 self.addEventListener('install', event => {
@@ -98,13 +100,13 @@ self.addEventListener('push', event => {
   } catch {
     data = { body: event.data ? event.data.text() : '' };
   }
-  const title = String(data.title || 'LearnD').slice(0, 80);
+  const title = String(data.title || 'Korkai').slice(0, 80);
   event.waitUntil(
     self.registration.showNotification(title, {
       body: String(data.body || 'Time for a little practice.').slice(0, 240),
       icon: SCOPE + 'icons/icon-192.png',
       badge: SCOPE + 'icons/icon-192.png',
-      tag: data.tag || 'learnd-reminder',
+      tag: data.tag || 'korkai-reminder',
       renotify: false,
       data: { url: inApp(data.url) },
     }),

@@ -1,4 +1,4 @@
--- LearnD database. Paste this whole file into Supabase > SQL Editor > New query, then Run.
+-- Korkai database. Paste this whole file into Supabase > SQL Editor > New query, then Run.
 -- It is safe to run again: it only creates what is missing.
 
 create table if not exists public.profiles (
@@ -295,13 +295,13 @@ create policy "experiences delete own or admin" on public.experiences for delete
   using (auth.uid() = user_id or public.is_admin());
 
 -- What everyone sees: visible posts with the author's public name. Authors with a private
--- profile show as "A LearnD learner". `mine` tells the app which posts the reader may edit.
+-- profile show as "A Korkai learner". `mine` tells the app which posts the reader may edit.
 -- These views run with the owner's rights (like public_profiles), and filter hidden posts themselves.
 drop view if exists public.comments_public;
 create view public.comments_public as
   select c.id, c.target, c.body, c.created_at, c.edited_at,
          pp.handle as author_handle,
-         coalesce(pp.display_name, pp.handle, 'A LearnD learner') as author_name,
+         coalesce(pp.display_name, pp.handle, 'A Korkai learner') as author_name,
          coalesce(c.user_id = auth.uid(), false) as mine
   from public.comments c
   left join public.public_profiles pp on pp.id = c.user_id
@@ -312,7 +312,7 @@ drop view if exists public.experiences_public;
 create view public.experiences_public as
   select e.id, e.company, e.role, e.year, e.location, e.result, e.difficulty, e.rounds, e.body, e.created_at, e.edited_at,
          pp.handle as author_handle,
-         coalesce(pp.display_name, pp.handle, 'A LearnD learner') as author_name,
+         coalesce(pp.display_name, pp.handle, 'A Korkai learner') as author_name,
          coalesce(e.user_id = auth.uid(), false) as mine
   from public.experiences e
   left join public.public_profiles pp on pp.id = e.user_id
@@ -624,7 +624,7 @@ grant execute on function public.delete_my_account() to authenticated;
 
 -- ---------- table grants (2026-12-11) ----------
 -- Table access for the website's roles. Newer Supabase projects no longer give anon and
--- authenticated access to new tables by default, so LearnD grants exactly what it needs.
+-- authenticated access to new tables by default, so Korkai grants exactly what it needs.
 -- Row level security policies still decide which rows each person can see or change.
 grant usage on schema public to anon, authenticated, service_role;
 

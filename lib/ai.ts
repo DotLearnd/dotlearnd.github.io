@@ -1,8 +1,8 @@
 'use client';
 // Bring-your-own-key AI for the mock interview and resume review.
 // The key is kept only in this browser's localStorage and is sent only to the provider the
-// learner picked (see lib/ai-providers.ts). It never goes to Supabase or to LearnD.
-// Every provider is called straight from the browser with streaming; there is no LearnD proxy.
+// learner picked (see lib/ai-providers.ts). It never goes to Supabase or to Korkai.
+// Every provider is called straight from the browser with streaming; there is no Korkai proxy.
 
 import { PROVIDERS, PROVIDER_IDS, chatUrl, providerInfo, type ProviderId, type ProviderInfo } from './ai-providers';
 
@@ -32,7 +32,7 @@ export interface ChatMessage {
   content: string;
 }
 
-const STORE = 'learnd:ai';
+const STORE = 'korkai:ai';
 
 export const ANTHROPIC_MODELS = providerInfo('anthropic')!.models;
 export const DEFAULT_ANTHROPIC_MODEL = providerInfo('anthropic')!.defaultModel;
@@ -231,7 +231,7 @@ async function httpError(res: Response, provider: string): Promise<AiError> {
 function networkError(e: unknown, p: ProviderInfo): never {
   if ((e as Error)?.name === 'AbortError') throw e;
   if (p.browser === 'blocked') {
-    throw new AiError(`${p.label} refuses calls made from a web page (its servers send no CORS permission), so it cannot work in LearnD yet. Your key was not sent anywhere else. Choose another provider.`);
+    throw new AiError(`${p.label} refuses calls made from a web page (its servers send no CORS permission), so it cannot work in Korkai yet. Your key was not sent anywhere else. Choose another provider.`);
   }
   throw new AiError(`Could not reach ${p.label}. Check your connection. Some providers do not allow calls straight from a browser; if this keeps happening, try another provider.`);
 }
@@ -294,7 +294,7 @@ function extraHeaderValues(p: ProviderInfo): Record<string, string> {
   for (const name of p.extraHeaders ?? []) {
     // OpenRouter's optional app attribution, shown on its rankings page.
     if (name === 'http-referer') h['HTTP-Referer'] = typeof location !== 'undefined' ? location.origin : 'https://dotlearnd.github.io';
-    if (name === 'x-title') h['X-Title'] = 'LearnD';
+    if (name === 'x-title') h['X-Title'] = 'Korkai';
   }
   return h;
 }

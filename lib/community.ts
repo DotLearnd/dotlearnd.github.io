@@ -10,7 +10,7 @@ export const communityEnabled = cloudEnabled;
 
 function sb() {
   const c = supabase();
-  if (!c) throw new Error('This needs LearnD to be connected to its database, which this copy is not.');
+  if (!c) throw new Error('This needs Korkai to be connected to its database, which this copy is not.');
   return c;
 }
 

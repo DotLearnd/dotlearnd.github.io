@@ -23,7 +23,7 @@ export function ExtraReader() {
     getContent(id).then(r => setItem(r && r.published ? r : 'missing')).catch(e => setErr(friendlyError(e)));
   }, [id]);
 
-  if (!communityEnabled) return <div className="page narrow"><div className="empty">This article lives in LearnD&apos;s database, and this copy runs in local mode. <Link href="/learn/">Back to Learn</Link></div></div>;
+  if (!communityEnabled) return <div className="page narrow"><div className="empty">This article lives in Korkai&apos;s database, and this copy runs in local mode. <Link href="/learn/">Back to Learn</Link></div></div>;
   if (!id) return <div className="page narrow"><div className="empty">No article chosen. <Link href="/learn/">Back to Learn</Link></div></div>;
   if (err) return <div className="page narrow"><div className="empty">{err}</div></div>;
   if (item === null) return <div className="page narrow"><div className="skeleton" style={{ height: 300 }} /></div>;

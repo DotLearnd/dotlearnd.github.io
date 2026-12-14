@@ -63,7 +63,7 @@ POSIX message queues (`mq_open`, `mq_send`, `mq_receive`) keep **discrete messag
 POSIX shared memory (`shm_open` plus `mmap`) creates a region that several processes map:
 
 ```c
-int fd = shm_open("/learnd_counter", O_CREAT | O_RDWR, 0600);
+int fd = shm_open("/korkai_counter", O_CREAT | O_RDWR, 0600);
 ftruncate(fd, sizeof(long));
 long *counter = mmap(NULL, sizeof(long), PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
 /* another process doing the same shm_open and mmap sees the same long */

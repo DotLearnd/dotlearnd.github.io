@@ -145,7 +145,7 @@ startActivity(intent)
 // Implicit: let the user pick an app to share text
 val share = Intent(Intent.ACTION_SEND).apply {
     type = "text/plain"
-    putExtra(Intent.EXTRA_TEXT, "Check out LearnD")
+    putExtra(Intent.EXTRA_TEXT, "Check out Korkai")
 }
 startActivity(Intent.createChooser(share, "Share via"))
 ```

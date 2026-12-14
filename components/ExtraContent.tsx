@@ -9,7 +9,7 @@ export const extraKey = (it: Pick<ContentItem, 'module_id' | 'slug'>) => `x/${it
 
 /** Articles and quiz sets that admins published for a subject from the admin panel.
  *  Shows nothing in local mode or when there are none. */
-export function ExtraContent({ moduleId, title = 'More from the LearnD team' }: { moduleId: string; title?: string }) {
+export function ExtraContent({ moduleId, title = 'More from the Korkai team' }: { moduleId: string; title?: string }) {
   const { isDone } = useStore();
   const [items, setItems] = useState<ContentItem[]>([]);
   useEffect(() => {

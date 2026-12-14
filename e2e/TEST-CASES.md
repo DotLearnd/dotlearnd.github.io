@@ -1,4 +1,4 @@
-# LearnD end-to-end test cases
+# Korkai end-to-end test cases
 
 Every user flow from the landing page to sign-in, learning, planning, community and admin.
 "Auto" says whether a Playwright test in `e2e/` covers the case; the spec file is in brackets.
@@ -8,7 +8,7 @@ How to run: `npm run e2e` (needs Playwright browsers: `npx playwright install --
 Target site: `E2E_BASE_URL` (default `https://dotlearnd.github.io`). Results: `e2e-results/results.json`.
 
 Account tests (AUTH-01..04, 07, 09, ACC-*, COM-*, REP-*, EXP-*) make two throwaway accounts,
-`learnd-e2e-<run id>-a@example.com` and `-b@example.com`, with a random password made at run time.
+`korkai-e2e-<run id>-a@example.com` and `-b@example.com`, with a random password made at run time.
 They are **skipped** when Supabase would send a confirmation email (Confirm email is on) or when the
 database tables do not exist yet. Everything they create is deleted at the end (posts first, then
 `delete_my_account`); the log prints `E2E-CREATED:` for each thing made and `E2E-LEFTOVER:` for anything
@@ -146,7 +146,7 @@ These load Pyodide (about 10 MB) from cdn.jsdelivr.net on the first run, so they
 | SET-03 | Handle validation | Type "ab", then a valid name | "Use at least 3 letters or numbers." then "Saved." | yes (plan) |
 | SET-04 | Theme in Settings | Pick Light, reload | Kept | yes (plan) |
 | SET-05 | Reminders (visitor) | Open Settings signed out | Reminders section asks to sign in | yes (plan) |
-| SET-06 | Export / import / reset | Download, Delete all progress, Import, import a bad file | Valid export; "Progress cleared"; "Progress imported" brings it back; "That file is not a LearnD export" | yes (plan) |
+| SET-06 | Export / import / reset | Download, Delete all progress, Import, import a bad file | Valid export; "Progress cleared"; "Progress imported" brings it back; "That file is not a Korkai export" | yes (plan) |
 | ACC-01 | Handle uniqueness | As A, save B's handle, then a free one | "That name is taken. Try another."; free one "Saved." and stored in the account | yes (account) |
 | ACC-02 | Name sync | Rename in Settings | Profile row updated | yes (account) |
 | ACC-03 | Reminders (signed in) | Open Settings; press Turn on if offered | Rows for phone, email, weekly, hour; notification status explained (headless browser refuses permission gracefully); time zone saved | yes (account) |
@@ -205,6 +205,6 @@ These load Pyodide (about 10 MB) from cdn.jsdelivr.net on the first run, so they
 
 97 passed, 2 failed, 19 skipped, against https://dotlearnd.github.io/.
 
-- Failed: LRN-06 and COMP-03. The Supabase project has no LearnD tables yet, so comments and interview experiences cannot load.
+- Failed: LRN-06 and COMP-03. The Supabase project has no Korkai tables yet, so comments and interview experiences cannot load.
 - Skipped: every account and community test (AUTH, ACC, COM, REP, EXP). "Confirm email" is on, and the tests never send confirmation mail to real addresses. They also need the tables.
 - To unblock: run supabase/schema.sql in Supabase > SQL Editor (or relink the Supabase GitHub integration to this repo with "Deploy to production" on), and turn off Authentication > Sign In / Providers > Email > Confirm email while testing.

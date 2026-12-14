@@ -63,7 +63,7 @@ export function Comments({ target, title }: { target: string; title?: string }) 
     return (
       <section className="comments section" aria-label="Discussion">
         {heading}
-        <div className="empty small">Comments appear once LearnD is connected to its database. This copy runs in local mode, so everything you do stays in this browser.</div>
+        <div className="empty small">Comments appear once Korkai is connected to its database. This copy runs in local mode, so everything you do stays in this browser.</div>
       </section>
     );
   }

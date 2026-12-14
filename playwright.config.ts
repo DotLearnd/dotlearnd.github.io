@@ -1,4 +1,4 @@
-// End-to-end tests for LearnD. They run against the live site (E2E_BASE_URL, default
+// End-to-end tests for Korkai. They run against the live site (E2E_BASE_URL, default
 // https://dotlearnd.github.io) and its Supabase project. See e2e/TEST-CASES.md for every case.
 //   npm run e2e                      all projects
 //   npx playwright test --project=desktop e2e/learn.spec.ts

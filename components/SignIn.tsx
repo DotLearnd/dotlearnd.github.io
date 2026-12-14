@@ -83,7 +83,7 @@ export function SignIn() {
       <div className="card" style={{ maxWidth: 440, margin: '30px auto', padding: 28 }}>
         <div className="row" style={{ marginBottom: 14 }}><Logo size={36} /><h1 style={{ margin: 0 }}>{resetting ? 'New password' : mode === 'signup' ? 'Create account' : mode === 'forgot' ? 'Reset password' : 'Sign in'}</h1></div>
         {!cloudEnabled ? (
-          <div className="callout plain small">Accounts aren&apos;t switched on in this copy of LearnD yet. Your progress is saved in this browser, so nothing is lost, and it moves to your account the first time you sign in.</div>
+          <div className="callout plain small">Accounts aren&apos;t switched on in this copy of Korkai yet. Your progress is saved in this browser, so nothing is lost, and it moves to your account the first time you sign in.</div>
         ) : resetting && user ? (
           resetDone ? (
             <div className="callout">Your new password is saved. <Link href="/">Go home</Link></div>

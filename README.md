@@ -1,12 +1,14 @@
-# LearnD
+# Korkai
+
+Korkai (கொற்கை) is named after the ancient Pandya pearl port. It was called LearnD until December 2026.
 
 Free interview prep, built for people preparing on their own. Calm teal on deep slate, live tiles that move, no ads and no paywall.
 
 **Live at [dotlearnd.github.io](https://dotlearnd.github.io/)**
 
-[![LearnD in 30 seconds](docs/showcase.gif)](https://dotlearnd.github.io/media/learnd-showcase.mp4)
+[![Korkai in 30 seconds](docs/showcase.gif)](https://dotlearnd.github.io/media/learnd-showcase.mp4)
 
-The 32-second showcase video in full HD: [watch it](https://dotlearnd.github.io/media/learnd-showcase.mp4) or [open the file](public/media/learnd-showcase.mp4).
+The 32-second showcase video was made before the rename, so it still says LearnD. In full HD: [watch it](https://dotlearnd.github.io/media/learnd-showcase.mp4) or [open the file](public/media/learnd-showcase.mp4).
 
 | Home | Daily puzzles |
 | --- | --- |
@@ -14,7 +16,7 @@ The 32-second showcase video in full HD: [watch it](https://dotlearnd.github.io/
 | **Courses** | **DSA path** |
 | ![Courses](docs/courses.png) | ![DSA path](docs/dsa-path.png) |
 
-<p align="center"><img src="docs/phone.png" alt="LearnD on a phone" width="300"></p>
+<p align="center"><img src="docs/phone.png" alt="Korkai on a phone" width="300"></p>
 
 **What is in it**
 
@@ -32,7 +34,7 @@ The 32-second showcase video in full HD: [watch it](https://dotlearnd.github.io/
 
 ## What works without setup
 
-With no Supabase project and no keys at all ("local mode"), LearnD still runs fully in the browser:
+With no Supabase project and no keys at all ("local mode"), Korkai still runs fully in the browser:
 
 - every article, visualizer, quiz, the DSA path, subject modules, company guides, the planner and progress (saved in this browser);
 - the resume builder and its checklist;
@@ -103,7 +105,7 @@ supabase link --project-ref YOUR-PROJECT-REF      # the part before .supabase.co
 supabase secrets set CRON_SECRET=make-up-a-long-random-string \
   VAPID_PUBLIC_KEY=your-public-key VAPID_PRIVATE_KEY=your-private-key \
   VAPID_SUBJECT=mailto:you@example.com \
-  RESEND_API_KEY=your-resend-key REMINDER_FROM="LearnD <reminders@yourdomain.com>" \
+  RESEND_API_KEY=your-resend-key REMINDER_FROM="Korkai <reminders@yourdomain.com>" \
   SITE_URL=https://dotlearnd.github.io
 supabase functions deploy reminders --no-verify-jwt
 ```
@@ -129,8 +131,8 @@ For phone notifications, add the VAPID public key from step 7 as a repository va
 ## Free-tier notes (checked December 2026)
 
 - Supabase free: 50,000 monthly active users, 500 MB database, 5 GB egress, 2 active projects. A free project pauses after a week with no activity; opening the dashboard wakes it.
-- GitHub Pages: free for public repositories, with a soft limit of 100 GB of transfer a month and a 1 GB site size (LearnD is about 35 MB).
-- LearnD is a static site, so hosting costs nothing per visitor; only sign-in, sync, community features and reminders touch Supabase.
+- GitHub Pages: free for public repositories, with a soft limit of 100 GB of transfer a month and a 1 GB site size (Korkai is about 35 MB).
+- Korkai is a static site, so hosting costs nothing per visitor; only sign-in, sync, community features and reminders touch Supabase.
 - Supabase Edge Functions on the free plan include a monthly allowance of invocations far above the roughly 720 a month the hourly reminder job uses.
 - Resend's free tier has daily and monthly sending limits; check its pricing page before a big launch.
 
@@ -161,4 +163,4 @@ public/sw.js         offline support and push notifications
 
 ## Licence and privacy
 
-LearnD is open source under the [MIT licence](LICENSE). The [privacy page](https://dotlearnd.github.io/privacy/) (`app/privacy/page.tsx`) says in plain words what the site keeps; update it whenever what is stored changes.
+Korkai is open source under the [MIT licence](LICENSE). The [privacy page](https://dotlearnd.github.io/privacy/) (`app/privacy/page.tsx`) says in plain words what the site keeps; update it whenever what is stored changes.

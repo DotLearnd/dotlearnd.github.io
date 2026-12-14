@@ -1,4 +1,4 @@
-// The LearnD catalogue: shared modules, and the 9 roles built from them.
+// The Korkai catalogue: shared modules, and the 9 roles built from them.
 // A module is written once and reused by every role that needs it, so a user can
 // combine any roles, companies and subjects freely.
 import { hasContent, fallbackName } from './modules';

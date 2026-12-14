@@ -52,7 +52,7 @@ export function ResumeReview({ text }: { text: string }) {
       <AiSettings ai={ai} compact={ai.ready} />
       <div className="card stack">
         <h3 style={{ margin: 0 }}>Review my resume</h3>
-        <p className="muted small" style={{ margin: 0 }}>Sends the resume from the Build tab (as plain text) to the AI provider you chose, using your key. Nothing is sent to LearnD.</p>
+        <p className="muted small" style={{ margin: 0 }}>Sends the resume from the Build tab (as plain text) to the AI provider you chose, using your key. Nothing is sent to Korkai.</p>
         <label className="field">
           <span>Job description (optional)</span>
           <textarea rows={5} value={jd} onChange={e => setJd(e.target.value)} placeholder="Paste the job description to get tailored keyword advice." />

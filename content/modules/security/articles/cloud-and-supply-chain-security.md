@@ -36,7 +36,7 @@ A narrow policy looks like this:
   "Statement": [{
     "Effect": "Allow",
     "Action": ["s3:GetObject"],
-    "Resource": "arn:aws:s3:::learnd-reports/*"
+    "Resource": "arn:aws:s3:::korkai-reports/*"
   }]
 }
 ```

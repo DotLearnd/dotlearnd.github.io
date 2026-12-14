@@ -3,8 +3,8 @@
 // (scripts/probe-cors.mjs does) as well as the app.
 //
 // `browser` says whether the provider's API answers calls made straight from a web page (CORS).
-// LearnD has no server of its own for AI calls: the learner's key goes from their browser to the
-// provider and nowhere else, so a provider that refuses browser calls cannot work in LearnD.
+// Korkai has no server of its own for AI calls: the learner's key goes from their browser to the
+// provider and nowhere else, so a provider that refuses browser calls cannot work in Korkai.
 // Run `node scripts/probe-cors.mjs` to check these verdicts against the live APIs.
 
 export type ProviderId = 'anthropic' | 'gemini' | 'nvidia' | 'opencode' | 'openrouter' | 'groq' | 'openai' | 'custom';
@@ -56,7 +56,7 @@ export const PROVIDERS: ProviderInfo[] = [
     ],
     defaultModel: 'claude-sonnet-5-5',
     browser: 'ok',
-    note: 'Answers browser calls when the request opts in with the anthropic-dangerous-direct-browser-access header, which LearnD sends.',
+    note: 'Answers browser calls when the request opts in with the anthropic-dangerous-direct-browser-access header, which Korkai sends.',
   },
   {
     id: 'gemini',

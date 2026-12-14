@@ -20,4 +20,4 @@ http.createServer((req, res) => {
   if (!fs.existsSync(file)) file = path.join(root, '404.html');
   res.writeHead(file.endsWith('404.html') && !p.endsWith('404.html') ? 404 : 200, { 'Content-Type': types[path.extname(file)] || 'application/octet-stream' });
   fs.createReadStream(file).pipe(res);
-}).listen(port, () => console.log(`LearnD is running at http://localhost:${port}`));
+}).listen(port, () => console.log(`Korkai is running at http://localhost:${port}`));
